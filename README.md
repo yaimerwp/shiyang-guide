@@ -1,6 +1,6 @@
 # 食养指南 · Shiyang Guide
 
-用中文、English、日本語查一份食物，了解常见做法、单次份量和排餐频率。把常吃的菜加入收藏，再给一周安排三餐。
+[打开食养指南](https://food-guide.yaimerwp.chatgpt.site) · 用中文、English、日本語查食物，了解常见做法、单次份量和排餐频率。按手边的食材选一道菜，跟着步骤做，给一周安排三餐。
 
 ![南瓜小米粥与鸡蛋](public/garden.webp)
 
@@ -25,9 +25,11 @@ git clone https://github.com/yaimerwp/shiyang-guide.git && cd shiyang-guide && d
 - **食物百科**收录 1,430 条，包含 100 种基础食物、639 道中华餐饮、369 道世界料理与 322 款饮品。支持三语名称、常用别名与部分当地语言搜索。
 - **饮食建议**展示等级、每次份量、频率示例、烹饪或点单提示。可按反酸、胀气或乳糖敏感调整提示，过滤不想看到的配方特征，或将某道菜设为忌口。
 - **包装计算**按实际份量和每 100 克或毫升的标签换算糖、钠、咖啡因、蛋白质、碳水化合物、脂肪和热量。包装中缺失的数值需向厂商核实。
-- **饮食日历**按周查看早餐、午餐、晚餐与加餐，一键补齐所选日期的空白餐次。可逐餐标记餐后感受。部分常用菜附简明做法。
+- **我的收藏**在百科分类栏的第一项，可以按食物类别继续筛选。菜谱和百科共用收藏状态。手机上点右上角头像切换语言，平板与电脑在顶栏切换。
+- **菜谱**提供 24 道三语食谱，可按食材、餐次、15 分钟内或收藏筛选。切换 1–8 人份会换算每项食材用量，做完一步即可勾选。进度保存在当前浏览器里。
+- **饮食日历**按周查看早餐、午餐、晚餐与加餐，可以从食物详情或菜谱加入，支持一键补齐所选日期的空白餐次。可逐餐标记餐后感受。
 - **我的时间**支持添加、编辑、删除日程，按开始时间排序。收藏、日历、偏好和时间表只保存在当前浏览器下的当前站点，清除站点数据会丢失这些记录。
-- **管理后台**可检索条目、调整份量与频率、修改建议等级、隐藏和恢复条目，还能检查新版本和重启应用。普通访客无须注册。
+- **管理后台**可检索条目、调整份量与频率、修改建议等级、添加菜谱的教学视频链接、隐藏和恢复条目，还能检查新版本和重启应用。普通访客无须注册。
 
 ## 管理与部署
 
@@ -72,8 +74,8 @@ npm start
 
 ## English
 
-A self-hosted food guide with 1,430 entries, including 322 drinks. Search in Chinese, English or Japanese. Review sample portions, plan meals and save your favorites in your browser. Run `docker compose up -d --build` and open [the guide](http://127.0.0.1:8787/). The portion and frequency examples are general guidance for adults. Confirm ingredients and individual restrictions with a healthcare professional.
+A self-hosted food guide with 1,430 entries, including 322 drinks. Search in Chinese, English or Japanese. Scale any of 24 recipes for 1–8 servings, check off steps and plan meals. Your favorites and cooking progress stay in your browser. Run `docker compose up -d --build` and open [the guide](http://127.0.0.1:8787/). The portion and frequency examples are general guidance for adults. Confirm ingredients and individual restrictions with a healthcare professional.
 
 ## 日本語
 
-1,430 件の食品・料理・飲み物を中国語・英語・日本語で検索できます。食事の予定やお気に入りはブラウザに保存されます。`docker compose up -d --build` で起動し、[ガイドを開きます](http://127.0.0.1:8787/)。量と頻度は成人向けの一例です。アレルギーや食事制限については原材料を確認し、医師の指示に従ってください。
+1,430 件の食品・料理・飲み物を中国語・英語・日本語で検索できます。24 品のレシピは 1〜8 人分に調整できます。調理の進み具合や献立、お気に入りはブラウザに保存されます。`docker compose up -d --build` で起動し、[ガイドを開きます](http://127.0.0.1:8787/)。量と頻度は成人向けの一例です。アレルギーや食事制限については原材料を確認し、医師の指示に従ってください。

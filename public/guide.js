@@ -1,5 +1,6 @@
 // 依据适用一般成年人的公开资料。只列举配方特点与可选替换，不作诊疗推断。
 export const sources = [
+ ['FoodSafety.gov','烹饪中心温度|Internal cooking temperatures|中心温度','https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures'],
  ['NIDDK', '胃炎与饮食|Diet and gastritis|胃炎と食事','https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy/eating-diet-nutrition'],
  ['NIDDK', '反流的常见诱因|Common reflux triggers|逆流の誘因','https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition'],
  ['NIDDK', '胀气与饮食记录|Bloating and food diaries|膨満感と食事記録','https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/eating-diet-nutrition'],
@@ -52,12 +53,4 @@ export function tips(row, g, mode) {
   if (!selected.length) selected.push(fallback)
   if (mode === 'reflux') selected.splice(1,0,'reflux')
   return selected.slice(0, 2).map(k=>advice[k])
-}
-export const recipes = {
-  南瓜小米粥:'小米淘净入水煮开，放入去皮南瓜丁。小火煮到米粒开花、南瓜软糯，搅匀即可。|Rinse millet and bring to a boil in water. Add diced peeled pumpkin and simmer until both are soft. Stir to serve.|洗った粟を水から煮て、皮をむいたかぼちゃの角切りを加えます。柔らかくなるまで弱火で煮て混ぜます。',
-  清蒸鲈鱼:'处理好的鱼铺上姜丝，水开后上锅蒸至中心熟透，去刺，少量生抽调味。|Steam cleaned bass with ginger until thoroughly cooked. Remove bones and finish with a little soy sauce.|下処理した魚に細切りの生姜をのせ、中心まで蒸し、骨を除いて少量の醤油を添えます。',
-  蒸水蛋:'鸡蛋打散，加入约 1.5 倍温水，过筛后盖盘，小火蒸至中心凝固、完全熟透。|Beat eggs with about 1½ parts warm water. Strain, cover and steam gently until fully set and cooked through.|卵に約1.5倍のぬるま湯を加え、こしてふたをし、中心まで固まるよう弱火で蒸します。',
-  番茄炒蛋:'番茄切块，鸡蛋打散。少油炒熟鸡蛋，另将番茄炒出汁，混合后少量盐调味。|Chop tomatoes and beat eggs. Scramble the eggs until cooked through. Soften tomatoes separately, combine and season lightly.|トマトを切り、溶き卵を少量の油でしっかり炒めます。トマトを別に炒め、合わせて薄く味付けします。',
-  清炒时蔬:'青菜洗净，梗叶分开。锅中少油，先炒菜梗后下叶片，加一勺水焖熟。|Wash and separate leaves from stems. Cook stems first in a little oil. Add leaves and a spoonful of water, then cover until tender.|青菜を洗って茎と葉に分けます。少量の油で茎から炒め、葉と水を少し加えて蒸し煮にします。',
-  燕麦粥:'原味燕麦加入水，按包装时间煮软，出锅后加切片香蕉，不另加糖。|Cook plain oats in water according to the pack. Add sliced banana without extra sugar.|オーツ麦を表示通り水で柔らかく煮て、砂糖を足さずにバナナを添えます。'
 }

@@ -1,6 +1,7 @@
 import { areas, categories, drinkTypes, china, foreign, flags, frequencies, modes, levels, guide, normalize, enrich, inCategory, rank, diversify } from './model.js'
 import { labels, langs, translate } from './i18n.js'
-import { sources, reading, tips, recipes } from './guide.js'
+import { sources, reading, tips } from './guide.js'
+import { recipes, pantry, portions } from './recipes.js'
 
 const $ = selector => document.querySelector(selector)
 const main = $('#content'), modal = $('dialog')
@@ -21,7 +22,7 @@ const daily = ['07:00 morning','08:00 breakfast','12:00 lunch','15:30 extra','18
   const [time,key] = v.split(' ')
   return {time,key}
 })
-const pref = {locale:0, favorites:[], blocked:[], planner:{}, events:daily, mode:'general'}
+const pref = {locale:0, favorites:[], blocked:[], planner:{}, events:daily, mode:'general', cooking:{}}
 try {
   Object.assign(pref, JSON.parse(localStorage.getItem('shiyang-v1') || '{}'))
 } catch { /* 隐私模式下仍可查询。 */ }
@@ -31,12 +32,13 @@ const nameOf = r => r.name[pref.locale]
 const info = r => guide(r,pref.mode,pref.blocked)
 const byId = id => all.find(r=>r.id===id)
 const byName = name => rows.find(r=>r.name[0]===name)
-const nav = {browse:'book-open',calendar:'calendar-days',routine:'clock',favorites:'heart'}
+const nav = {browse:'book-open',book:'chef-hat',calendar:'calendar-days',routine:'clock'}
 const sidebar = {all:-1,grain:0,veg:1,fruit:4,meat:2,fish:3,bean:5,soup:6,milk:7,drinks:8,snack:9,sweet:10,asia:11,global:12}
 const featured = ['南瓜小米粥','清蒸鲈鱼','番茄炒蛋','珍珠奶茶','蒸水蛋','西兰花','牛肉面','拿铁咖啡','香蕉','麻辣火锅','白切鸡','原味无糖酸奶','小笼包','日式太卷寿司','清炒时蔬','玛格丽特披萨','煎三文鱼','苹果','麻婆豆腐','燕麦粥','绿茶','宫保鸡丁','纯牛奶','虾仁炒饭','三文鱼握寿司','草莓','排骨汤','饺子','美式咖啡','橙汁','红烧肉']
 const popular = ['小米粥|Oatmeal|おかゆ','奶茶|Milk tea|ミルクティー','咖啡|Coffee|コーヒー','火锅|Hot pot|鍋','牛奶|Milk|牛乳','鸡蛋|Egg|卵']
 const defaults = () => ({cat:'all',level:'any',q:'',area:'',type:'',except:[]})
 let filters=defaults(), activeDay=localDay(), page='browse', menu='', draft=null
+let savedOnly=false, recipeFilter='any', recipeQuery='', servingCount=1, activeRecipe=''
 let raw=[], all=[], rows=[], result=[], loaded=0, session={}, version='', backend=false
 let observer, toastTimer, dialogRestore, working=false
 function announce(message) {
@@ -85,12 +87,13 @@ function header() {
     <button class="brand" data-act="nav" data-id="browse"><img src="/mark.svg" alt="">${t('brand')}</button>
     <nav>${Object.entries(nav).map(([k,i])=>item('nav',k,i,k===page?'on':'')).join('')}</nav>
     <div class="account">
-      <div class="popup"><button data-act="lang" aria-label="${labels[pref.locale]}" aria-expanded="${menu==='lang'}" class="lang">${icon('globe',19)}<span>${labels[pref.locale]}</span>${icon('chevron-down',15)}</button>
-        ${menu==='lang'?`<div class="dropdown">${labels.map((l,i)=>`<button data-act="language" data-id="${i}">${l}${pref.locale===i?icon('check',16):''}</button>`).join('')}</div>`:''}
+      <div class="popup language-popup"><button data-act="lang" aria-label="${labels[pref.locale]}" aria-expanded="${menu==='lang'}" class="lang">${icon('globe',19)}<span>${labels[pref.locale]}</span>${icon('chevron-down',15)}</button>
+        ${menu==='lang'?`<div class="dropdown" aria-label="${t('language')}" role="group">${labels.map((l,i)=>`<button data-act="language" lang="${langs[i]}" aria-pressed="${pref.locale===i}" data-id="${i}">${l}${pref.locale===i?icon('check',16):''}</button>`).join('')}</div>`:''}
       </div>
       <div class="popup"><button data-act="user" aria-label="${t('account')}" aria-expanded="${menu==='user'}" class="user"><span>${icon(session.admin?'shield-check':'user-round',21)}</span>${icon('chevron-down',15)}</button>
         ${menu==='user'?`<div class="dropdown">
           <strong>${t(session.admin?'adminRole':'guest')}</strong>
+          <button class="menu-language" data-act="lang">${icon('globe')}${t('language')}<span>${labels[pref.locale]}</span>${icon('chevron-right',16)}</button>
           ${item('filter','profile','sliders-horizontal')+item('excluded','excluded','circle-minus')+item('source','source','info')}
           ${backend?(session.admin?item('nav','admin','settings')+item('logout','logout','log-out'):item('login','login','lock-keyhole')):''}
         </div>`:''}
@@ -103,12 +106,14 @@ function header() {
 function render() {
   header()
   observer?.disconnect()
+  if(page==='book') return cookbook()
   if(page==='calendar') return calendar()
   if(page==='routine') return routine()
   if(page==='admin' && session.admin) return admin()
-  const fav=page==='favorites'
+  const fav=savedOnly
   main.className='wrap library'
   main.innerHTML=`<aside aria-label="${t('categories')}"><h2>${t('categories')}<button class="info" aria-label="${t('source')}" title="${t('source')}" data-act="source">${icon('info',17)}</button></h2>
+    <button data-act="favorites" aria-pressed="${fav}" class="saved-filter ${fav?'on':''}">${icon('heart',21)}<span>${t('favorites')}</span></button>
     ${Object.entries(sidebar).map(([key,n])=>`<button data-act="cat" data-id="${key}" class="${filters.cat===key?'chosen':''}">${n<0?icon('layout-grid',22):`<i class="foodicon pos${n}"></i>`}<span>${t(key)}</span></button>`).join('')}
   </aside><div class="catalog">
     <section class="hero ${fav?'fav':''}">
@@ -125,12 +130,19 @@ function render() {
   const current=$('aside .chosen')
   if(current.offsetTop+current.offsetHeight>$('aside').clientHeight) $('aside').scrollTop=current.offsetTop-80
 }
+function levelButton(level) {
+  const isDrink=filters.cat==='drinks'||drinkTypes.includes(filters.cat)
+  const key=level!=='any' && isDrink?level+'D':level
+  const shortKey=level==='limit' && isDrink?'limitD':level
+  const selected=filters.level===level
+  return `<button class="${level} ${selected?'on':''}" data-act="level" data-id="${level}" aria-pressed="${selected}" aria-label="${t(key)}">${level==='any'?'':'<i></i>'}<span>${t(key)}</span><span class="compact">${t('short_'+shortKey)}</span></button>`
+}
 function controls() {
   const count=Number(!!filters.type)+filters.except.length+Number(pref.mode!=='general')+Number(!!filters.area)
   const subtypes=filters.cat==='drinks'?drinkTypes:filters.cat==='asia'?china:filters.cat==='global'?foreign:[]
   const chosen=filters.cat==='drinks'?filters.type:filters.area
   const subnav=subtypes.length?`<div class="subnav">${['',...subtypes].map(key=>`<button data-act="sub" data-id="${key}" aria-pressed="${chosen===key}">${t(key||'any')}</button>`).join('')}</div>`:''
-  $('.controls').innerHTML=`${subnav}<div class="levels">${['any',...levels].map(l=>`<button class="${l} ${filters.level===l?'on':''}" data-act="level" data-id="${l}" aria-pressed="${filters.level===l}">${l==='any'?'':`<i></i>`}${t(l!=='any' && (filters.cat==='drinks'||drinkTypes.includes(filters.cat))?l+'D':l)}</button>`).join('')}</div>
+  $('.controls').innerHTML=`${subnav}<div class="levels">${['any',...levels].map(levelButton).join('')}</div>
     <div class="filterset"><button class="region" data-act="area">${t(filters.area||'region')}${icon('chevron-down',16)}</button>
     <button class="filter ${count?'filtered':''}" aria-label="${t('filters')}" data-act="filter">${icon('sliders-horizontal',17)}<span>${t('filters')}</span>${count?`<b>${count}</b>`:''}</button></div>
     ${count?`<div class="selected">${[pref.mode==='general'?'':pref.mode,filters.type,filters.area,...filters.except].filter(Boolean).map(k=>`<button data-act="removeFilter" data-id="${k}">${filters.except.includes(k)?'− ':''}${t(k)}${icon('x',14)}</button>`).join('')}</div>`:''}`
@@ -148,7 +160,7 @@ function updateList() {
   const query=normalize(q)
   const buckets=[[],[],[],[],[]]
   for(const r of rows){
-    if(page==='favorites' && !pref.favorites.includes(r.id)) continue
+    if(savedOnly && !pref.favorites.includes(r.id)) continue
     if(!inCategory(r,cat) || (area && r.region!==area) || (type && r.cat!==type) || except.some(f=>r.tags.includes(f))) continue
     if(level!=='any' && info(r).level!==level) continue
     const s=matches(r,query)
@@ -158,7 +170,7 @@ function updateList() {
   loaded=0
   $('.cards').innerHTML=''
   if(!result.length){
-    const noFav=page==='favorites' && !rows.some(r=>pref.favorites.includes(r.id))
+    const noFav=savedOnly && !rows.some(r=>pref.favorites.includes(r.id))
     $('.cards').innerHTML=`<div class="empty">${icon(noFav?'heart':'search',38)}<h2>${t(noFav?'noFav':'empty')}</h2><button class="primary" data-act="${noFav?'home':'clear'}">${t(noFav?'home':'clear')}</button></div>`
   }
   $('footer').innerHTML=`<button class="subtle" data-act="more">${t('more')}</button><button class="footnote" data-act="source">${icon('info',15)} ${t('disclaimer')} · ${t('source')}</button>`
@@ -241,7 +253,7 @@ function detail(row) {
       ${row.tags.length?`<div class="tags">${row.tags.map(k=>`<span class="${g.triggers.includes(k)?'warn':''}">${t(k)}</span>`).join('')}</div>`:''}
       <h3>${t(g.drink?'howD':'how')}</h3>
       ${g.excluded?`<p>${t('blockNote')}</p>`:tips(row,g,pref.mode).map(line=>`<p>${tr(line)}</p>`).join('')}
-      ${recipe?`<details><summary>${t('recipe')}</summary><p>${tr(recipe)}</p></details>`:''}
+      ${recipe?`<button class="open-recipe" data-act="cook" data-id="${row.id}">${icon('chef-hat')}${t('recipeLink')}<span>${recipe[0]} ${t('cookTime')}</span>${icon('chevron-right',17)}</button>`:''}
       ${g.portion?`<details><summary>${t('labelCalc')}</summary>
         <div class="stack calculator">${select('nutrient',options(['sugars','sodium','caffeine','carbs','protein','fat','energy'],'sugars'))}
         <div class="two"><label>${t('per100')} ${g.unit} (<span id="unit">g</span>)<input type="number" min="0" max="100000" step="any" id="per"></label>
@@ -298,7 +310,7 @@ function plan(row) {
   if(!row || info(row).level==='avoid') return
   show(t('plan'),`<form class="stack" id="plan" data-id="${row.id}">${mini(row)}
     <label>${t('day')}<input type="date" name="day" required value="${activeDay}" min="1900-01-01" max="2100-12-31"></label>
-    <label>${t('meal')}${select('meal',options(meals,draft||'lunch'))}</label>
+      <label>${t('meal')}${select('meal',options(meals,draft||recipes[row.name[0]]?.[1]||'lunch'))}</label>
     <button class="primary">${t('save')}</button></form>`)
 }
 function addMeal(row,key,day) {
@@ -392,6 +404,7 @@ function editRow(row) {
     ${protectedFood?'':`<label>${t('amount')} (${info(row).unit})<input type="number" name="amount" min="1" max="2000" required value="${parseInt(row.amount,10)}"></label>
     <label>${t('filters')}${select('level',options(levels,o.level,'default'))}</label>
     <label>${t('frequency')}${select('freq',options(frequencies.filter(k=>k!=='none'),o.freq,'default'))}</label>`}
+    ${recipes[row.name[0]]?`<label>${t('videoLink')}<input type="url" placeholder="https://" pattern="https://.+" maxlength="500" name="video" value="${safe(o.video)}"></label>`:''}
     <label class="checkbox"><input type="checkbox" name="hidden" ${row.hidden?'checked':''}>${t('hide')}</label>
     <div class="actions"><button type="button" data-act="recover" data-id="${row.id}" class="subtle">${t('recover')}</button><button class="primary">${t('save')}</button></div></form>`)
 }
@@ -424,6 +437,9 @@ function navigate(target) {
   close()
   page=target
   filters=defaults()
+  savedOnly=false
+  recipeFilter='any'
+  recipeQuery=''
   draft=null
   render()
   window.scrollTo(0,0)
@@ -451,18 +467,40 @@ async function act(button) {
   const row=byId(id)
   if(a==='user'||a==='lang') {
     menu=menu===a?'':a
-    return header()
+    header()
+    if(menu==='lang') $('.language-popup [aria-pressed="true"]')?.focus({preventScroll:true})
+    return
   }
   if(menu){ menu=''; header() }
   switch(a) {
     case 'retry': return init()
     case 'nav': return navigate(id)
+    case 'favorites':
+      savedOnly=!savedOnly
+      filters=defaults()
+      window.scrollTo(0,0)
+      return render()
+    case 'bookFilter': recipeFilter=id; return updateRecipes()
+    case 'bookReset': recipeFilter='any'; recipeQuery=''; return cookbook()
+    case 'cook': return openRecipe(row)
+    case 'portion': {
+      servingCount=Math.min(8,Math.max(1,servingCount+Number(id)))
+      return updateIngredients()
+    }
+    case 'step': {
+      pref.cooking[id] ||= []
+      toggle(pref.cooking[id],Number(key))
+      updateSteps()
+      return $('#steps').children[Number(key)].focus({preventScroll:true})
+    }
+    case 'restartSteps': pref.cooking[id]=[]; persist(); return updateSteps()
     case 'home': return navigate('browse')
     case 'language': pref.locale=Number(id); persist(); return render()
     case 'top': return window.scrollTo({top:0,behavior:'smooth'})
     case 'clear': filters=defaults(); return render()
     case 'clearQ': changeQuery(''); return $('#query').focus()
     case 'cat':
+      if(id==='all' && savedOnly){savedOnly=false; filters=defaults(); return render()}
       filters={...defaults(),cat:id,except:filters.except}
       $('aside .chosen')?.classList.remove('chosen')
       button.classList.add('chosen')
@@ -490,13 +528,14 @@ async function act(button) {
       if(id==='area') filters.area=''
       else {pref.mode='general'; persist();filters=defaults()}
       close()
-      if(!['browse','favorites'].includes(page)) page='browse'
+      if(page!=='browse') page='browse'
       return render()
     case 'more': return appendCards()
     case 'heart': {
       const liked=toggle(pref.favorites,id)
       document.querySelectorAll(`.heart[data-id="${id}"]`).forEach(el=>{el.outerHTML=heart(row)})
-      if(page==='favorites') updateList()
+      if(page==='browse' && savedOnly) updateList()
+      if(page==='book') updateRecipes()
       if(!modal.open) announce(t(liked?'added':'removed'))
       break
     }
@@ -561,7 +600,7 @@ async function submit(form) {
       if(data.type && !['all','asia','global','drinks'].includes(filters.cat)) filters.cat='all'
       persist()
       close()
-      if(!['browse','favorites'].includes(page)) page='browse'
+      if(page!=='browse') page='browse'
       return render()
     case 'plan': return addMeal(byId(id),data.meal,data.day)
     case 'event': {
@@ -608,6 +647,7 @@ document.addEventListener('input',e=>{
   if(target.id==='query' && !e.isComposing) changeQuery(target.value)
   if(target.id==='find') pickResults(target.value)
   if(target.id==='manage') manage(target.value)
+  if(target.id==='recipeQuery') {recipeQuery=target.value; updateRecipes()}
   if(target.closest('.calculator')){
     const nutrient=$('[name="nutrient"]').value
     const unit={energy:'kcal',sodium:'mg',caffeine:'mg'}[nutrient]||'g'
@@ -637,3 +677,82 @@ document.addEventListener('keydown',e=>{
 })
 document.addEventListener('scroll',()=>{$('#top').hidden=scrollY<480},{passive:true})
 init()
+// 菜谱与百科共用条目标识和收藏。烹饪进度仅保存在此浏览器。
+function cookbook() {
+  main.className='wrap cookbook'
+  main.innerHTML=`<section class="book-head"><h1>${t('recipeTitle')}</h1>
+    <div class="recipe-search">${icon('search',20)}<input id="recipeQuery" type="search" autocomplete="off" maxlength="100" aria-label="${t('recipeSearch')}" placeholder="${t('recipeSearch')}" value="${safe(recipeQuery)}"></div>
+    </section><div class="recipe-filters"></div><div class="cards recipe-cards"></div>`
+  updateRecipes()
+}
+function updateRecipes() {
+  $('.recipe-filters').innerHTML=['any', ...meals,'quick','favorites'].map(key=>
+    `<button data-act="bookFilter" data-id="${key}" aria-pressed="${recipeFilter===key}">${key==='favorites'?icon('heart',17):''}${t(key)}</button>`).join('')
+  const query=normalize(recipeQuery)
+  const cards=[]
+  for(const [name,[minutes,meal,items,steps]] of Object.entries(recipes)) {
+    const row=byName(name)
+    if(!row) continue
+    if(recipeFilter==='quick' && minutes>15) continue
+    if(recipeFilter==='favorites' && !pref.favorites.includes(row.id)) continue
+    if(meals.includes(recipeFilter) && recipeFilter!==meal) continue
+    if(query && matches(row,query)===10 && !Object.keys(items).some(k=>normalize(pantry[k]).includes(query))) continue
+    const complete=pref.cooking[row.id]?.length||0
+    const progress=complete?`<span class="progress-label">${icon('circle-check',15)} ${complete}/${steps.length}</span>`:''
+    cards.push(`<article><button class="detail" data-act="cook" data-id="${row.id}">
+      <div class="shot"><img loading="lazy" src="/photos/${row.photo}.webp" alt="">${progress}</div>
+      <div class="caption"><div class="pair"><h3>${safe(nameOf(row))}</h3>${badge(info(row))}</div>
+      <div class="meta">${icon('clock',16)}${minutes} ${t('cookTime')}<i></i>${t(meal)}</div></div>
+      </button>${heart(row)}</article>`)
+  }
+  $('.recipe-cards').innerHTML=cards.join('')||`<div class="empty">${icon('chef-hat',38)}<h2>${t('noRecipe')}</h2><button class="primary" data-act="bookReset">${t('clear')}</button></div>`
+}
+function openRecipe(row) {
+  const [minutes,meal]=recipes[row.name[0]]
+  if(activeRecipe!==row.id) servingCount=1
+  activeRecipe=row.id
+  const g=info(row)
+  const video=row.video && row.video.startsWith('https://')?`<a class="open-recipe" href="${safe(row.video)}" target="_blank" rel="noopener noreferrer">${icon('external-link',17)}${t('tutorial')}</a>`:''
+  show(nameOf(row),`<div class="recipe-body">
+    <div class="recipe-side">
+      <div class="local-photo"><img src="/photos/${row.photo}.webp" alt="${t('illustration')}">${heart(row)}<small>${t('illustration')}</small></div>
+      <div class="pair"><div class="meta">${icon('clock',17)}${minutes} ${t('cookTime')}<i></i>${t(meal)}</div>${badge(g)}</div>
+      ${video}
+      <p class="muted">${t('recipeNote')}</p>
+    </div>
+    <div class="directions">
+      <div class="pair"><h3>${t('ingredients')}</h3>
+        <div class="stepper"><button data-act="portion" data-id="-1" aria-label="${t('less')}">${icon('minus',17)}</button>
+        <output id="servings"></output><button data-act="portion" data-id="1" aria-label="${t('plus')}">${icon('plus',17)}</button></div>
+      </div>
+      <div id="ingredients"></div>
+      <div class="pair"><h3>${t('steps')} <small id="progress"></small></h3>
+        <button class="link" data-act="restartSteps" data-id="${row.id}">${icon('rotate-ccw',15)}${t('reset')}</button>
+      </div>
+      <div id="steps"></div><p class="muted">${t(g.excluded?'blockNote':'safety')}</p>
+    </div>
+    </div><div class="actions fixed"><button data-act="detail" data-id="${row.id}" class="subtle">${icon('book-open',18)}${t('browse')}</button>
+    ${g.level==='avoid'?'':`<button data-act="plan" data-id="${row.id}" class="primary">${icon('calendar-plus',18)}${t('plan')}</button>`}</div>`,'food-dialog recipe-dialog')
+  updateIngredients()
+  updateSteps()
+}
+function updateIngredients() {
+  const items=recipes[byId(activeRecipe).name[0]][2]
+  const suffix=pref.locale===1 && servingCount===1?'serving':t('serves')
+  $('#servings').textContent=servingCount+' '+suffix
+  $('[data-act="portion"][data-id="-1"]').disabled=servingCount===1
+  $('[data-act="portion"][data-id="1"]').disabled=servingCount===8
+  $('#ingredients').innerHTML=portions(items,servingCount).map(([key,n,unit])=>
+    `<div class="pair"><span>${tr(pantry[key])}</span><b>${n} ${unit==='piece'?(pref.locale===1 && n===1?'pc':t('piece')):unit}</b></div>`
+  ).join('')
+}
+function updateSteps() {
+  const steps=recipes[byId(activeRecipe).name[0]][3]
+  const completed=pref.cooking[activeRecipe]||[]
+  $('#progress').textContent=`${completed.length}/${steps.length}`
+  $('#steps').innerHTML=steps.map((step,i)=>{
+    const done=completed.includes(i)
+    return `<button aria-pressed="${done}" data-act="step" data-key="${i}" data-id="${activeRecipe}"><b>${done?icon('check',17):i+1}</b><span>${safe(tr(step))}</span></button>`
+  }).join('')
+  if(page==='book') updateRecipes()
+}

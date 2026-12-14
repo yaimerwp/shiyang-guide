@@ -1,10 +1,28 @@
 // 三列分别对应中文、英文、日文。食物的名称与页面文案使用相同顺序。
 const dictionary = `
 brand|食养指南|Food Guide|食養ガイド
+language|语言|Language|言語
 browse|食物百科|Food guide|食べ物図鑑
 calendar|饮食日历|Meal planner|食事カレンダー
 routine|我的时间|My routine|スケジュール
 favorites|我的收藏|Favorites|お気に入り
+book|菜谱|Recipes|レシピ
+recipeTitle|今日菜谱|Recipe collection|今日のレシピ
+recipeSearch|搜索菜谱或食材|Search recipes or ingredients|料理名・食材で検索
+quick|15 分钟内|15 min or less|15分以内
+cookTime|分钟|min|分
+recipeLink|查看菜谱|View recipe|レシピを見る
+ingredients|所需食材|Ingredients|材料
+steps|烹饪步骤|Instructions|作り方
+serves|人份|servings|人分
+piece|个|pcs|個
+less|减少一人份|One fewer serving|1人分減らす
+plus|增加一人份|One more serving|1人分増やす
+finish|已完成|Done|完了
+tutorial|观看教学视频|Watch tutorial|動画を見る
+videoLink|教学视频链接（可选）|Video URL (optional)|動画のURL（任意）
+recipeNote|用量按人数换算，烹饪时间为估计值。|Quantities scale with servings. Times are estimates.|人数に応じて分量を換算します。調理時間は目安です。
+noRecipe|未找到合适的菜谱|No matching recipes|該当するレシピがありません
 title|今天吃点什么？|What’s on the menu?|今日は何を食べる？
 hint|搜索食物、菜品、饮品…|Food or drink…|料理・飲み物を検索…
 popular|热门搜索|Popular|人気の検索
@@ -58,6 +76,12 @@ me|中东|Middle East|中東
 af|非洲|Africa|アフリカ
 oc|大洋洲|Oceania|オセアニア
 any|全部|All|すべて
+short_any|全部|All|全て
+short_regular|可以|Often|通常
+short_moderate|适量|Some|適量
+short_limit|少吃|Less|少量
+short_limitD|少喝|Less|少量
+short_avoid|避免|Avoid|避ける
 regular|可以吃|Regular|普段通り
 moderate|适量吃|Moderate|控えめに
 limit|少吃|Limit|少なめに

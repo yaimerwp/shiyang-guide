@@ -3,7 +3,8 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { areas, categories, guide, rank, enrich, normalize, levels, frequencies, flags, diversify, modes, isDrink } from '../public/model.js'
 import { stringTable } from '../public/i18n.js'
-import { recipes, tips } from '../public/guide.js'
+import { tips } from '../public/guide.js'
+import { recipes, pantry, portions } from '../public/recipes.js'
 const rows=JSON.parse(readFileSync('dist/foods.json')).rows.map(r=>enrich(r))
 const find=name=>rows.find(r=>r.name[0]===name)
 test('All records have distinct, stable names in three languages and valid illustrations',()=>{
@@ -21,7 +22,8 @@ test('All records have distinct, stable names in three languages and valid illus
   for(const name in recipes) assert.ok(find(name))
 })
 test('Every locale covers all data-driven strings and tip templates',()=>{
-  for (const key of [...areas,...categories,...flags,...frequencies,...levels,...Object.keys(modes)]) assert.ok(stringTable[key],key)
+  const compact=['any',...levels,'limitD'].map(level=>'short_'+level)
+  for (const key of [...areas,...categories,...flags,...frequencies,...levels,...compact,'language',...Object.keys(modes)]) assert.ok(stringTable[key],key)
   for (const [key,values] of Object.entries(stringTable)) {
     assert.equal(values.length,3,key)
     assert.ok(values.every(v=>v.trim()),key)
@@ -30,6 +32,18 @@ test('Every locale covers all data-driven strings and tip templates',()=>{
     const g=guide(r,mode)
     assert.ok(frequencies.includes(g.freq) && levels.includes(g.level))
     for(const line of tips(r,g,mode)) assert.equal(line.split('|').length,3)
+  }
+})
+test('Recipes link to the catalog with localized steps and scalable ingredients',()=>{
+  assert.equal(Object.keys(recipes).length,24)
+  for(const [name,[minutes,meal,items,steps]] of Object.entries(recipes)){
+    assert.ok(find(name) && minutes>0 && stringTable[meal])
+    assert.ok(steps.length>=3)
+    for(const line of steps) assert.ok(line.split('|').length===3 && line.split('|').every(Boolean))
+    for(const [key,n] of portions(items,3)) {
+      assert.equal(pantry[key].split('|').length,3)
+      assert.equal(n,items[key]*3)
+    }
   }
 })
 test('Names, aliases and normalized accents are searchable',()=>{

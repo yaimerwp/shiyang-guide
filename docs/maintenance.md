@@ -12,6 +12,12 @@
 
 发布前执行 `npm test`。新增图片或修改总数时需同步更新测试、说明和三语文案。抽查过的地区菜式参考包括[日本农林水产省](https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6156/index.html)、[西班牙旅游局](https://www.spain.info/en/recipe/paella/)与[联合国教科文组织](https://ich.unesco.org/en/RL/ceebu-jn-the-culinary-art-of-senegal-01748)。
 
+## 菜谱与教学视频
+
+[recipes.js](../public/recipes.js) 以百科的中文名关联食谱。每道菜依次填写预计分钟数、餐次、单人份食材用量和三语步骤。原材料名称保存在 `pantry` 中，公制单位与按个计数的食材分别显示。调整步骤顺序时要考虑已有勾选进度。
+
+自托管版登录管理后台后，在条目管理中搜索已附菜谱的菜名，点铅笔图标，填写「教学视频链接」并保存。仅接受不带账号密码的 HTTPS 网址。访客打开菜谱后可点击「观看教学视频」，由新标签页打开原视频。留空或清空链接会隐藏按钮。默认不附视频，网站不托管视频文件，管理端保存的链接仅在当前部署生效。
+
 ## 应用更新
 
 部署采用与 [ZFile 内置数据库](https://docs.zfile.vip/config/config-db/)相似的数据持久化思路。前端和后端由同一个 Node.js 应用提供，启动器管理应用子进程。检查更新使用 [GitHub Releases API](https://docs.github.com/en/rest/releases)，需要能连接 GitHub API 和 Release 文件下载服务。日常浏览不依赖这些网络连接。

@@ -38,6 +38,9 @@ test('Admin API requires authentication and same origin, SQLite persists across 
   const change={id,amount:140,level:'moderate',freq:'week3',hidden:false}
   assert.equal((await request('/api/change',change,token,'https://example.org')).status,403)
   assert.equal((await request('/api/change',{...change,amount:-1},token)).status,400)
+  assert.equal((await request('/api/change',{...change,video:'http://example.org/watch'},token)).status,400)
+  assert.equal((await request('/api/change',{...change,video:'https://example.org/watch'},token)).status,200)
+  assert.equal((await (await request('/api/status')).json()).changes[id].video,'https://example.org/watch')
   assert.equal((await request('/api/change',change,token)).status,200)
   const restart=once(server.app,'message')
   assert.equal((await request('/api/restart',{},token)).status,202)

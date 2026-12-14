@@ -5,6 +5,7 @@ import { DatabaseSync } from 'node:sqlite'
 import { randomBytes, timingSafeEqual, createHash, scryptSync } from 'node:crypto'
 import { gzipSync } from 'node:zlib'
 import { levels, frequencies } from '../dist/model.js'
+import { recipes } from '../dist/recipes.js'
 import { check, install } from './update.mjs'
 import pkg from '../package.json' with { type:'json' }
 
@@ -107,6 +108,13 @@ async function route(req,res,path) {
       delete changes[v.id]
     }else{
       const change={hidden:v.hidden===true}
+      // 仅保存管理员提供的 HTTPS 链接。访客点击后才前往视频站点。
+      if(v.video) {
+        if(!recipes[original.name[0]] || typeof v.video!=='string' || v.video.length>500 || !URL.canParse(v.video)) return json(res,{},400)
+        const video=new URL(v.video)
+        if(video.protocol!=='https:' || video.username || video.password) return json(res,{},400)
+        change.video=video.href
+      }
       if(original.cat!=='alcohol' && !original.tags.includes('raw')){
         const n=Number(v.amount)
         if(!Number.isInteger(n)||n<1||n>2000 || (v.level && !levels.includes(v.level)) ||
