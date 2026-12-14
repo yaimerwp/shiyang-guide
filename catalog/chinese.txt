@@ -1,0 +1,639 @@
+蒸水蛋|Steamed egg custard|中華風茶碗蒸し|meat|cn|120g||c01|水蒸蛋 鸡蛋羹 蒸鸡蛋 蒸蛋 zhengshuidan
+虾仁蒸蛋|Steamed egg with shrimp|エビ入り茶碗蒸し|fish|cn|150g||c01|鲜虾蒸蛋
+肉末蒸蛋|Steamed egg with minced pork|豚ひき肉の茶碗蒸し|meat|cn|150g||c01|肉糜炖蛋
+蛤蜊蒸蛋|Steamed egg with clams|アサリ入り茶碗蒸し|fish|zj|150g||c01|花蛤炖蛋
+三色蒸蛋|Steamed trio of eggs|三種の卵の中華蒸し|meat|gd|90g|salt|c01|三皇蛋 皮蛋 咸蛋
+豆腐蒸蛋|Steamed egg with silken tofu|絹ごし豆腐の卵蒸し|meat|cn|150g||c01|豆腐鸡蛋羹
+清蒸鲈鱼|Steamed sea bass|スズキの姿蒸し|fish|gd|120g||c02|姜葱蒸鲈鱼 qingzhengluyu
+清蒸鳜鱼|Steamed mandarin fish|ケツギョの姿蒸し|fish|js|120g||c02|清蒸桂鱼
+清蒸多宝鱼|Steamed turbot|イシビラメの姿蒸し|fish|gd|120g||c02|蒸多宝鱼
+清蒸大黄鱼|Steamed large yellow croaker|イシモチの姿蒸し|fish|zj|120g||c02|蒸黄花鱼
+清蒸鲳鱼|Steamed pomfret|マナガツオの姿蒸し|fish|fj|120g||c02|清蒸白鲳
+豉汁蒸鱼|Steamed fish with black beans|白身魚の豆豉蒸し|fish|gd|100g|salt|c02|豆豉蒸鱼
+清蒸石斑鱼|Steamed grouper|ハタの姿蒸し|fish|gd|120g||c02|蒸石斑
+雪菜蒸黄鱼|Steamed croaker with mustard greens|イシモチと漬け菜の蒸し物|fish|zj|100g|salt|c02|咸菜蒸黄鱼 宁波
+番茄炒蛋|Tomato and scrambled eggs|トマトと卵の炒め物|veg|cn|150g|acid|c03|西红柿炒鸡蛋 西红柿炒蛋 番茄炒鸡蛋 fanqiechaodan
+韭菜炒鸡蛋|Scrambled eggs with garlic chives|ニラ玉|veg|cn|120g||c03|韭菜炒蛋
+青椒炒蛋|Scrambled eggs with green peppers|ピーマンの卵炒め|veg|cn|120g||c03|青椒鸡蛋
+苦瓜炒蛋|Bitter melon and eggs|ゴーヤの卵炒め|veg|gd|120g||c03|凉瓜炒蛋
+黄瓜炒鸡蛋|Cucumber and scrambled eggs|キュウリと卵の炒め物|veg|cn|120g||c03|黄瓜炒蛋
+丝瓜炒鸡蛋|Luffa and scrambled eggs|ヘチマと卵の炒め物|veg|cn|120g||c03|丝瓜炒蛋
+香椿炒蛋|Chinese toon shoots and eggs|チャンチンの新芽の卵炒め|veg|north|100g||c03|香椿炒鸡蛋
+虾仁滑蛋|Silky scrambled eggs with shrimp|エビのふんわり卵炒め|fish|gd|130g||c03|滑蛋虾仁
+麻婆豆腐|Mapo tofu|麻婆豆腐|veg|sc|120g|spicy oily salt|c04|麻辣豆腐 mapodoufu
+肉末豆腐|Tofu with minced pork|豆腐の豚そぼろあんかけ|veg|cn|150g||c04|肉碎豆腐
+番茄烧豆腐|Tofu simmered with tomatoes|豆腐のトマト煮|veg|cn|150g|acid|c04|西红柿豆腐
+咸蛋黄豆腐|Tofu with salted egg yolk|豆腐の塩漬け卵黄あんかけ|veg|cn|100g|salt|c04|蟹黄豆腐（咸蛋黄版）
+蟹粉豆腐|Tofu with crab roe|豆腐のカニみそあんかけ|fish|js|120g|oily|c04|蟹黄豆腐（蟹肉版）
+麻辣豆花|Spicy tofu pudding|麻辣豆花|veg|sc|120g|spicy salt|c04|红油豆花
+红烧肉|Red-braised pork belly|豚バラ肉の醤油煮込み|meat|cn|75g|oily sugar salt|c05|红烧五花肉 hongshaorou
+东坡肉|Dongpo pork|東坡肉（トンポーロウ）|meat|zj|75g|oily sugar salt|c05|杭州东坡肉 dongporou
+毛氏红烧肉|Mao-style braised pork|湖南風豚の角煮|meat|hn|75g|oily spicy sugar|c05|湘菜 毛家红烧肉
+梅菜扣肉|Steamed pork belly with preserved greens|豚バラ肉と梅菜の蒸し煮|meat|gd|80g|oily salt|c05|梅干菜扣肉 客家
+芋头扣肉|Steamed pork belly with taro|豚バラ肉とタロイモの重ね蒸し|meat|yun|90g|oily salt|c05|广西 荔浦扣肉
+把子肉|Jinan braised pork slices|済南風豚バラ肉の醤油煮|meat|sd|75g|oily salt|c05|济南把子肉
+笋干烧肉|Braised pork with dried bamboo shoots|干しタケノコと豚肉の煮込み|meat|ah|100g|oily salt|c05|徽州 笋干红烧肉
+无锡酱排骨|Wuxi glazed pork ribs|無錫風スペアリブの甘辛煮|meat|js|90g|oily salt sugar|c05|无锡肉骨头
+粉蒸肉|Rice-coated steamed pork|豚肉の米粉蒸し|meat|sc|90g|oily salt|c05|米粉肉
+卤肉饭|Taiwanese braised pork rice|魯肉飯（ルーローハン）|grain|cn|220g|oily salt|c05|台湾 滷肉飯 luroufan
+小笼包|Xiaolongbao soup dumplings|小籠包|grain|cn|120g|oily|c06|小笼馒头 鲜肉小笼 xiaolongbao
+蟹粉小笼包|Crab roe soup dumplings|カニみそ小籠包|grain|js|120g|oily|c06|蟹黄小笼包
+灌汤包|Kaifeng soup buns|開封風スープ肉まん|grain|cn|120g|oily|c06|河南 开封灌汤包
+蟹黄汤包|Jingjiang crab roe soup bun|靖江のカニみそ入り大湯包|grain|js|120g|oily|c06|靖江汤包
+虾饺|Har gow shrimp dumplings|広東風エビ蒸し餃子|grain|gd|90g||c06|水晶虾饺 har gow
+干蒸烧卖|Cantonese pork and shrimp shumai|広東風シュウマイ|grain|gd|90g|oily|c06|烧麦 干蒸 siu mai
+糯米烧麦|Sticky rice shumai|もち米シュウマイ|grain|cn|100g|oily|c06|香菇烧卖
+羊肉烧麦|Mutton shaomai|羊肉シュウマイ|grain|north|100g|oily|c06|内蒙古 稍麦 烧卖
+清炒时蔬|Stir-fried seasonal greens|季節の青菜炒め|veg|cn|150g||c07|清炒蔬菜 青菜 qingchaoshishu
+蒜蓉油麦菜|Garlic stir-fried A-choy|油麦菜のニンニク炒め|veg|cn|150g||c07|蒜香油麦菜
+白灼菜心|Blanched choy sum|菜心の湯引き|veg|gd|150g||c07|白灼广东菜心
+蚝油生菜|Lettuce in oyster sauce|レタスのオイスターソース炒め|veg|gd|130g|salt|c07|蚝油莴苣
+清炒小白菜|Stir-fried bok choy|小白菜の炒め物|veg|cn|150g||c07|炒青菜
+蒜蓉空心菜|Water spinach with garlic|空心菜のニンニク炒め|veg|gd|150g||c07|蒜炒通菜
+上汤菠菜|Spinach in superior broth|ホウレン草の上湯煮|veg|gd|150g|salt|c07|上汤浸菠菜
+香菇油菜|Bok choy with shiitake mushrooms|チンゲン菜とシイタケ炒め|veg|cn|150g||c07|香菇青菜
+清炒西兰花|Stir-fried broccoli|ブロッコリー炒め|veg|cn|150g|gas|c07|清炒绿花椰菜
+芥蓝炒牛肉|Beef with Chinese broccoli|牛肉とカイラン炒め|meat|gd|130g|gas|c07|芥兰牛肉
+手撕包菜|Wok-tossed torn cabbage|ちぎりキャベツの唐辛子炒め|veg|hn|130g|gas spicy oily|c07|手撕卷心菜 手撕莲白
+豆豉鲮鱼油麦菜|A-choy with black bean dace|油麦菜と豆豉入り魚缶の炒め物|veg|gd|130g|salt oily|c07|豆豉鱼炒油麦菜
+宫保鸡丁|Kung pao chicken|鶏肉とピーナッツの唐辛子炒め|meat|sc|120g|spicy sugar|c08|宫爆鸡丁 gongbaojiding
+酱爆鸡丁|Diced chicken in bean sauce|鶏肉の味噌炒め|meat|north|120g|salt sugar|c08|北京 酱炒鸡丁
+腰果鸡丁|Cashew chicken|鶏肉とカシューナッツ炒め|meat|cn|120g|oily|c08|腰果炒鸡丁
+辣子鸡丁|Diced chicken with chili peppers|鶏肉のピリ辛炒め|meat|sc|120g|spicy oily|c08|辣炒鸡丁
+宫保虾球|Kung pao shrimp|エビの宮保風炒め|fish|sc|100g|spicy sugar|c08|宫爆虾球
+宫保杏鲍菇|Kung pao king oyster mushrooms|エリンギの宮保風炒め|veg|sc|120g|spicy sugar|c08|宫爆杏鲍菇
+麻辣火锅|Sichuan spicy hot pot|四川麻辣火鍋|soup|sc|250g|spicy oily salt|c09|牛油火锅 红汤火锅 重庆火锅 麻辣锅 malahuoguo
+鸳鸯火锅|Split hot pot with spicy and mild broths|紅白二色火鍋|soup|sc|250g|spicy oily salt|c09|鸳鸯锅
+川味鱼火锅|Sichuan fish hot pot|四川風魚の火鍋|soup|sc|250g|spicy oily salt|c09|冷锅鱼 麻辣鱼锅
+毛肚火锅|Beef tripe hot pot|牛ハチノスの火鍋|soup|sc|200g|spicy oily salt|c09|重庆毛肚锅
+贵州酸汤鱼|Guizhou sour fish hot pot|貴州風の酸っぱい魚鍋|soup|yun|230g|spicy acid salt|c09|凯里酸汤鱼 红酸汤
+羊蝎子火锅|Lamb spine hot pot|羊の背骨鍋|soup|north|220g|oily salt spicy|c09|北京羊蝎子
+鸡公煲|Spicy chicken casserole|鶏肉のピリ辛土鍋煮|meat|cn|180g|spicy oily salt|c09|重庆鸡公煲
+牛肉面|Beef noodle soup|牛肉麺|grain|cn|300g|salt|c10|牛肉汤面 niuroumian
+兰州牛肉面|Lanzhou hand-pulled beef noodles|蘭州牛肉拉麺|grain|nw|300g|salt spicy|c10|兰州拉面 牛肉拉面 甘肃
+红烧牛肉面|Braised beef noodle soup|牛肉の醤油煮込み麺|grain|cn|300g|salt oily|c10|台湾牛肉面
+牛腩面|Beef brisket noodle soup|牛バラ煮込み麺|grain|gd|300g|salt oily|c10|港式牛腩面
+刀削面|Knife-cut noodles in broth|刀削麺|grain|north|280g|salt|c10|山西 大同刀削面
+羊肉烩面|Henan lamb noodle soup|河南風羊肉の幅広麺|grain|cn|300g|salt oily|c10|河南 郑州烩面
+片儿川|Hangzhou noodles with pork and bamboo shoots|杭州風豚肉とタケノコの汁麺|grain|zj|300g|salt|c10|杭州 片儿川面
+阳春面|Yangchun noodle soup|上海風かけ中華麺|grain|cn|260g|salt|c10|上海 光面 清汤面
+西红柿鸡蛋面|Tomato and egg noodles|トマト卵麺|grain|cn|280g|acid|c10|番茄鸡蛋面
+苏式焖肉面|Suzhou braised pork noodles|蘇州風豚の角煮麺|grain|js|300g|oily salt|c10|苏州汤面
+安徽牛肉板面|Anhui beef banmian|安徽風牛肉のピリ辛平麺|grain|ah|300g|salt spicy oily|c10|太和板面
+重庆小面|Chongqing spicy noodles|重慶小麺|grain|sc|250g|spicy salt oily|c10|麻辣小面
+方便面|Instant noodle soup|インスタントラーメン|grain|cn|300g|salt oily processed|c10|泡面 速食面 桶面 方便面饼 碗面
+白切鸡|White-cut chicken|広東風ゆで鶏|meat|gd|100g||c11|白斩鸡 baiqieji
+葱油鸡|Chicken with scallion oil|鶏肉のネギ油がけ|meat|cn|100g|oily|c11|葱油淋鸡
+盐焗鸡|Salt-baked chicken|鶏の塩釜焼き|meat|gd|90g|salt|c11|客家盐焗鸡
+文昌鸡（白切）|Poached Wenchang chicken|文昌鶏の湯引き|meat|cn|100g||c11|海南 白切文昌鸡
+海南鸡饭|Hainanese chicken rice|海南チキンライス|grain|cn|240g|oily salt|c11|海南鸡油饭
+南京盐水鸭|Nanjing salted duck|南京塩水鴨|meat|js|80g|salt oily|c11|桂花鸭 金陵盐水鸭
+白切鹅|Poached goose|広東風ゆでガチョウ|meat|gd|90g|oily|c11|白斩鹅
+白切羊肉|Poached mutton slices|ゆで羊肉の薄切り|meat|cn|90g|oily|c11|白煮羊肉
+排骨汤|Pork rib soup|豚スペアリブのスープ|soup|cn|220ml||c12|清炖排骨汤 paigutang
+玉米排骨汤|Corn and pork rib soup|トウモロコシとスペアリブのスープ|soup|gd|250ml||c12|胡萝卜玉米排骨汤
+莲藕排骨汤|Lotus root and pork rib soup|レンコンとスペアリブのスープ|soup|cn|250ml||c12|湖北 藕汤 排骨藕汤
+冬瓜排骨汤|Winter melon and pork rib soup|冬瓜とスペアリブのスープ|soup|cn|250ml||c12|排骨冬瓜汤
+海带排骨汤|Kelp and pork rib soup|昆布とスペアリブのスープ|soup|cn|250ml||c12|海带结排骨汤
+山药排骨汤|Chinese yam and pork rib soup|山芋とスペアリブのスープ|soup|cn|250ml||c12|淮山排骨汤
+萝卜排骨汤|Daikon and pork rib soup|大根とスペアリブのスープ|soup|cn|250ml||c12|白萝卜排骨汤
+腌笃鲜|Pork and bamboo shoot soup|塩漬け豚肉とタケノコのスープ|soup|cn|200ml|salt oily processed|c12|上海 春笋咸肉汤
+排骨酥汤|Crispy pork rib soup|揚げスペアリブのスープ|soup|cn|200ml|fried salt|c12|台湾 排骨酥
+虾仁炒饭|Shrimp fried rice|エビチャーハン|grain|cn|200g|oily|c13|鲜虾炒饭 xiarenchaofan
+蛋炒饭|Egg fried rice|卵チャーハン|grain|cn|200g|oily|c13|鸡蛋炒饭 danchaofan
+扬州炒饭|Yangzhou fried rice|揚州チャーハン|grain|js|200g|oily salt|c13|什锦炒饭 扬州蛋炒饭
+火腿炒饭|Ham fried rice|ハムチャーハン|grain|cn|200g|oily salt processed|c13|火腿蛋炒饭
+腊肠炒饭|Chinese sausage fried rice|広東ソーセージのチャーハン|grain|gd|200g|oily salt processed|c13|香肠炒饭
+菠萝炒饭|Pineapple fried rice|パイナップルチャーハン|grain|yun|200g|oily acid|c13|傣味 菠萝饭
+牛肉炒饭|Beef fried rice|牛肉チャーハン|grain|cn|200g|oily|c13|黑椒牛肉炒饭
+酱油炒饭|Soy sauce fried rice|醤油チャーハン|grain|cn|200g|oily salt|c13|老抽炒饭
+咸鱼鸡粒炒饭|Salted fish and chicken fried rice|塩漬け魚と鶏のチャーハン|grain|gd|180g|salt oily processed|c13|港式咸鱼炒饭
+新疆抓饭|Xinjiang lamb pilaf|ウイグル風羊肉ピラフ|grain|nw|220g|oily|c13|手抓饭 羊肉抓饭
+腊味煲仔饭|Clay pot rice with cured meats|広東風干し肉の土鍋ご飯|grain|gd|220g|oily salt processed|c13|腊肠煲仔饭
+香菇滑鸡煲仔饭|Clay pot rice with chicken and mushrooms|鶏とシイタケの土鍋ご飯|grain|gd|220g|salt oily|c13|冬菇鸡煲仔饭
+饺子|Boiled Chinese dumplings|水餃子|grain|north|180g||c14|水饺 煮饺子 jiaozi shuijiao
+猪肉白菜饺子|Pork and cabbage dumplings|豚肉と白菜の水餃子|grain|north|180g||c14|白菜猪肉水饺
+韭菜鸡蛋饺子|Chive and egg dumplings|ニラと卵の水餃子|grain|north|180g||c14|韭菜鸡蛋水饺
+猪肉芹菜饺子|Pork and celery dumplings|豚肉とセロリの水餃子|grain|north|180g||c14|芹菜猪肉水饺
+三鲜饺子|Pork, shrimp and egg dumplings|三鮮水餃子|grain|north|180g||c14|三鲜水饺
+牛肉饺子|Beef dumplings|牛肉水餃子|grain|north|180g||c14|牛肉大葱水饺
+羊肉饺子|Lamb dumplings|羊肉水餃子|grain|nw|180g|oily|c14|羊肉大葱水饺
+鲅鱼饺子|Spanish mackerel dumplings|サワラの水餃子|grain|sd|180g||c14|胶东 鲅鱼水饺
+蒸饺|Steamed dumplings|蒸し餃子|grain|cn|150g||c14|蒸饺子
+素三鲜蒸饺|Vegetable and egg dumplings|野菜と卵の蒸し餃子|grain|cn|150g||c14|素蒸饺
+酸菜猪肉饺子|Pickled cabbage and pork dumplings|発酵白菜と豚肉の水餃子|grain|north|150g|acid salt|c14|东北酸菜饺子
+速冻水饺（煮熟）|Frozen dumplings, cooked|冷凍水餃子（加熱後）|grain|cn|150g|salt|c14|速冻饺子
+锅贴|Pan-fried potstickers|鍋貼（焼き餃子）|grain|north|120g|oily|c15|煎饺 guotie
+牛肉锅贴|Beef potstickers|牛肉の焼き餃子|grain|js|120g|oily|c15|南京牛肉锅贴
+韭菜盒子|Pan-fried chive pockets|ニラ玉のおやき|grain|north|100g|oily|c15|韭菜合子
+生煎包|Shanghai pan-fried buns|上海焼き小籠包|grain|cn|120g|oily|c15|生煎馒头 上海生煎
+水煎包|Shallow-fried stuffed buns|水煎包（蒸し焼き肉まん）|grain|sd|120g|oily|c15|山东水煎包
+煎馄饨|Pan-fried wontons|焼きワンタン|grain|cn|120g|oily|c15|生煎馄饨
+鲜肉包子|Steamed pork buns|豚まん|grain|cn|100g|oily|c16|大肉包 肉包子 包子 baozi
+香菇青菜包|Bok choy and shiitake buns|青菜とシイタケの中華まん|grain|cn|100g||c16|菜包子 素菜包
+叉烧包|Char siu bao|チャーシューまん|grain|gd|90g|sugar salt|c16|蜜汁叉烧包 cha siu bao
+豆沙包|Red bean buns|あんまん|sweet|cn|80g|sugar gas|c16|红豆包
+奶黄包|Custard buns|カスタードまん|sweet|gd|80g|sugar dairy|c16|奶皇包
+流沙包|Salted egg yolk custard buns|とろける塩卵カスタードまん|sweet|gd|65g|sugar dairy oily|c16|咸蛋黄流沙包
+三丁包|Yangzhou three-dice buns|揚州三丁まん|grain|js|100g|oily|c16|扬州三丁包
+酱肉包|Savory sauced pork buns|味噌風味の豚まん|grain|sc|100g|salt oily|c16|酱肉包子
+粉丝包|Glass noodle buns|春雨まん|grain|cn|100g||c16|粉条包子
+糖三角|Brown sugar triangle buns|黒糖入り三角まん|sweet|north|75g|sugar|c16|糖包
+葱油花卷|Steamed scallion rolls|ネギ油の花巻|grain|north|90g||c16|葱花卷
+葱油饼|Scallion pancakes|葱油餅|grain|cn|90g|oily salt|c17|葱花饼 congyoubing
+千层饼|Layered flatbread|中華風層焼きパン|grain|north|90g|oily|c17|多层烙饼
+手抓饼|Flaky griddle pancake|手抓餅（サクサク薄焼き）|grain|cn|90g|oily salt|c17|台湾手抓饼
+酱香饼|Savory sauce flatbread|ピリ辛味噌だれの薄焼き|grain|cn|90g|oily salt spicy|c17|土家酱香饼
+鸡蛋灌饼|Egg-stuffed flatbread|卵入り中華薄焼きパン|grain|cn|130g|oily salt|c17|鸡蛋饼
+牛肉馅饼|Beef-stuffed pancakes|牛肉のおやき|grain|north|120g|oily|c17|牛肉饼
+麻酱烧饼|Sesame paste flatbread|ゴマだれ入り焼きパン|grain|north|80g|oily|c17|北京芝麻烧饼
+缙云烧饼|Jinyun pork and preserved greens flatbread|縉雲の漬け菜と豚肉の焼きパン|grain|zj|90g|oily salt|c17|梅干菜烧饼
+黄山烧饼|Huangshan flaky pork pies|黄山の豚肉入りパイ|grain|ah|60g|oily salt|c17|蟹壳黄 梅干菜饼
+锅盔|Baked guokui flatbread|鍋盔（中国風焼きパン）|grain|nw|90g||c17|陕西锅盔
+烤馕|Xinjiang baked naan|新疆ナン|grain|nw|90g|salt|c17|馕饼 新疆烤馕
+鸡蛋软饼|Soft egg pancakes|卵のやわらか薄焼き|grain|cn|100g||c17|面糊鸡蛋饼
+油条|Youtiao fried dough sticks|油条（中華揚げパン）|snack|cn|50g|fried salt|c18|油炸鬼 油果子 youtiao
+油饼|Deep-fried dough pancake|中華揚げ平パン|snack|north|60g|fried salt|c18|北京油饼
+麻花|Twisted fried dough|麻花（揚げかりんとう）|snack|north|40g|fried sugar|c18|天津大麻花
+糖油饼|Sugar-crusted fried pancake|黒糖揚げパン|snack|north|55g|fried sugar|c18|北京糖油饼
+馓子|Crispy fried dough strands|揚げ細麺菓子|snack|cn|30g|fried|c18|散子
+炸糕|Fried glutinous rice cakes|あん入り揚げもち|sweet|north|60g|fried sugar|c18|耳朵眼炸糕 天津
+油墩子|Fried radish fritters|千切り大根の揚げ餅|snack|cn|80g|fried salt|c18|上海萝卜丝饼
+面窝|Wuhan fried rice rings|武漢の米粉揚げリング|snack|cn|65g|fried|c18|武汉面窝
+炸馒头片|Deep-fried mantou slices|揚げマントウスライス|snack|cn|65g|fried|c18|炸馍片
+鲜虾肠粉|Shrimp rice noodle rolls|エビの腸粉|grain|gd|150g|salt|c19|虾仁肠粉 广东肠粉
+牛肉肠粉|Beef rice noodle rolls|牛肉の腸粉|grain|gd|150g|salt|c19|牛肉拉肠
+鸡蛋肠粉|Egg rice noodle rolls|卵の腸粉|grain|gd|150g|salt|c19|鸡蛋拉肠
+叉烧肠粉|Char siu rice noodle rolls|チャーシューの腸粉|grain|gd|150g|salt sugar|c19|叉烧拉肠
+斋肠粉|Plain rice noodle rolls|具なしの腸粉|grain|gd|130g||c19|白肠粉 猪肠粉
+炸两|Rice noodle rolls with fried dough|油条入り腸粉|grain|gd|110g|fried salt|c19|油条肠粉
+卷筒粉|Guangxi stuffed rice rolls|広西風米粉巻き|grain|yun|140g||c19|南宁卷筒粉
+鲜肉馄饨|Pork wonton soup|豚肉ワンタンスープ|grain|cn|230g|salt|c20|肉馅馄饨 馄饨 huntun
+鲜虾云吞面|Shrimp wonton noodle soup|エビワンタン麺|grain|gd|280g|salt|c20|广式云吞面 竹升面
+荠菜馄饨|Shepherd's purse and pork wontons|ナズナと豚のワンタン|grain|cn|230g|salt|c20|上海菜肉大馄饨
+虾仁馄饨|Shrimp wonton soup|エビワンタンスープ|grain|cn|230g|salt|c20|虾肉小馄饨
+清汤抄手|Wontons in clear broth|四川風澄ましワンタン|grain|sc|230g||c20|龙抄手
+沙县扁肉|Shaxian pork wontons|沙県風豚ワンタン|grain|fj|220g|salt|c20|沙县小吃 扁食
+福州肉燕|Fuzhou pork wrapper dumplings|福州肉燕（豚肉の皮のワンタン）|grain|fj|180g|salt|c20|太平燕 燕皮馄饨
+红油抄手|Sichuan wontons in chili oil|四川風ラー油ワンタン|grain|sc|150g|spicy oily salt|c21|红油馄饨
+钟水饺|Chengdu chili oil dumplings|成都風ピリ辛水餃子|grain|sc|140g|spicy oily sugar|c21|成都钟水饺
+酸汤水饺|Sour and spicy dumpling soup|酸辣スープ水餃子|grain|nw|220g|acid spicy salt|c21|西安酸汤饺子
+麻辣拌馄饨|Dry-tossed mala wontons|麻辣和えワンタン|grain|sc|150g|spicy oily salt|c21|干拌抄手
+炒面|Chinese chow mein|中華焼きそば|grain|cn|200g|oily salt|c22|家常炒面 chaomian
+豉油皇炒面|Cantonese soy sauce chow mein|広東風醤油焼きそば|grain|gd|200g|oily salt|c22|港式豉油炒面
+干炒牛河|Beef chow fun|牛肉と幅広米麺炒め|grain|gd|200g|oily salt|c22|干炒牛肉河粉
+厦门炒米粉|Xiamen stir-fried rice vermicelli|アモイ風焼きビーフン|grain|fj|200g|oily salt|c22|福建炒米粉
+炒粿条|Stir-fried flat rice noodles|潮州風米麺炒め|grain|gd|200g|oily salt|c22|广东炒粿条
+上海粗炒面|Shanghai thick fried noodles|上海焼きうどん|grain|cn|200g|oily salt|c22|上海炒面
+豆角焖面|Braised noodles with green beans|インゲンと豚の蒸し煮麺|grain|north|220g|salt oily|c22|扁豆焖面
+新疆炒米粉|Xinjiang chili rice noodles|新疆風激辛米麺炒め|grain|nw|200g|salt spicy oily|c22|新疆鸡肉炒粉
+炒方便面|Stir-fried instant noodles|インスタント焼きそば|grain|cn|200g|oily salt processed|c22|炒泡面
+炒年糕|Stir-fried rice cakes|中華もち炒め|grain|zj|180g|oily salt|c22|宁波炒年糕
+过桥米线|Yunnan crossing-the-bridge noodles|雲南過橋米線|grain|yun|300g|oily salt|c23|蒙自米线 云南过桥米线
+小锅米线|Kunming small-pot rice noodles|昆明風土鍋米線|grain|yun|280g|spicy salt|c23|云南小锅米线
+桂林米粉|Guilin rice noodles|桂林ビーフン|grain|yun|250g|salt oily|c23|桂林卤粉 广西
+螺蛳粉|Liuzhou river snail rice noodles|柳州タニシ米麺|grain|yun|270g|acid spicy salt oily|c23|广西 柳州螺丝粉 luosifen
+老友粉|Nanning laoyou rice noodles|南寧風酸辣米麺|grain|yun|270g|acid spicy salt|c23|广西南宁老友粉
+常德牛肉粉|Changde beef rice noodles|常徳風牛肉米麺|grain|hn|280g|spicy salt|c23|湖南牛肉粉
+长沙肉丝粉|Changsha pork rice noodles|長沙風細切り豚肉米麺|grain|hn|280g|salt|c23|湖南米粉 长沙米粉
+衡阳鱼粉|Hengyang fish rice noodles|衡陽風魚スープ米麺|grain|hn|280g|salt|c23|衡阳渔粉
+沙茶面|Xiamen shacha noodles|アモイ風サテ麺|grain|fj|260g|oily salt spicy|c23|厦门沙茶面
+莆田卤面|Putian braised noodles|莆田風具だくさん煮込み麺|grain|fj|280g|salt|c23|兴化卤面
+海南粉|Hainan rice noodles|海南風和え米麺|grain|cn|220g|salt|c23|海口海南粉
+潮汕粿条汤|Teochew flat rice noodle soup|潮州風米麺スープ|grain|gd|280g|salt|c23|牛肉丸粿条
+南昌拌粉|Nanchang tossed rice noodles|南昌風和えビーフン|grain|cn|200g|spicy oily salt|c23|江西拌粉
+热干面|Wuhan sesame noodles|武漢熱乾麺|grain|cn|180g|oily salt|c24|武汉热干面 芝麻酱面 reganmian
+炸酱面|Beijing fried bean sauce noodles|北京ジャージャー麺|grain|north|220g|oily salt|c24|老北京炸酱面 zhajiangmian
+担担面|Sichuan dan dan noodles|四川担々麺|grain|sc|180g|spicy oily salt|c24|成都担担面 dandanmian
+葱油拌面|Scallion oil noodles|ネギ油和え麺|grain|cn|180g|oily salt|c24|上海葱油面
+麻酱凉面|Cold sesame paste noodles|ごまだれ冷やし和え麺|grain|north|180g|oily salt|c24|北京麻酱面
+鸡丝凉面|Cold noodles with shredded chicken|蒸し鶏の冷やし麺|grain|sc|200g|spicy oily|c24|四川凉面
+油泼面|Hot oil noodles|熱々の油がけ幅広麺|grain|nw|200g|spicy oily salt|c24|陕西油泼扯面 Biangbiang面
+宜宾燃面|Yibin burning noodles|宜賓の辛口和え麺|grain|sc|180g|spicy oily salt|c24|四川燃面
+沙县拌面|Shaxian peanut noodles|沙県風ピーナッツ和え麺|grain|fj|180g|oily salt|c24|沙县小吃 花生酱拌面
+新疆拌面|Xinjiang laghman|ウイグルのラグマン|grain|nw|240g|oily salt|c24|新疆拉条子 过油肉拌面
+凉皮|Shaanxi cold skin noodles|陝西涼皮|grain|nw|200g|acid spicy oily salt|c24|陕西凉皮 秦镇米皮
+酸辣粉|Hot and sour glass noodles|酸辣春雨|grain|sc|240g|spicy acid oily salt|c25|重庆酸辣粉 suanlafen
+鸭血粉丝汤|Nanjing duck blood vermicelli soup|南京風鴨血春雨スープ|grain|js|260g|salt|c25|南京鸭血粉丝汤
+花甲粉|Clam vermicelli soup|アサリの春雨スープ|grain|cn|240g|spicy salt|c25|锡纸花甲粉
+绵阳米粉|Mianyang rice vermicelli|綿陽風米麺|grain|sc|260g|spicy salt|c25|四川绵阳米粉
+蚂蚁上树|Glass noodles with minced pork|春雨と豚そぼろのピリ辛炒め|grain|sc|130g|oily salt spicy|c25|肉末粉丝
+伤心凉粉|Sichuan spicy jelly noodles|四川風激辛リャンフェン|snack|sc|130g|spicy oily salt|c25|川北凉粉
+贵阳酸辣米粉|Guiyang sour and spicy rice noodles|貴陽風酸辣米麺|grain|yun|240g|spicy acid salt|c25|贵州酸辣粉
+红油面皮|Chili oil wheat noodles|ラー油和え幅広麺|grain|sc|180g|oily spicy salt|c25|方便面皮
+北京烤鸭|Peking duck|北京ダック|meat|north|85g|oily|c26|北京片皮鸭 烤鸭 beijingkaoya
+广式烧鸭|Cantonese roast duck|広東風ローストダック|meat|gd|85g|oily salt|c26|广东烤鸭
+广式烧鹅|Cantonese roast goose|広東風ローストグース|meat|gd|85g|oily salt|c26|深井烧鹅
+樟茶鸭|Tea-smoked duck|樟茶鴨（茶葉の燻製鴨）|meat|sc|80g|oily salt processed|c26|四川樟茶鸭
+杭州酱鸭|Hangzhou soy-cured duck|杭州風醤油漬け鴨|meat|zj|65g|oily salt processed|c26|杭帮酱鸭
+啤酒鸭|Beer-braised duck|鴨肉のビール煮|meat|hn|90g|spicy oily salt alcohol|c26|湘味啤酒鸭
+姜母鸭|Ginger-braised duck|鴨肉のショウガ煮|meat|fj|100g|oily|c26|闽南姜母鸭
+蜜汁叉烧|Honey-glazed char siu|蜜だれチャーシュー|meat|gd|75g|salt sugar oily|c27|港式叉烧 叉烧肉 char siu
+叉烧饭|Char siu over rice|チャーシュー丼|grain|gd|220g|salt sugar oily|c27|港式叉烧饭
+脆皮烧肉|Crispy roast pork belly|皮付き豚バラのパリパリ焼き|meat|gd|65g|salt oily|c27|广式烧肉 烧腩仔
+烤乳猪|Cantonese roast suckling pig|子豚の丸焼き|meat|gd|65g|oily salt|c27|脆皮乳猪
+腊肉|Chinese cured pork|中華干し豚肉|meat|hn|35g|salt processed oily|c27|烟熏腊肉
+广式腊肠|Cantonese dried sausage|広東ソーセージ|meat|gd|35g|salt sugar processed oily|c27|广味香肠 腊肠
+哈尔滨红肠|Harbin smoked sausage|ハルビンの燻製ソーセージ|meat|north|40g|salt processed oily|c27|东北红肠
+猪肉脯|Sweet pork jerky|豚肉の甘辛ジャーキー|snack|js|25g|sugar salt processed|c27|靖江肉脯 猪肉干
+脆皮鸡|Cantonese crispy chicken|広東風パリパリ揚げ鶏|meat|gd|90g|fried salt|c28|脆皮炸子鸡
+道口烧鸡|Daokou spiced chicken|道口風スパイス煮鶏|meat|cn|90g|salt oily|c28|河南烧鸡
+德州扒鸡|Dezhou braised chicken|徳州風煮込み鶏|meat|sd|90g|salt oily|c28|五香脱骨扒鸡
+叫花鸡|Beggar's chicken|乞食鶏（泥包み焼き）|meat|js|110g||c28|常熟叫花鸡
+豉油鸡|Soy sauce chicken|鶏肉の醤油煮|meat|gd|90g|salt|c28|酱油鸡
+烤鸡翅|Roasted chicken wings|手羽先のロースト|meat|cn|80g|oily salt|c28|蜜烤翅
+烤鸡腿|Roasted chicken leg|鶏もも肉のロースト|meat|cn|110g|oily salt|c28|烤大鸡腿
+炸鸡排|Fried chicken cutlet|台湾風大判フライドチキン|snack|cn|90g|fried salt|c28|大鸡排 台湾鸡排
+盐酥鸡|Taiwanese popcorn chicken|台湾風鶏の唐揚げ|snack|cn|70g|fried salt|c28|咸酥鸡 鸡米花
+香菇焖鸡|Braised chicken with shiitake|鶏肉とシイタケの煮込み|meat|cn|130g||c29|香菇烧鸡
+黄焖鸡|Braised chicken with peppers|黄燜鶏（鶏肉の醤油煮）|meat|sd|150g|oily salt|c29|济南黄焖鸡
+黄焖鸡米饭|Huangmen chicken with rice|黄燜鶏とご飯のセット|grain|sd|260g|oily salt|c29|黄焖鸡饭
+小鸡炖蘑菇|Dongbei chicken and mushroom stew|東北風鶏とキノコの煮込み|meat|north|160g|salt|c29|东北菜 榛蘑炖鸡
+土豆烧鸡|Chicken and potato stew|鶏肉とジャガイモの煮物|meat|cn|150g||c29|土豆炖鸡
+板栗烧鸡|Braised chicken with chestnuts|鶏肉と栗の煮込み|meat|cn|150g||c29|栗子鸡
+三杯鸡|Three-cup chicken|三杯鶏|meat|cn|100g|oily sugar salt alcohol|c29|江西 台湾 三杯鸡
+大盘鸡|Xinjiang big plate chicken|新疆大盤鶏|meat|nw|160g|spicy oily salt|c29|新疆沙湾大盘鸡
+地锅鸡|Xuzhou pot chicken with flatbread|徐州風鶏煮込みと薄焼きパン|meat|js|180g|spicy oily salt|c29|徐州地锅鸡
+可乐鸡翅|Cola-glazed chicken wings|手羽先のコーラ煮|meat|cn|80g|sugar oily salt|c29|可乐翅中
+辣子鸡|Chongqing chili chicken|重慶風鶏肉の唐辛子炒め|meat|sc|90g|spicy fried salt|c30|歌乐山辣子鸡
+贵州辣子鸡|Guizhou chili paste chicken|貴州風唐辛子味噌チキン|meat|yun|100g|spicy oily salt|c30|糍粑辣椒鸡
+辣炒鸡杂|Chicken giblets with chilies|鶏もつの唐辛子炒め|meat|hn|90g|spicy oily salt|c30|湘辣鸡杂
+东安子鸡|Dong'an vinegar chicken|東安風鶏肉の酢炒め|meat|hn|110g|spicy acid|c30|东安鸡
+永州血鸭|Yongzhou spiced duck with blood sauce|永州風鴨肉の血ソース炒め|meat|hn|90g|spicy oily salt|c30|零陵血鸭
+干锅鸡翅|Chicken wing dry pot|手羽先の汁なし火鍋|meat|sc|100g|spicy oily salt|c30|香辣鸡翅
+尖椒兔|Rabbit stir-fried with hot peppers|ウサギ肉の青唐辛子炒め|meat|sc|90g|spicy oily salt|c30|自贡鲜锅兔
+口水鸡|Sichuan chicken in chili sauce|よだれ鶏|meat|sc|90g|spicy oily salt|c31|红油口水鸡 koushuiji
+棒棒鸡|Bang bang chicken|棒棒鶏|meat|sc|90g|oily spicy|c31|乐山棒棒鸡
+椒麻鸡|Chicken with Sichuan pepper dressing|鶏肉の山椒だれ和え|meat|nw|100g|spicy salt|c31|新疆椒麻鸡
+夫妻肺片|Sliced beef and tripe in chili oil|牛肉とモツのラー油和え|meat|sc|85g|spicy oily salt|c31|红油肺片
+蒜泥白肉|Sliced pork with chili garlic sauce|ゆで豚のニンニク辛味だれ|meat|sc|85g|oily spicy salt|c31|蒜蓉白肉
+凉拌猪耳|Sliced pig ears in chili sauce|ミミガーのピリ辛和え|meat|cn|70g|spicy salt|c31|红油耳片
+钵钵鸡|Leshan skewers in chili oil|楽山風冷製串のラー油漬け|snack|sc|120g|spicy oily salt|c31|乐山钵钵鸡
+辣椒炒肉|Hunan pork with fresh chilies|湖南風豚肉の青唐辛子炒め|meat|hn|120g|spicy oily salt|c32|农家小炒肉 辣椒炒肉片
+青椒肉丝|Shredded pork with bell peppers|青椒肉絲|meat|cn|130g||c32|青椒炒肉丝
+回锅肉|Twice-cooked pork|回鍋肉|meat|sc|100g|oily spicy salt|c32|蒜苗回锅肉 huiguorou
+盐煎肉|Sichuan salt-fried pork|四川風豚肉の塩炒め|meat|sc|100g|oily spicy salt|c32|生爆盐煎肉
+蒜苔炒肉|Pork with garlic scapes|ニンニクの芽と豚肉の炒め物|meat|cn|130g||c32|蒜薹炒肉丝
+小炒黄牛肉|Hunan beef with chilies|湖南風牛肉の唐辛子炒め|meat|hn|100g|spicy oily salt|c32|湖南小炒牛肉
+青椒炒腊肉|Cured pork with green chilies|干し豚肉と青唐辛子炒め|meat|hn|85g|salt processed oily spicy|c32|辣椒炒腊肉
+辣椒炒香干|Chilies with pressed tofu|干し豆腐と唐辛子の炒め物|veg|hn|110g|spicy salt|c32|青椒炒香干
+鱼香肉丝|Yuxiang shredded pork|豚肉の四川風甘酢辛味炒め|meat|sc|120g|spicy sugar acid salt|c33|鱼香肉丝 yuxiangrousi
+木须肉|Moo shu pork|豚肉と卵とキクラゲの炒め物|meat|north|140g||c33|木樨肉 木耳炒肉
+京酱肉丝|Shredded pork in sweet bean sauce|北京風豚肉の甘味噌炒め|meat|north|105g|salt sugar|c33|北京酱肉丝
+榨菜炒肉丝|Pork with pickled mustard stem|ザーサイと細切り豚肉炒め|meat|cn|90g|salt|c33|榨菜肉丝
+笋丝炒肉|Shredded pork with bamboo shoots|豚肉とタケノコの細切り炒め|meat|cn|130g||c33|冬笋肉丝
+芹菜炒肉丝|Pork strips with celery|豚肉とセロリ炒め|meat|cn|130g||c33|芹菜肉丝
+炒合菜|Stir-fried mixed vegetables with pork|豚肉と五目野菜の炒め物|meat|north|150g||c33|北京炒合菜
+烂肉豇豆|Ground pork with pickled long beans|ササゲの漬物と豚そぼろ炒め|meat|sc|90g|spicy salt acid|c33|酸豆角炒肉末
+糖醋排骨|Sweet and sour pork ribs|スペアリブの甘酢あん|meat|cn|90g|sugar acid oily|c34|糖醋小排
+蒜香排骨|Crispy garlic spare ribs|スペアリブのニンニク揚げ|meat|gd|85g|fried salt|c34|蒜香骨
+豉汁蒸排骨|Pork ribs steamed with black beans|スペアリブの豆豉蒸し|meat|gd|100g|oily salt|c34|豆豉排骨 豉汁排骨
+椒盐排骨|Salt and pepper ribs|スペアリブの塩コショウ揚げ|meat|gd|85g|fried salt|c34|椒盐骨
+红烧排骨|Soy-braised pork ribs|スペアリブの醤油煮|meat|cn|100g|oily salt|c34|红烧肋排
+京都排骨|Peking sauce pork chops|豚スペアリブの甘酸っぱいソース和え|meat|gd|90g|sugar fried acid salt|c34|京都骨
+桥头排骨|Qiaotou fried pork ribs|橋頭風スペアリブ揚げ|snack|cn|75g|fried salt|c34|炸排骨
+醉排骨|Fuzhou sweet and sour pork ribs|福州風甘酢スペアリブ|meat|fj|90g|acid sugar fried|c34|福州醉排骨
+糖醋里脊|Sweet and sour pork tenderloin|豚ヒレ肉の甘酢あん|meat|sd|100g|fried sugar acid|c35|糖醋肉
+锅包肉|Dongbei crispy sweet and sour pork|東北風豚肉の甘酢揚げ|meat|north|90g|fried sugar acid|c35|东北锅包肉
+咕咾肉|Cantonese sweet and sour pork|広東風酢豚|meat|gd|100g|fried sugar acid|c35|菠萝咕噜肉 古老肉
+荔枝肉|Lychee-shaped sweet and sour pork|福州風ライチ形酢豚|meat|fj|100g|fried sugar acid|c35|福州荔枝肉
+溜肉段|Dongbei crispy pork with peppers|東北風揚げ豚肉のあんかけ|meat|north|100g|fried salt|c35|东北熘肉段
+小酥肉|Sichuan crispy pork strips|四川風豚肉のカリカリ揚げ|snack|sc|75g|fried salt|c35|现炸酥肉 四川酥肉
+软炸里脊|Soft-battered fried pork|豚ヒレ肉のやわらか衣揚げ|meat|sd|90g|fried|c35|炸里脊
+土豆炖牛肉|Beef and potato stew|牛肉とジャガイモの煮込み|meat|cn|150g||c36|土豆烧牛肉
+番茄牛腩|Tomato beef brisket|牛バラ肉のトマト煮込み|meat|cn|150g|acid oily|c36|西红柿炖牛腩
+萝卜牛腩|Beef brisket with daikon|牛バラ肉と大根の煮込み|meat|gd|150g|oily|c36|柱侯牛腩
+红烧牛肉|Red-braised beef|牛肉の醤油煮込み|meat|cn|110g|salt oily|c36|红焖牛肉
+咖喱牛腩|Cantonese curry beef brisket|広東風牛バラ肉のカレー煮|meat|gd|130g|spicy oily salt|c36|港式咖喱牛腩
+萝卜牛杂|Beef offal and daikon|牛もつと大根の煮込み|snack|gd|120g|oily salt|c36|广式牛杂
+酱牛肉|Soy-braised sliced beef|牛すね肉の醤油煮|meat|north|80g|salt|c36|卤牛肉 酱牛腱
+红焖羊肉|Red-braised mutton|羊肉の醤油煮込み|meat|cn|110g|oily salt|c36|河南红焖羊肉
+黑椒牛柳|Black pepper beef strips|牛ヒレ肉の黒コショウ炒め|meat|gd|110g|spicy salt|c37|黑椒牛肉 黑椒牛柳粒
+蚝油牛肉|Beef with oyster sauce|牛肉のオイスターソース炒め|meat|gd|110g|salt|c37|蚝油牛柳
+杭椒牛柳|Beef strips with Hangzhou peppers|牛ヒレ肉と杭椒の炒め物|meat|zj|115g|spicy salt|c37|杭椒牛肉
+芹菜炒牛肉|Beef with celery|牛肉とセロリ炒め|meat|cn|130g||c37|西芹牛肉
+葱爆羊肉|Mutton with scallions|羊肉のネギ炒め|meat|north|110g|oily|c37|京葱爆羊肉
+孜然羊肉|Cumin lamb|羊肉のクミン炒め|meat|nw|100g|spicy oily salt|c37|孜然羊肉片
+干煸牛肉丝|Dry-fried shredded beef|牛肉の四川風細切り炒め|meat|sc|90g|oily spicy salt|c37|四川干煸牛肉
+沙茶牛肉|Beef with shacha sauce|牛肉の沙茶醤炒め|meat|gd|110g|oily salt|c37|潮汕沙茶牛肉
+羊肉串|Grilled lamb skewers|羊肉の串焼き|snack|nw|75g|spicy oily salt|c38|新疆烤羊肉串 羊肉烧烤
+牛肉串|Grilled beef skewers|牛肉の串焼き|snack|cn|70g|spicy salt|c38|烤牛肉串
+烤五花肉串|Grilled pork belly skewers|豚バラの串焼き|snack|cn|60g|oily salt spicy|c38|五花肉烧烤
+烤鸡肉串|Grilled chicken skewers|鶏肉の串焼き|snack|cn|75g|salt|c38|鸡肉烧烤
+烤面筋|Grilled wheat gluten skewers|小麦グルテンの串焼き|snack|cn|60g|spicy oily salt|c38|面筋串
+烤肠|Grilled sausage|焼きソーセージ|snack|cn|45g|processed oily salt|c38|火山石烤肠 台湾烤肠
+淄博烧烤|Zibo barbecue skewers|淄博風串焼き|snack|sd|90g|salt oily spicy|c38|淄博烤肉
+炸串|Chinese deep-fried skewers|中国風揚げ串|snack|cn|65g|fried salt spicy|c38|油炸串串
+烤鸡胗|Grilled chicken gizzards|砂肝の串焼き|snack|cn|65g|salt spicy|c38|烤鸡肫
+红烧狮子头|Braised lion's head meatballs|獅子頭の醤油煮|meat|js|100g|oily salt|c39|红烧大肉圆
+清炖狮子头|Clear-braised lion's head meatball|獅子頭の澄まし煮|meat|js|110g|oily|c39|扬州清炖肉圆
+蟹粉狮子头|Lion's head meatballs with crab roe|カニみそ入り肉団子|meat|js|100g|oily|c39|扬州蟹粉狮子头
+四喜丸子|Four happiness pork meatballs|山東風四喜肉団子|meat|sd|100g|oily salt|c39|红烧丸子
+珍珠丸子|Sticky rice coated pork balls|もち米蒸し肉団子|meat|cn|100g|oily|c39|湖北 糯米肉丸 珍珠圆子
+炸肉丸|Deep-fried pork meatballs|豚肉団子の唐揚げ|meat|cn|75g|fried salt|c39|炸丸子
+炸藕丸子|Fried lotus root balls|レンコン団子揚げ|snack|cn|75g|fried|c39|湖北藕圆子
+清蒸肉饼|Steamed minced pork patty|豚ひき肉の中華蒸し|meat|gd|105g||c40|蒸肉饼
+咸蛋蒸肉饼|Pork patty with salted duck egg|塩漬け卵入り蒸し豚ひき肉|meat|gd|95g|salt oily|c40|咸蛋黄肉饼
+梅菜蒸肉饼|Pork patty with preserved mustard greens|梅菜入り蒸し豚ひき肉|meat|gd|95g|salt|c40|梅干菜肉饼
+马蹄蒸肉饼|Pork patty with water chestnuts|クワイ入り蒸し豚ひき肉|meat|gd|105g||c40|荸荠蒸肉饼
+咸鱼蒸肉饼|Pork patty with salted fish|塩漬け魚入り蒸し豚ひき肉|meat|gd|90g|salt processed|c40|咸鱼肉饼
+香菇蒸肉饼|Pork patty with shiitake mushrooms|シイタケ入り蒸し豚ひき肉|meat|gd|105g||c40|冬菇肉饼
+水煮牛肉|Sichuan beef in chili oil broth|牛肉の四川風辛煮|meat|sc|130g|spicy oily salt|c41|沸腾牛肉 shuizhuniurou
+水煮肉片|Sichuan pork in chili oil broth|豚肉の四川風辛煮|meat|sc|130g|spicy oily salt|c41|川味水煮肉片
+毛血旺|Spicy duck blood and tripe stew|鴨血とモツの麻辣煮|meat|sc|130g|spicy oily salt|c41|重庆毛血旺
+麻辣香锅|Mala dry pot|麻辣香鍋（汁なし火鍋）|meat|sc|160g|spicy oily salt|c41|香辣干锅 麻辣干锅
+酸汤肥牛|Sliced beef in sour chili broth|薄切り牛肉の酸辣煮|meat|cn|130g|spicy oily salt acid|c41|金汤肥牛
+水煮鱼|Sichuan fish in chili oil broth|白身魚の四川風辛煮|fish|sc|130g|spicy oily salt|c41|沸腾鱼 水煮鱼片
+冒菜|Chengdu maocai|成都風麻辣煮込み|soup|sc|200g|spicy oily salt|c41|成都冒菜
+红烧鱼|Red-braised whole fish|魚の丸ごと醤油煮|fish|cn|120g|salt oily|c42|红烧全鱼
+红烧带鱼|Braised hairtail|タチウオの醤油煮|fish|cn|110g|salt oily|c42|红烧刀鱼
+干烧鲫鱼|Sichuan dry-braised crucian carp|フナの四川風辛味煮|fish|sc|105g|salt spicy oily|c42|干烧鱼
+西湖醋鱼|West Lake fish in vinegar sauce|西湖風魚の甘酢あん|fish|zj|115g|acid sugar|c42|杭州西湖醋鱼
+糖醋鲤鱼|Shandong sweet and sour carp|山東風鯉の甘酢あん|fish|sd|100g|fried acid sugar|c42|黄河糖醋鲤鱼
+松鼠鳜鱼|Squirrel-shaped mandarin fish|松鼠桂魚（揚げ魚の甘酢あん）|fish|js|100g|fried sugar acid|c42|松鼠桂鱼 苏州
+臭鳜鱼|Huizhou fermented mandarin fish|徽州風発酵ケツギョの煮込み|fish|ah|90g|salt oily|c42|徽州臭桂鱼 腌鲜鳜鱼
+葱烧海参|Braised sea cucumber with scallions|ナマコのネギ煮込み|fish|sd|90g|salt|c42|鲁菜 葱扒海参
+葱油黄鱼|Yellow croaker with scallion oil|イシモチのネギ油がけ|fish|zj|110g|oily|c42|葱油大黄鱼
+豉汁蒸鳗鱼|Eel steamed with black bean sauce|ウナギの豆豉蒸し|fish|gd|100g|oily salt|c42|豉汁蒸白鳝
+酸菜鱼|Fish with pickled mustard greens|白身魚と漬け菜の酸辣煮|fish|sc|130g|spicy acid salt oily|c43|酸菜鱼片 suancaiyu
+番茄鱼|Fish fillets in tomato broth|白身魚のトマトスープ煮|fish|cn|140g|acid|c43|番茄鱼片 西红柿鱼
+藤椒鱼|Fish with green Sichuan pepper|青花椒風味の魚煮込み|fish|sc|120g|spicy oily salt|c43|青花椒鱼
+糟溜鱼片|Shandong fish in rice wine sauce|白身魚の酒かす風味あんかけ|fish|sd|115g|alcohol|c43|糟熘鱼片
+滑炒鱼片|Wok-tossed fish fillets|白身魚の薄切り炒め|fish|cn|120g||c43|清炒鱼片
+酸萝卜鱼|Fish with pickled daikon|魚と大根の漬物の酸辣煮|fish|sc|125g|acid salt spicy|c43|酸萝卜煮鱼
+剁椒鱼头|Steamed fish head with chopped chilies|魚の頭の唐辛子蒸し|fish|hn|120g|spicy salt|c44|湘菜 剁辣椒鱼头 duojiaoyutou
+双椒鱼头|Fish head with red and green chilies|魚の頭の二色唐辛子蒸し|fish|hn|120g|spicy salt|c44|双色鱼头
+鱼头泡饼|Fish head stew with flatbread|魚の頭の煮込みと平パン|fish|north|180g|oily salt|c44|北京鱼头泡饼
+拆烩鲢鱼头|Braised boneless silver carp head|ハクレンの頭の骨抜き煮込み|fish|js|110g|oily salt|c44|淮扬菜 拆烩鱼头
+香辣烤鱼|Spicy grilled fish|四川風ピリ辛焼き魚|fish|sc|135g|spicy oily salt|c44|重庆万州烤鱼 麻辣烤鱼
+豆豉烤鱼|Grilled fish with fermented black beans|焼き魚の豆豉だれ|fish|sc|130g|oily salt|c44|豉香烤鱼
+白灼虾|Blanched prawns|エビの湯引き|fish|gd|100g||c45|白灼基围虾 水煮虾
+油焖大虾|Shandong oil-braised prawns|山東風大エビの油煮|fish|sd|100g|oily sugar salt|c45|鲁菜 油焖虾
+椒盐虾|Salt and pepper shrimp|エビの塩コショウ揚げ|fish|gd|90g|fried salt|c45|椒盐大虾
+油爆虾|Shanghai quick-fried shrimp|上海風エビの甘辛揚げ炒め|fish|cn|90g|fried sugar salt|c45|油爆河虾
+香辣虾|Spicy wok-fried prawns|エビのピリ辛炒め|fish|sc|95g|spicy oily salt|c45|干锅香辣虾
+盐水河虾|Salt-poached river shrimp|川エビの塩ゆで|fish|js|90g|salt|c45|盐水虾
+蒜蓉开背虾|Butterflied shrimp with garlic|背開きエビのニンニク蒸し|fish|gd|100g||c45|蒜蓉蒸虾
+潮汕生腌虾|Teochew raw marinated shrimp|潮州風生エビの醤油漬け|fish|gd|70g|raw salt|c45|生腌海鲜
+清炒虾仁|Stir-fried shrimp|むきエビのあっさり炒め|fish|cn|100g||c46|滑炒虾仁
+龙井虾仁|Longjing tea shrimp|龍井茶とエビの炒め物|fish|zj|100g|caffeine|c46|杭州龙井虾仁
+水晶虾仁|Crystal shrimp|上海風クリスタルシュリンプ|fish|cn|100g||c46|上海水晶虾仁
+翡翠虾仁|Stir-fried shrimp with green peas|エビとグリーンピース炒め|fish|cn|115g|gas|c46|青豆虾仁
+西兰花炒虾仁|Shrimp with broccoli|エビとブロッコリー炒め|fish|cn|130g|gas|c46|西蓝花虾仁
+虾仁豆腐|Shrimp with silken tofu|エビと豆腐のとろみ煮|fish|cn|140g||c46|虾仁烩豆腐
+腰果虾仁|Shrimp with cashews|エビとカシューナッツ炒め|fish|cn|110g|oily|c46|腰果炒虾仁
+凤尾虾|Crispy tail-on shrimp|尾付きエビのフライ|fish|js|85g|fried|c46|炸凤尾虾
+蒜蓉粉丝蒸扇贝|Steamed scallops with garlic vermicelli|ホタテと春雨のニンニク蒸し|fish|gd|90g||c47|蒜蓉扇贝 粉丝扇贝
+蒜蓉烤生蚝|Grilled oysters with garlic|牡蠣のニンニク焼き|fish|gd|90g|oily|c47|烤生蚝
+清蒸生蚝|Steamed oysters|蒸し牡蠣|fish|gd|90g||c47|蒸牡蛎
+海蛎煎|Fujian oyster omelet|福建風牡蠣オムレツ|fish|fj|100g|oily|c47|蚵仔煎 海蛎饼 闽南
+香辣花甲|Clams stir-fried with chilies|アサリのピリ辛炒め|fish|cn|100g|spicy salt|c47|辣炒花蛤 炒花甲
+酱爆螺蛳|Snails in bean sauce|タニシの味噌炒め|fish|zj|80g|salt oily|c47|酱爆田螺
+葱油蛏子|Razor clams with scallion oil|マテ貝のネギ油がけ|fish|zj|95g|oily|c47|葱油竹蛏
+蒜蓉粉丝蒸鲍鱼|Steamed abalone with garlic vermicelli|アワビと春雨のニンニク蒸し|fish|fj|90g||c47|蒜蓉鲍鱼
+清蒸大闸蟹|Steamed hairy crab|上海ガニの姿蒸し|fish|js|85g||c48|阳澄湖大闸蟹 清蒸螃蟹
+姜葱炒蟹|Crab with ginger and scallions|カニのショウガとネギ炒め|fish|gd|100g|oily salt|c48|姜葱蟹
+香辣蟹|Spicy wok-fried crab|カニのピリ辛炒め|fish|sc|90g|spicy oily salt|c48|干锅香辣蟹
+避风塘炒蟹|Typhoon shelter crab|香港風カニのニンニク揚げ炒め|fish|gd|95g|fried salt spicy|c48|香港避风塘蟹
+红鲟米糕|Fujian mud crab with sticky rice|福建風ノコギリガザミのおこわ|fish|fj|140g|oily|c48|莆田红鲟饭
+梭子蟹炒年糕|Swimming crab with rice cakes|ワタリガニと中華もち炒め|fish|zj|160g|salt oily|c48|宁波年糕炒蟹
+醉蟹（生腌）|Raw crab marinated in rice wine|生ガニの紹興酒漬け|fish|cn|70g|raw salt alcohol|c48|生醉蟹 醉螃蟹
+麻辣小龙虾|Mala crayfish|ザリガニの麻辣炒め|fish|cn|90g|spicy oily salt|c49|麻小 小龙虾
+蒜蓉小龙虾|Garlic crayfish|ザリガニのニンニク炒め|fish|cn|90g|oily salt|c49|蒜香小龙虾
+十三香小龙虾|Thirteen-spice crayfish|十三香スパイスのザリガニ炒め|fish|js|90g|spicy oily salt|c49|盱眙龙虾
+油焖小龙虾|Oil-braised crayfish|ザリガニの油煮|fish|cn|90g|oily spicy salt|c49|湖北潜江油焖大虾
+口味虾|Changsha spicy crayfish|長沙風旨辛ザリガニ|fish|hn|90g|spicy oily salt|c49|长沙口味虾
+清蒸小龙虾|Steamed crayfish|蒸しザリガニ|fish|cn|100g||c49|清水小龙虾
+青椒炒鱿鱼|Squid with bell peppers|イカとピーマン炒め|fish|cn|120g||c50|青椒鱿鱼
+爆炒鱿鱼|Wok-seared squid|イカの強火炒め|fish|sd|100g|salt oily|c50|爆炒鱿鱼花
+铁板鱿鱼|Griddle squid|イカの鉄板焼き|snack|cn|75g|salt oily spicy|c50|烤鱿鱼 鱿鱼串
+白灼鱿鱼|Blanched squid|イカの湯引き|fish|gd|90g||c50|白灼鲜鱿
+椒盐鱿鱼|Salt and pepper squid|イカの塩コショウ揚げ|fish|gd|90g|fried salt|c50|椒盐鲜鱿
+韭菜炒墨鱼|Cuttlefish with garlic chives|コウイカとニラ炒め|fish|cn|120g||c50|韭菜炒乌贼
+酱爆八爪鱼|Octopus in bean sauce|タコの味噌炒め|fish|sd|100g|salt oily|c50|酱爆八带
+清炒蘑菇|Stir-fried mushrooms|キノコ炒め|veg|cn|120g||c51|炒蘑菇
+蚝油杏鲍菇|King oyster mushrooms in oyster sauce|エリンギのオイスターソース炒め|veg|cn|120g|salt|c51|蚝油炒杏鲍菇
+香菇扒菜胆|Braised shiitake with bok choy hearts|シイタケとチンゲン菜の煮込み|veg|gd|130g||c51|冬菇扒菜胆
+三菇烩豆腐|Tofu with three mushrooms|三種のキノコと豆腐の煮物|veg|cn|140g||c51|杂菌烩豆腐
+木耳炒山药|Chinese yam with wood ear mushrooms|山芋とキクラゲの炒め物|veg|cn|130g||c51|山药炒木耳
+干锅茶树菇|Tea tree mushroom dry pot|ヤナギマツタケの汁なし火鍋|veg|hn|110g|spicy oily salt|c51|干锅茶薪菇
+红烧冬笋|Soy-braised winter bamboo shoots|冬タケノコの醤油煮|veg|ah|110g|salt oily|c51|徽州冬笋
+油焖春笋|Oil-braised spring bamboo shoots|春タケノコの油煮|veg|zj|110g|oily sugar salt|c51|杭州油焖笋
+红烧茄子|Soy-braised eggplant|ナスの醤油煮|veg|cn|125g|oily salt|c52|烧茄子
+鱼香茄子|Yuxiang eggplant|ナスの四川風甘酢辛味炒め|veg|sc|120g|spicy oily acid sugar salt|c52|鱼香茄条
+肉末茄子|Eggplant with minced pork|ナスの豚そぼろ炒め|veg|cn|125g|oily|c52|肉沫茄子
+咸鱼茄子煲|Eggplant and salted fish casserole|塩漬け魚とナスの土鍋煮|veg|gd|110g|oily salt processed|c52|咸鱼茄子
+地三鲜|Eggplant, potato and pepper stir-fry|ナスとジャガイモとピーマンの炒め物|veg|north|125g|fried salt|c52|东北地三鲜
+蒜泥茄子|Steamed eggplant with garlic|蒸しナスのニンニク和え|veg|cn|130g||c52|凉拌茄子
+烤茄子|Grilled garlic eggplant|焼きナスのニンニクだれ|veg|cn|100g|spicy oily salt|c52|蒜蓉烤茄子
+擂辣椒皮蛋茄子|Mashed eggplant with chili and century egg|焼きナスと唐辛子とピータンの和え物|veg|hn|110g|spicy salt|c52|擂茄子 皮蛋擂辣椒
+干煸四季豆|Sichuan dry-fried green beans|インゲンの四川風炒め|veg|sc|120g|spicy oily salt|c53|干煸豆角
+清炒四季豆|Stir-fried green beans|インゲン炒め|veg|cn|130g||c53|清炒芸豆
+豇豆炒茄子|Yardlong beans and eggplant|ササゲとナス炒め|veg|hn|120g|oily salt|c53|长豆角烧茄子
+肉末四季豆|Green beans with minced pork|インゲンの豚そぼろ炒め|veg|cn|125g||c53|肉末豆角
+橄榄菜炒豆角|Green beans with preserved olive greens|インゲンとオリーブ菜の炒め物|veg|gd|110g|salt oily|c53|榄菜肉末四季豆
+清炒荷兰豆|Snow pea stir-fry|サヤエンドウ炒め|veg|cn|115g|gas|c53|蒜蓉荷兰豆
+虎皮青椒|Tiger-skin green peppers|青唐辛子の焼き炒め|veg|sc|90g|spicy oily|c53|虎皮尖椒
+酸辣土豆丝|Hot and sour shredded potatoes|ジャガイモの酸辣炒め|veg|sc|115g|acid spicy|c54|酸辣土豆
+清炒土豆丝|Stir-fried shredded potatoes|千切りジャガイモ炒め|veg|cn|120g||c54|炒土豆丝
+醋溜土豆丝|Vinegar potato shreds|細切りジャガイモの酢炒め|veg|north|120g|acid|c54|醋熘土豆丝
+青椒土豆丝|Shredded potato with bell peppers|ジャガイモとピーマンの細切り炒め|veg|cn|120g||c54|土豆丝炒青椒
+干锅土豆片|Potato dry pot|ジャガイモの汁なし火鍋|veg|hn|110g|spicy oily salt|c54|香辣土豆片
+土豆丝饼|Shredded potato pancakes|千切りジャガイモのおやき|snack|cn|90g|oily|c54|煎土豆饼
+狼牙土豆|Sichuan crinkle-cut potatoes|四川風ピリ辛ポテト|snack|sc|90g|spicy fried salt|c54|街边炸土豆
+拍黄瓜|Smashed cucumber salad|たたきキュウリの中華和え|veg|cn|110g|acid salt|c55|蒜泥黄瓜 凉拌黄瓜
+蓑衣黄瓜|Spiral-cut cucumber salad|蛇腹キュウリの甘酢漬け|veg|sd|100g|acid sugar|c55|糖醋黄瓜
+凉拌木耳|Wood ear mushroom salad|キクラゲの中華和え|veg|cn|90g|acid spicy|c55|凉拌黑木耳
+老醋花生|Peanuts in aged vinegar|ピーナッツの黒酢和え|veg|north|40g|acid fried|c55|醋泡花生
+东北大拉皮|Dongbei starch noodle salad|東北風板春雨の和え物|veg|north|150g|acid salt|c55|东北拉皮 五彩大拉皮
+凉拌海带丝|Shredded kelp salad|細切り昆布の中華和え|veg|cn|90g|salt spicy acid|c55|香辣海带丝
+凉拌三丝|Three-strip vegetable salad|三色千切り野菜の中華和え|veg|cn|110g|acid|c55|凉拌素三丝
+凉拌腐竹|Bean curd skin salad|干し湯葉の中華和え|veg|cn|100g|acid salt|c55|凉拌豆筋
+酸辣白菜|Hot and sour napa cabbage|白菜の酸辣炒め|veg|north|120g|acid spicy|c55|醋溜白菜
+泡椒凤爪|Chicken feet with pickled chilies|鶏足の唐辛子漬け|snack|sc|55g|spicy acid salt processed|c55|泡椒鸡爪
+清炒藕片|Stir-fried lotus root|レンコン炒め|veg|cn|120g||c56|清炒莲藕
+荷塘小炒|Lotus root and snow pea medley|レンコンとサヤエンドウの彩り炒め|veg|gd|135g|gas|c56|荷塘月色
+酸辣藕丁|Hot and sour diced lotus root|角切りレンコンの酸辣炒め|veg|hn|115g|spicy acid|c56|酸辣莲藕
+凉拌藕片|Marinated lotus root slices|レンコンの甘酢和え|veg|cn|100g|acid|c56|凉拌莲藕
+炸藕夹|Fried lotus root pork sandwiches|レンコンの肉はさみ揚げ|snack|cn|90g|fried|c56|炸藕盒 湖北藕夹
+桂花糯米藕|Sticky rice lotus root with osmanthus|キンモクセイ香るレンコンのもち米詰め|sweet|zj|75g|sugar|c56|桂花糖藕 糖糯米藕
+家常豆腐|Homestyle tofu stir-fry|家常豆腐（揚げ豆腐の炒め煮）|veg|cn|125g|oily salt|c57|家常烧豆腐
+红烧豆腐|Soy-braised tofu|豆腐の醤油煮|veg|cn|130g|salt|c57|红焖豆腐
+香煎豆腐|Pan-seared tofu|豆腐の鉄板焼き|veg|cn|115g|oily|c57|煎豆腐
+客家酿豆腐|Hakka stuffed tofu|客家風肉詰め豆腐|veg|gd|125g|oily|c57|肉馅酿豆腐
+锅塌豆腐|Shandong egg-coated braised tofu|山東風豆腐の卵衣焼き煮|veg|sd|120g|oily|c57|鲁菜 锅塌豆腐
+徽州毛豆腐|Huizhou fermented tofu|徽州風発酵豆腐焼き|veg|ah|90g|salt oily|c57|虎皮毛豆腐
+长沙臭豆腐|Changsha stinky tofu|長沙風揚げ臭豆腐|snack|hn|80g|fried spicy salt|c57|油炸臭豆腐
+建水烧豆腐|Jianshui grilled tofu|建水風焼き豆腐|snack|yun|95g|spicy salt|c57|云南包浆豆腐 烤豆腐
+铁板豆腐|Griddled tofu|屋台風鉄板豆腐焼き|snack|cn|90g|oily spicy salt|c57|街边铁板豆腐
+小葱拌豆腐|Tofu with scallions|豆腐の小ネギ和え|veg|cn|120g||c58|香葱拌豆腐
+皮蛋豆腐|Tofu with century egg|ピータン豆腐|veg|cn|120g|salt|c58|皮蛋拌豆腐
+葱油豆腐|Silken tofu with scallion oil|ネギ油がけ豆腐|veg|cn|120g|oily|c58|葱油嫩豆腐
+香椿拌豆腐|Tofu with Chinese toon shoots|チャンチンの新芽と豆腐の和え物|veg|north|120g||c58|香椿豆腐
+豆腐脑（咸）|Savory tofu pudding|塩味の豆腐プリン|snack|north|180g|salt|c58|卤汁豆腐脑 咸豆花
+豆花（甜）|Sweet tofu pudding|甘い豆花|sweet|cn|150g|sugar|c58|糖水豆花 甜豆腐脑
+四川豆花饭|Sichuan tender tofu with rice|四川風おぼろ豆腐とご飯|grain|sc|220g|spicy salt|c58|富顺豆花 蘸水豆花
+白菜炖粉条|Stewed napa cabbage with glass noodles|白菜と春雨の煮込み|soup|north|180g||c59|大白菜炖粉条
+猪肉炖粉条|Pork and glass noodle stew|豚肉と春雨の煮込み|soup|north|180g|oily salt|c59|东北猪肉炖粉条
+酸菜白肉|Pickled cabbage and pork belly stew|発酵白菜と豚バラ肉の鍋|soup|north|180g|acid oily salt|c59|东北酸菜炖白肉
+白菜炖豆腐|Napa cabbage and tofu stew|白菜と豆腐の煮込み|soup|cn|180g||c59|白菜豆腐煲
+东北乱炖|Dongbei mixed vegetable and pork stew|東北風豚肉と野菜の煮込み|soup|north|180g|oily salt|c59|东北大乱炖
+徽州一品锅|Huizhou layered hot pot|徽州風重ね鍋|soup|ah|190g|oily salt|c59|胡适一品锅 绩溪一品锅
+砂锅粉丝煲|Glass noodle casserole|春雨の土鍋煮込み|soup|gd|170g|salt|c59|粉丝砂锅
+大煮干丝|Huaiyang shredded tofu in broth|揚州風干し豆腐の細切りスープ|soup|js|160g|salt|c59|扬州大煮干丝 淮扬菜
+鲫鱼豆腐汤|Crucian carp and tofu soup|フナと豆腐のスープ|soup|cn|230ml||c60|鲫鱼汤
+鱼头豆腐汤|Fish head and tofu soup|魚のあらと豆腐のスープ|soup|cn|230ml||c60|鱼头汤
+砂锅鱼头|Lake fish head casserole|魚の頭の土鍋スープ|soup|js|230ml|oily|c60|天目湖砂锅鱼头
+宋嫂鱼羹|Song Sao fish soup|杭州風白身魚のとろみスープ|soup|zj|200ml|acid|c60|杭州宋嫂鱼羹
+西湖莼菜汤|West Lake water shield soup|西湖風ジュンサイのスープ|soup|zj|210ml||c60|莼菜汤
+福州鱼丸汤|Fuzhou stuffed fish ball soup|福州風肉入り魚団子スープ|soup|fj|210ml|salt|c60|包心鱼丸
+文思豆腐羹|Wensi shredded tofu soup|文思豆腐の極細切りスープ|soup|js|200ml||c60|文思豆腐 淮扬菜
+海带豆腐汤|Kelp and tofu soup|昆布と豆腐のスープ|soup|cn|220ml||c60|豆腐海带汤
+番茄鸡蛋汤|Tomato egg drop soup|トマトと卵のスープ|soup|cn|220ml|acid|c61|西红柿鸡蛋汤 番茄蛋花汤
+紫菜蛋花汤|Laver egg drop soup|海苔と卵のスープ|soup|cn|220ml||c61|紫菜鸡蛋汤
+黄瓜鸡蛋汤|Cucumber egg drop soup|キュウリと卵のスープ|soup|cn|220ml||c61|黄瓜蛋汤
+丝瓜蛋汤|Luffa egg drop soup|ヘチマと卵のスープ|soup|cn|220ml||c61|丝瓜鸡蛋汤
+菠菜鸡蛋汤|Spinach egg drop soup|ホウレン草と卵のスープ|soup|cn|220ml||c61|菠菜蛋花汤
+疙瘩汤|Tomato dough drop soup|トマト入り中華すいとん|soup|north|240ml|acid|c61|面疙瘩汤
+西湖牛肉羹|West Lake beef and egg soup|西湖風牛ひき肉の卵スープ|soup|gd|200ml||c61|牛肉蛋花羹
+玉米鸡茸羹|Chicken and sweet corn soup|鶏ひき肉とコーンのスープ|soup|gd|200ml||c61|鸡蓉玉米羹
+清炖鸡汤|Clear chicken soup|鶏の澄ましスープ|soup|cn|230ml||c62|鸡汤 老母鸡汤
+香菇鸡汤|Chicken soup with shiitake mushrooms|シイタケ入り鶏スープ|soup|cn|230ml||c62|香菇炖鸡
+山药炖鸡汤|Chicken and Chinese yam soup|山芋の鶏スープ|soup|cn|230ml||c62|淮山鸡汤
+汽锅鸡|Yunnan steam pot chicken|雲南風汽鍋鶏|soup|yun|230ml||c62|云南汽锅鸡
+椰子鸡|Hainan coconut chicken hot pot|海南ココナッツ鶏鍋|soup|cn|240ml||c62|海南椰子鸡火锅
+猪肚鸡|Pork tripe and chicken soup|豚ガツと鶏のコショウ鍋|soup|gd|220ml|spicy oily|c62|胡椒猪肚鸡 猪肚包鸡
+老鸭汤|Duck soup|鴨肉のスープ|soup|cn|220ml|oily|c62|老鸭煲
+酸萝卜老鸭汤|Duck soup with pickled daikon|鴨肉と大根の漬物のスープ|soup|sc|210ml|acid salt oily|c62|酸萝卜鸭汤
+瓦罐汤|Jiangxi clay jar soup|江西風つぼ蒸しスープ|soup|cn|220ml||c62|南昌煨汤
+佛跳墙|Fujian seafood and meat stew|佛跳牆（福建風海鮮スープ）|soup|fj|180ml|salt oily alcohol|c62|福州佛跳墙 福寿全
+清炖鸽子汤|Clear pigeon soup|ハト肉の澄ましスープ|soup|gd|220ml||c62|乳鸽汤
+酸辣汤|Hot and sour soup|酸辣湯|soup|cn|200ml|acid spicy salt|c63|胡椒酸辣汤
+胡辣汤|Henan pepper soup|河南風コショウのとろみスープ|soup|cn|200ml|spicy salt|c63|河南 逍遥镇胡辣汤
+肉丸胡辣汤|Xi'an pepper soup with meatballs|西安風肉団子入りコショウスープ|soup|nw|220ml|spicy salt|c63|陕西 西安胡辣汤
+淮南牛肉汤|Huainan beef soup|淮南風牛肉スープ|soup|ah|240ml|salt oily|c63|安徽淮南牛肉汤
+羊肉汤|Mutton soup|羊肉のスープ|soup|sd|220ml|oily|c63|单县羊肉汤
+羊肉泡馍|Xi'an lamb soup with torn flatbread|西安の羊肉スープとちぎりパン|grain|nw|280g|salt oily|c63|西安羊肉泡馍 陕西
+沙县炖罐|Shaxian individual stewed soup|沙県風つぼ煮込みスープ|soup|fj|200ml||c63|沙县小吃 炖汤
+牛肉丸汤|Teochew beef ball soup|潮州風牛肉団子スープ|soup|gd|210ml|salt|c63|潮汕牛肉丸汤
+酸辣肚丝汤|Hot and sour pork tripe soup|豚ガツの酸辣スープ|soup|cn|200ml|acid spicy salt|c63|河南肚丝汤
+菌菇火锅|Mushroom hot pot|キノコ鍋|soup|yun|250g||c64|菌汤锅 菌汤火锅
+清汤火锅|Clear broth hot pot|澄ましスープの火鍋|soup|cn|250g||c64|清汤锅底 清水锅
+潮汕牛肉火锅|Teochew beef hot pot|潮州風牛肉鍋|soup|gd|250g||c64|潮州牛肉锅 鲜牛肉火锅
+老北京涮羊肉|Beijing mutton hot pot|北京風羊肉しゃぶしゃぶ|soup|north|200g|oily|c64|铜锅涮肉 涮羊肉
+番茄火锅|Tomato broth hot pot|トマト火鍋|soup|cn|250g|acid salt|c64|番茄锅底 番茄锅
+海鲜火锅|Seafood hot pot|海鮮鍋|soup|cn|240g|salt|c64|海鲜锅
+粥底火锅|Cantonese rice porridge hot pot|広東風おかゆ鍋|soup|gd|250g||c64|顺德粥水火锅 毋米粥
+羊肉萝卜锅|Mutton and daikon hot pot|羊肉と大根の鍋|soup|nw|230g|oily|c64|清炖羊肉锅
+酸菜火锅|Dongbei pickled cabbage hot pot|東北風発酵白菜鍋|soup|north|230g|acid salt|c64|东北酸菜锅
+麻辣烫|Malatang|麻辣湯（マーラータン）|soup|sc|250g|spicy oily salt|c65|川式麻辣烫 malatang
+骨汤麻辣烫|Malatang in bone broth|骨スープの麻辣湯|soup|north|250g|oily salt spicy|c65|东北麻辣烫
+麻辣拌|Dry-tossed malatang|汁なし麻辣和え|snack|north|180g|spicy oily salt|c65|抚顺麻辣拌
+串串香|Sichuan skewered hot pot|四川風串火鍋|soup|sc|200g|spicy oily salt|c65|成都串串 火锅串串
+冷锅串串|Cold pot chili skewers|冷製麻辣串|snack|sc|150g|spicy oily salt|c65|川味冷串串
+砂锅麻辣烫|Clay pot malatang|土鍋麻辣湯|soup|cn|240g|spicy oily salt|c65|砂锅烫菜
+自热火锅|Self-heating instant hot pot|発熱式インスタント火鍋|soup|cn|220g|processed spicy oily salt|c65|懒人火锅 速食火锅
+肉夹馍|Xi'an pork roujiamo|西安風肉サンド|grain|nw|140g|oily salt|c66|腊汁肉夹馍 陕西 roujiamo
+潼关肉夹馍|Tongguan flaky pork sandwich|潼関風サクサク肉サンド|grain|nw|140g|oily salt|c66|老潼关肉夹馍
+腊牛肉夹馍|Cured beef roujiamo|塩漬け牛肉サンド|grain|nw|130g|salt processed|c66|西安腊牛肉夹馍
+驴肉火烧|Hebei donkey meat flatbread|河北風ロバ肉サンド|grain|north|120g|oily salt|c66|河北 保定 河间驴肉火烧
+菜夹馍|Shaanxi vegetable flatbread sandwich|陝西風野菜サンド|grain|nw|140g|spicy salt|c66|陕西菜夹馍
+刈包|Gua bao pork belly buns|台湾風豚角煮サンド|grain|cn|110g|oily sugar salt|c66|台湾割包 虎咬猪
+烤馕夹肉|Xinjiang meat-filled naan|新疆風焼き肉ナンサンド|grain|nw|150g|oily salt|c66|馕夹烤肉
+煎饼果子|Tianjin jianbing|天津風揚げパン入りクレープ|grain|north|160g|fried salt|c67|天津 煎饼馃子 jianbing
+杂粮煎饼|Shandong multigrain wrap|山東風雑穀クレープ|grain|sd|150g|salt|c67|山东杂粮煎饼
+煎饼卷大葱|Scallion pancake wrap|山東風ネギの薄焼き巻き|grain|sd|120g|salt|c67|山东煎饼
+烤冷面|Dongbei griddled noodle wrap|東北風焼き冷麺|grain|north|130g|oily salt sugar acid|c67|东北烤冷面
+春饼|Northern spring pancake wraps|春餅（野菜の薄皮巻き）|grain|north|140g||c67|卷春饼
+润饼|Fujian fresh spring roll|福建風生春巻き|grain|fj|115g||c67|厦门薄饼 闽南润饼
+鸡肉卷（中式）|Chinese chicken wrap|中華風チキンラップ|grain|cn|140g|salt oily|c67|老北京鸡肉卷
+烤鸭卷饼|Roast duck pancake rolls|北京ダックの薄餅巻き|grain|north|130g|salt oily|c67|北京烤鸭卷
+鲜肉粽|Pork zongzi|肉ちまき|grain|zj|110g|oily salt|c68|嘉兴肉粽 粽子
+蛋黄肉粽|Pork and salted yolk zongzi|塩漬け卵黄と肉のちまき|grain|cn|110g|salt oily|c68|咸蛋黄粽子
+豆沙粽|Red bean paste zongzi|あん入りちまき|sweet|cn|90g|sugar gas|c68|豆沙粽子
+蜜枣粽|Candied date zongzi|ナツメ入りちまき|sweet|north|90g|sugar|c68|红枣粽
+碱水粽|Alkaline rice dumpling|灰汁ちまき|grain|gd|90g||c68|枧水粽
+糯米鸡|Lotus leaf sticky rice with chicken|鶏肉入り蓮の葉おこわ|grain|gd|145g|salt oily|c68|荷叶糯米鸡 珍珠鸡
+荷叶饭|Cantonese lotus leaf rice|蓮の葉包みご飯|grain|gd|185g|salt|c68|荷香饭
+粢饭团|Shanghai sticky rice roll|上海風もち米おにぎり|grain|cn|135g|oily salt|c68|上海糍饭团 粢饭包油条
+炸春卷|Chinese fried spring rolls|揚げ春巻き|snack|cn|70g|fried|c69|春卷 炸春卷
+炸腐皮卷|Crispy bean curd skin rolls|湯葉の揚げ巻き|snack|gd|70g|fried salt|c69|鲜虾腐皮卷
+响铃卷|Fried tofu skin rolls|揚げ湯葉ロール|snack|cn|40g|fried|c69|火锅响铃 豆皮卷
+闽南五香卷|Fujian five-spice pork rolls|福建風五香肉巻き|snack|fj|75g|fried salt|c69|漳州五香卷
+炸虾卷|Fried shrimp rolls|エビの揚げ春巻き|snack|gd|65g|fried|c69|鲜虾卷
+炸牛奶|Deep-fried milk custard|牛乳プリンの衣揚げ|sweet|gd|65g|fried sugar dairy|c69|顺德炸鲜奶
+腐皮黄鱼卷|Yellow croaker in tofu skin|イシモチの湯葉巻き揚げ|fish|zj|80g|fried|c69|宁波腐皮包黄鱼
+黑芝麻汤圆|Black sesame tangyuan|黒ゴマあん入り白玉団子|sweet|cn|80g|sugar oily|c70|宁波汤圆 芝麻汤圆 汤圆
+花生汤圆|Peanut tangyuan|ピーナッツあん入り白玉団子|sweet|cn|80g|sugar oily|c70|花生馅汤圆
+元宵|Northern yuanxiao rice balls|元宵（あん入りもち米団子）|sweet|north|80g|sugar|c70|北方元宵
+酒酿圆子|Rice balls in sweet fermented rice|甘酒入り白玉団子|sweet|js|130g|alcohol sugar|c70|醪糟小汤圆 酒酿小圆子
+糖油粑粑|Glutinous rice cakes in brown sugar syrup|黒糖蜜の揚げもち|sweet|hn|65g|fried sugar|c70|长沙糖油粑粑
+红糖糍粑|Fried sticky rice cakes with brown sugar|黒糖がけもち米揚げ|sweet|sc|65g|fried sugar|c70|四川糍粑
+麻团|Sesame balls|ゴマ団子|sweet|cn|55g|fried sugar|c70|麻球 煎堆
+芋圆|Taiwanese taro balls|台湾芋団子|sweet|cn|100g|sugar|c70|芋圆甜汤
+烧仙草|Grass jelly dessert|仙草ゼリーのデザート|sweet|fj|140g|sugar|c70|福建仙草冻
+双皮奶|Cantonese double-skin milk pudding|広東風ミルクプリン|sweet|gd|120g|sugar dairy|c70|顺德双皮奶
+姜撞奶|Ginger milk pudding|ショウガミルクプリン|sweet|gd|120g|sugar dairy|c70|姜埋奶
+杨枝甘露|Mango pomelo sago|マンゴーとポメロのタピオカデザート|sweet|gd|140g|sugar dairy|c70|港式甜品 芒果西米露
+冰粉|Sichuan brown sugar ice jelly|四川黒糖ゼリー|sweet|sc|150g|sugar|c70|红糖冰粉
+桂圆莲子银耳羹|White fungus, longan and lotus seed soup|白キクラゲと竜眼とハスの実の甘いスープ|sweet|cn|150ml|sugar|c70|银耳莲子羹 银耳汤
+广式蛋挞|Cantonese egg tart|広東風エッグタルト|sweet|gd|55g|sugar dairy oily|c71|港式蛋挞
+澳门葡挞|Macau egg tart|マカオ風エッグタルト|sweet|cn|60g|sugar dairy oily|c71|葡式蛋挞
+椰挞|Coconut tart|ココナッツタルト|sweet|gd|50g|sugar dairy oily|c71|港式椰子挞
+菠萝包|Hong Kong pineapple bun|香港風パイナップルパン|sweet|gd|75g|sugar dairy oily|c71|港式菠萝包
+菠萝油|Pineapple bun with butter|バター入り香港風パイナップルパン|sweet|gd|85g|sugar dairy oily|c71|菠萝油包
+鸡蛋仔|Hong Kong egg waffles|香港エッグワッフル|sweet|gd|75g|sugar dairy|c71|港式鸡蛋仔
+马拉糕|Cantonese steamed sponge cake|マーラーカオ|sweet|gd|70g|sugar dairy|c71|广式马来糕
+纸包蛋糕|Cantonese paper-wrapped sponge cake|広東風紙包みカステラ|sweet|gd|60g|sugar dairy|c71|港式纸包蛋糕
+老婆饼|Winter melon pastries|冬瓜あんの中華パイ|sweet|gd|50g|sugar oily|c71|冬蓉饼
+蛋黄酥|Salted egg yolk pastries|塩漬け卵黄入り中華パイ|sweet|cn|50g|sugar oily salt|c71|豆沙蛋黄酥
+凤梨酥|Pineapple cake|パイナップルケーキ|sweet|cn|35g|sugar dairy oily|c71|台湾凤梨酥
+莲蓉月饼|Lotus seed mooncake|ハスの実あん月餅|sweet|gd|40g|sugar oily|c72|广式月饼
+双黄白莲蓉月饼|Double yolk lotus paste mooncake|塩漬け卵黄二つ入り月餅|sweet|gd|40g|sugar oily salt|c72|蛋黄月饼
+五仁月饼|Five-nut mooncake|五種のナッツ入り月餅|sweet|cn|40g|sugar oily|c72|伍仁月饼
+豆沙月饼|Red bean mooncake|小豆あん月餅|sweet|cn|40g|sugar oily gas|c72|红豆沙月饼
+鲜肉月饼|Suzhou pork mooncake|蘇州風豚肉入り月餅|snack|js|55g|salt oily|c72|苏式鲜肉月饼
+冰皮月饼|Snow skin mooncake|冷製もち皮月餅|sweet|gd|45g|sugar|c72|冰皮奶黄月饼
+云腿月饼|Yunnan ham mooncake|雲南ハム入り月餅|sweet|yun|40g|sugar salt oily processed|c72|滇式火腿月饼
+鲜花饼|Yunnan rose pastry|雲南バラの花びらパイ|sweet|yun|45g|sugar oily|c72|玫瑰鲜花饼
+绿豆糕|Mung bean cake|緑豆糕|sweet|cn|40g|sugar gas|c72|绿豆冰糕
+桂花糕|Osmanthus rice cake|キンモクセイの米菓子|sweet|cn|55g|sugar|c72|桂花米糕
+桃酥|Chinese walnut-style cookies|中華風サクサククッキー|sweet|cn|30g|sugar oily|c72|中式桃酥
+枣泥酥|Date paste pastry|ナツメあんパイ|sweet|cn|40g|sugar oily|c72|枣泥饼
+原味薯片|Salted potato chips|うす塩ポテトチップス|snack|cn|25g|fried salt processed|c73|薯片 薄脆薯片
+膨化薯片|Stacked potato crisps|成形ポテトチップス|snack|cn|25g|oily salt processed|c73|复合薯片 罐装薯片
+辣味薯片|Hot chili potato chips|辛口ポテトチップス|snack|cn|25g|fried salt spicy processed|c73|麻辣薯片
+虾条|Prawn crackers|エビスナック|snack|cn|25g|salt oily processed|c73|虾味条
+锅巴|Crispy rice crackers|おこげスナック|snack|cn|25g|salt fried processed|c73|小米锅巴
+脆香米饼|Puffed rice crackers|うるち米のせんべい|snack|cn|25g|sugar salt processed|c73|雪饼 仙贝
+香蕉片（油炸）|Fried banana chips|揚げバナナチップス|snack|cn|25g|fried sugar|c73|香蕉脆片
+山药脆片|Chinese yam chips|山芋チップス|snack|cn|25g|salt fried processed|c73|山药片零食
+蔬果干（油炸）|Fried vegetable and fruit crisps|揚げ野菜と果物のチップス|snack|cn|25g|fried|c73|果蔬脆片
+辣条|Spicy wheat gluten strips|辣条（辛い小麦スナック）|snack|cn|20g|spicy oily salt processed|c73|大面筋 辣片
+魔芋爽|Spicy konjac strips|ピリ辛こんにゃくスナック|snack|cn|30g|spicy salt oily processed|c73|魔芋零食 素毛肚
+香辣豆干|Spicy dried tofu|ピリ辛豆腐ジャーキー|snack|cn|30g|spicy salt oily processed|c73|麻辣豆干 豆腐干零食
+鱿鱼丝|Shredded dried squid|さきいか|snack|cn|20g|salt sugar processed|c73|即食鱿鱼丝
+风干牛肉干|Air-dried beef jerky|干し牛肉|snack|north|25g|salt processed|c73|内蒙古牛肉干
+黄油曲奇|Butter cookies|バタークッキー|sweet|cn|25g|sugar dairy oily processed|c74|曲奇饼干
+苏打饼干|Soda crackers|ソーダクラッカー|snack|cn|30g|salt oily processed|c74|苏打咸饼干
+全麦饼干|Whole wheat biscuits|全粒粉ビスケット|snack|cn|30g|oily sugar processed gas|c74|粗粮饼干
+消化饼干|Digestive biscuits|ダイジェスティブビスケット|snack|cn|30g|sugar oily processed|c74|消化饼
+夹心饼干|Sandwich cookies|クリームサンドクッキー|sweet|cn|25g|sugar oily processed|c74|奶油夹心饼干
+牛奶饼干|Milk biscuits|ミルクビスケット|sweet|cn|30g|sugar dairy oily processed|c74|牛乳饼干
+压缩饼干|Compressed biscuits|圧縮ビスケット|snack|cn|40g|sugar salt oily processed|c74|压缩干粮
+蛋卷|Crispy egg rolls|中華風エッグロールクッキー|sweet|cn|25g|sugar oily|c74|酥脆鸡蛋卷
+小馒头饼干|Tiny egg biscuits|たまごボーロ|sweet|cn|25g|sugar processed|c74|小馒头零食
+沙琪玛|Sachima puffed pastry bars|沙琪瑪（揚げ麺菓子）|sweet|cn|35g|fried sugar|c74|萨其马 沙其玛
+芝麻薄脆|Sesame crisps|ゴマ薄焼きクッキー|sweet|cn|25g|sugar oily|c74|芝麻薄饼
+燕麦饼干|Oat cookies|オートミールクッキー|sweet|cn|30g|sugar oily processed|c74|燕麦曲奇
+巧克力威化|Chocolate wafer bars|チョコウエハース|sweet|cn|25g|sugar oily dairy chocolate processed|c75|巧克力威化饼干
+牛奶巧克力|Milk chocolate|ミルクチョコレート|sweet|cn|20g|sugar dairy oily chocolate|c75|牛奶巧克力块
+黑巧克力|Dark chocolate|ダークチョコレート|sweet|cn|20g|chocolate oily caffeine|c75|黑巧
+白巧克力|White chocolate|ホワイトチョコレート|sweet|cn|20g|sugar dairy oily|c75|白巧
+巧克力派|Chocolate-coated sponge pie|チョコパイ|sweet|cn|30g|sugar oily dairy chocolate processed|c75|巧克力蛋糕派
+巧克力雪糕|Chocolate ice cream bar|チョコアイスバー|sweet|cn|65g|sugar dairy oily chocolate processed|c75|脆皮雪糕
+花生牛轧糖|Peanut nougat|ピーナッツヌガー|sweet|cn|20g|sugar oily dairy|c75|台湾牛轧糖
+芝麻糖|Sesame brittle|ゴマ飴|sweet|cn|20g|sugar oily|c75|黑芝麻糖
+花生糖|Peanut brittle|ピーナッツ飴|sweet|cn|20g|sugar oily|c75|花生酥糖
+麦片能量棒|Cereal energy bar|シリアルバー|snack|cn|30g|sugar processed|c75|谷物棒 燕麦棒
+威化饼干|Vanilla wafers|バニラウエハース|sweet|cn|25g|sugar oily dairy processed|c75|奶油味威化

@@ -1,0 +1,322 @@
+白开水|Plain boiled water|白湯・湯冷まし|water|world|250ml||d01|温水 凉白开 饮用水 热水 warm water
+矿泉水|Still mineral water|ミネラルウォーター（無炭酸）|water|world|250ml||d01|天然矿泉水 瓶装水 mineral water
+纯净水|Purified water|純水|water|world|250ml||d01|纯水 饮用纯净水 RO water
+冰水|Iced water|氷水|water|world|200ml||d01|冷水 冰白开 cold water
+无糖电解质水|Sugar-free electrolyte water|無糖電解質飲料|other|world|200ml||d01|电解质饮料 不含糖运动饮料
+无糖气泡水|Unsweetened sparkling water|無糖炭酸水|water|world|200ml|fizzy|d02|有气水 汽泡水 sparkling mineral water seltzer
+无糖苏打汽水|Unsweetened club soda|無糖ソーダ水|water|world|200ml|fizzy|d02|含气苏打水 soda water
+无糖桃味气泡水|Unsweetened peach sparkling water|無糖の桃フレーバー炭酸水|water|world|200ml|fizzy|d02|白桃气泡水 桃味汽泡水
+无糖青柠气泡水|Unsweetened lime sparkling water|無糖ライム炭酸水|water|world|200ml|fizzy acid|d02|青柠苏打 柠檬气泡水
+柠檬青柠汽水|Lemon-lime soda|レモンライムソーダ|soda|world|150ml|sugar fizzy acid|d02|雪碧 七喜 透明汽水 sprite
+日式弹珠汽水|Ramune|ラムネ|soda|jp|150ml|sugar fizzy acid|d02|波子汽水
+汤力水|Tonic water|トニックウォーター|soda|world|150ml|sugar fizzy|d02|奎宁水 通宁水
+柠檬水（无糖）|Unsweetened lemon water|無糖レモン水|water|world|200ml|acid|d03|鲜柠水 柠檬泡水 レモンウォーター
+青柠薄荷水|Lime and mint water|ライムとミントの水|water|world|200ml|acid mint|d03|薄荷青柠水 mint water
+黄瓜柠檬水|Cucumber and lemon water|きゅうりとレモンの水|water|world|200ml|acid|d03|黄瓜水 cucumber water
+橙片泡水|Orange-infused water|オレンジのフレーバーウォーター|water|world|200ml|acid|d03|香橙水 水果水
+纯牛奶|Whole milk|普通牛乳|milk|world|200ml|dairy|d04|全脂牛奶 鲜牛奶 鲜奶 巴氏奶 牛乳 纯奶 常温奶 fresh milk
+低脂牛奶|Low-fat milk|低脂肪乳|milk|world|200ml|dairy|d04|低脂奶 半脱脂牛奶 semi-skimmed milk
+脱脂牛奶|Skim milk|無脂肪乳|milk|world|200ml|dairy|d04|脱脂奶 skimmed milk
+无乳糖牛奶|Lactose-free milk|乳糖ゼロ牛乳|milk|world|200ml|dairy|d04|零乳糖奶 舒化奶 乳糖分解乳
+羊奶|Goat milk|ヤギミルク|milk|world|200ml|dairy|d04|山羊奶 鲜羊奶 goat's milk
+高蛋白牛奶|High-protein milk|高たんぱく牛乳|milk|world|200ml|dairy|d04|蛋白强化牛奶 protein milk
+牛奶冲乳清蛋白粉|Whey protein shake with milk|牛乳で作るホエイプロテイン|milk|world|200ml|dairy|d04|乳清蛋白饮 蛋白奶昔 protein shake
+无糖豆浆|Unsweetened soy milk|無調整豆乳|milk|cn|200ml|gas|d05|原味豆浆 豆奶 豆乳 现磨豆浆 soya milk
+甜豆浆|Sweetened soy milk|加糖豆乳|milk|cn|150ml|gas sugar|d05|加糖豆浆 甜豆奶
+无糖黑豆浆|Unsweetened black soy milk|無糖黒豆豆乳|milk|cn|200ml|gas|d05|黑豆豆浆 黑豆奶 黒豆ミルク
+无糖燕麦奶|Unsweetened oat milk|無糖オーツミルク|milk|world|200ml||d05|燕麦饮 燕麦乳 oat drink
+无糖杏仁奶|Unsweetened almond milk|無糖アーモンドミルク|milk|world|200ml||d05|扁桃仁奶 巴旦木奶 almond drink
+无糖米奶|Unsweetened rice milk|無糖ライスミルク|milk|world|200ml||d05|大米饮 米乳 rice drink
+无糖腰果奶|Unsweetened cashew milk|無糖カシューミルク|milk|world|200ml||d05|腰果乳
+花生牛奶|Sweet peanut milk with dairy|加糖ピーナッツ牛乳|milk|cn|150ml|sugar dairy|d05|花生奶 花生乳饮料
+核桃乳（含糖）|Sweetened walnut drink|加糖くるみミルク|milk|cn|150ml|sugar|d05|核桃奶 核桃露
+原味无糖酸奶|Unsweetened plain yogurt|プレーンヨーグルト（無糖）|milk|world|150ml|dairy|d06|原味酸奶 纯酸奶 酸乳 yoghurt
+甜味酸奶|Sweetened yogurt|加糖ヨーグルト|milk|world|150ml|dairy sugar|d06|加糖酸奶 风味酸乳
+饮用型酸奶|Sweetened drinking yogurt|飲むヨーグルト（加糖）|milk|world|150ml|dairy sugar|d06|喝的酸奶 酸奶饮品
+乳酸菌饮料|Sweetened lactic acid drink|乳酸菌飲料（加糖）|milk|world|100ml|dairy sugar|d06|活菌饮料 益生菌饮料 酸甜乳饮料
+土耳其咸酸奶|Ayran|アイラン|milk|me|150ml|dairy salt|d06|艾兰 土耳其酸奶 咸优格 ayran
+酪乳|Cultured buttermilk|発酵バターミルク|milk|world|150ml|dairy|d06|发酵酪乳
+咸拉西|Salted lassi|塩ラッシー|milk|sa|150ml|dairy salt|d06|印度咸酸奶饮
+草莓牛奶|Strawberry milk|いちごミルク|milk|world|150ml|dairy sugar|d07|草莓奶 草莓味乳饮料
+玫瑰牛奶|Rose milk|ローズミルク|milk|sa|150ml|dairy sugar|d07|印度玫瑰奶
+蜜桃牛奶|Peach milk|桃ミルク|milk|world|150ml|dairy sugar|d07|白桃牛奶 桃子奶
+草莓酸奶|Strawberry yogurt drink|いちごの飲むヨーグルト|milk|world|150ml|dairy sugar|d07|草莓优酪乳
+马来玫瑰炼乳饮|Bandung rose syrup milk|バンドン（バラシロップミルク）|milk|sea|150ml|dairy sugar|d07|玫瑰露奶 air bandung sirap bandung
+热巧克力|Hot chocolate|ホットチョコレート|other|world|150ml|dairy sugar chocolate caffeine|d08|热可可 可可饮品 hot cocoa
+巧克力牛奶|Chocolate milk|チョコレートミルク|milk|world|150ml|dairy sugar chocolate caffeine|d08|可可奶 巧克力奶
+无糖可可牛奶|Unsweetened cocoa milk|無糖ミルクココア|milk|world|150ml|dairy chocolate caffeine|d08|纯可可粉冲牛奶
+巧克力奶昔|Chocolate milkshake|チョコレートシェイク|milk|world|150ml|dairy sugar chocolate caffeine oily|d08|巧克力冰沙
+麦芽可可奶|Malted cocoa milk|麦芽入りミルクココア|milk|world|150ml|dairy sugar chocolate caffeine|d08|麦芽可可饮料
+墨西哥玉米热巧克力|Champurrado|チャンプラード|other|la|150ml|dairy sugar chocolate caffeine|d08|墨西哥可可玉米饮
+绿茶|Green tea|緑茶|tea|cn|180ml|caffeine|d09|清茶 无糖绿茶 green tea
+西湖龙井|Longjing green tea|西湖龍井茶|tea|cn|150ml|caffeine|d09|龙井茶 龙井 龍井茶 Dragon Well
+碧螺春|Biluochun green tea|碧螺春|tea|cn|150ml|caffeine|d09|洞庭碧螺春
+茉莉花茶|Jasmine green tea|ジャスミン茶|tea|cn|180ml|caffeine|d09|茉莉绿茶 茉莉茶底 茉莉毛尖 香片
+日式煎茶|Sencha|煎茶|tea|jp|150ml|caffeine|d09|日本绿茶 せんちゃ
+玉露茶|Gyokuro|玉露|tea|jp|60ml|caffeine|d09|日本玉露 日本茶
+玄米茶|Genmaicha|玄米茶|tea|jp|150ml|caffeine|d09|炒米绿茶 brown rice tea
+白茶|White tea|白茶|tea|cn|150ml|caffeine|d09|白毫银针 白牡丹 寿眉
+黄山毛峰|Huangshan Maofeng tea|黄山毛峰|tea|cn|150ml|caffeine|d09|毛峰茶
+马黛茶|Yerba mate|マテ茶|tea|la|150ml|caffeine|d09|阿根廷马黛茶 yerba maté
+摩洛哥薄荷茶|Moroccan mint tea|モロッカンミントティー|tea|af|150ml|mint sugar caffeine|d09|薄荷绿茶 atay
+乌龙茶|Oolong tea|ウーロン茶|tea|cn|180ml|caffeine|d10|青茶 乌龙 烏龍茶
+铁观音|Tieguanyin oolong|鉄観音茶|tea|cn|150ml|caffeine|d10|安溪铁观音 鉄観音
+大红袍|Dahongpao oolong|大紅袍|tea|cn|150ml|caffeine|d10|岩茶 武夷岩茶 Da Hong Pao
+凤凰单丛|Phoenix Dancong oolong|鳳凰単叢茶|tea|cn|150ml|caffeine|d10|单枞 鸭屎香 鸭屎香茶 银花香
+冻顶乌龙|Dong Ding oolong|凍頂烏龍茶|tea|cn|150ml|caffeine|d10|冻顶茶 台湾乌龙
+桂花乌龙|Osmanthus oolong|キンモクセイ烏龍茶|tea|cn|150ml|caffeine|d10|桂花茶底
+普洱生茶|Raw pu-erh tea|生プーアル茶|tea|cn|150ml|caffeine|d10|生普 普洱茶
+南非博士茶|Rooibos tea|ルイボスティー|tea|af|200ml||d10|路易波士茶 南非红茶 red bush
+红茶|Black tea|紅茶|tea|world|180ml|caffeine|d11|清红茶 无糖红茶 plain black tea
+伯爵红茶|Earl Grey tea|アールグレイ|tea|eu|180ml|caffeine|d11|伯爵茶 佛手柑红茶
+英式早餐茶|English breakfast tea|イングリッシュブレックファスト|tea|eu|180ml|caffeine|d11|英式红茶
+阿萨姆红茶|Assam tea|アッサムティー|tea|sa|150ml|caffeine|d11|阿萨姆 アッサム
+大吉岭红茶|Darjeeling tea|ダージリンティー|tea|sa|150ml|caffeine|d11|大吉岭 Darjeeling
+锡兰红茶|Ceylon tea|セイロンティー|tea|sa|150ml|caffeine|d11|斯里兰卡红茶
+祁门红茶|Keemun tea|祁門紅茶|tea|cn|150ml|caffeine|d11|祁红
+正山小种|Lapsang Souchong|正山小種|tea|cn|150ml|caffeine|d11|小种红茶
+普洱熟茶|Ripe pu-erh tea|熟成プーアル茶|tea|cn|150ml|caffeine|d11|熟普 普洱茶 プーアル茶
+土耳其红茶|Turkish black tea|トルコ紅茶|tea|me|100ml|caffeine|d11|土耳其茶 Türk çayı
+抹茶|Matcha|抹茶|tea|jp|70ml|caffeine|d12|薄茶 日式抹茶 まっちゃ
+浓抹茶|Koicha (thick matcha)|濃茶|tea|jp|40ml|caffeine|d12|浓茶 koicha
+冰抹茶（水调）|Iced matcha with water|冷やし抹茶|tea|jp|150ml|caffeine|d12|冷抹茶
+洋甘菊茶|Chamomile tea|カモミールティー|tea|world|200ml||d13|甘菊茶 chamomile infusion
+菊花茶|Chrysanthemum tea|菊花茶|tea|cn|200ml||d13|杭白菊 胎菊 菊花水
+桂花泡水|Osmanthus infusion|キンモクセイの花茶|tea|cn|180ml||d13|桂花茶 纯桂花
+薄荷茶|Peppermint infusion|ペパーミントティー|tea|world|180ml|mint|d13|薄荷水 西洋薄荷茶 mint tea
+柠檬草茶|Lemongrass tea|レモングラスティー|tea|sea|180ml||d13|香茅茶 香茅水
+洛神花茶（无糖）|Unsweetened hibiscus tea|無糖ハイビスカスティー|tea|world|150ml|acid|d14|玫瑰茄茶 洛神茶 roselle
+西非洛神花甜饮|West African bissap|ビサップ|other|af|150ml|acid sugar|d14|非洲木槿饮 zobo sobolo
+墨西哥洛神花水|Agua de Jamaica|アグア・デ・ハマイカ|other|la|150ml|acid sugar|d14|墨西哥木槿花饮
+玫瑰花茶|Rose petal infusion|ローズティー|tea|cn|180ml||d14|干玫瑰茶 玫瑰泡水
+酸梅汤|Sour plum drink|酸梅湯|other|cn|150ml|acid sugar|d14|乌梅汁 乌梅汤 suanmeitang
+山楂饮|Hawthorn drink|サンザシドリンク|other|cn|150ml|acid sugar|d14|山楂汁 山楂水 果丹皮饮
+蔓越莓汁|Cranberry juice|クランベリージュース|juice|world|100ml|sugar acid|d14|小红莓汁
+大麦茶|Roasted barley tea|麦茶|tea|jp|200ml||d15|麦茶 韩式大麦茶 보리차 mugicha boricha
+苦荞茶|Tartary buckwheat tea|韃靼そば茶|tea|cn|200ml||d15|黑苦荞 荞麦茶
+焙茶|Hojicha|ほうじ茶|tea|jp|180ml|caffeine|d15|日本焙茶 炒茶 焙じ茶
+韩式玉米茶|Roasted corn tea|韓国とうもろこし茶|tea|kr|200ml||d15|玉米茶 옥수수차 oksusu-cha
+冬瓜茶|Sweet winter melon tea|冬瓜茶|tea|cn|150ml|sugar|d15|冬瓜水 冬瓜露
+乌梅茶（无糖）|Unsweetened smoked plum tea|無糖の烏梅茶|tea|cn|150ml|acid|d15|乌梅水
+韩式青梅茶|Korean plum tea|韓国の梅茶|tea|kr|150ml|sugar acid|d15|青梅糖浆水 maesil-cha 매실차
+柠檬红茶|Iced lemon black tea|アイスレモンティー|tea|world|150ml|sugar acid caffeine|d16|冰红茶 柠檬茶 冻柠茶
+手打香水柠檬茶|Hand-pounded lemon tea|手もみ香水レモンティー|tea|cn|150ml|sugar acid caffeine|d16|暴打柠檬茶 鸭屎香柠檬茶
+柠檬绿茶（无糖）|Unsweetened lemon green tea|無糖レモン緑茶|tea|world|180ml|acid caffeine|d16|无糖柠茶 冰绿茶
+蜂蜜柚子茶|Honey citron tea|ゆず茶|tea|kr|150ml|sugar acid|d16|韩式柚子茶 유자차 yuja-cha
+美式甜冰茶|Southern sweet tea|アメリカ南部の甘いアイスティー|tea|na|150ml|sugar caffeine|d16|甜红茶 sweet iced tea
+冰茶柠檬饮|Arnold Palmer|アーノルド・パーマー|tea|na|150ml|sugar caffeine acid|d16|柠檬水混冰茶 half and half iced tea
+百香果绿茶|Passion fruit green tea|パッションフルーツ緑茶|tea|cn|150ml|sugar acid caffeine|d16|百香果双响炮 百香果茶
+珍珠奶茶|Bubble milk tea|タピオカミルクティー|boba|cn|200ml|sugar caffeine dairy|d17|波霸奶茶 珍奶 珍珠鲜奶茶 奶茶 boba pearl milk tea bubble tea
+珍珠奶绿|Jasmine green milk tea with boba|タピオカジャスミンミルクティー|boba|cn|200ml|sugar caffeine dairy|d17|珍珠茉莉奶绿
+布丁奶茶|Pudding milk tea|プリンミルクティー|boba|cn|200ml|sugar caffeine dairy|d17|鸡蛋布丁奶茶
+红豆奶茶|Red bean milk tea|小豆ミルクティー|boba|cn|200ml|sugar caffeine dairy gas|d17|蜜豆奶茶
+椰果奶茶|Nata de coco milk tea|ナタデココミルクティー|boba|cn|200ml|sugar caffeine dairy|d17|椰果红茶拿铁
+烧仙草奶茶|Grass jelly milk tea|仙草ゼリーミルクティー|boba|cn|200ml|sugar caffeine dairy|d17|仙草冻奶茶
+鲜奶茶|Fresh milk tea|フレッシュミルクティー|boba|cn|200ml|sugar caffeine dairy|d18|原味奶茶 红茶拿铁 鲜乳茶 鲜牛乳茶 奶茶 black milk tea
+无糖鲜奶茶|Unsweetened fresh milk tea|無糖ミルクティー|boba|cn|200ml|caffeine dairy|d18|无糖奶茶 不另加糖鲜奶茶
+茉莉奶绿|Jasmine milk tea|ジャスミンミルクティー|boba|cn|200ml|sugar caffeine dairy|d18|茉莉鲜奶茶 茉莉雪芽奶茶 奶绿 茉莉鲜奶
+乌龙奶茶|Oolong milk tea|ウーロンミルクティー|boba|cn|200ml|sugar caffeine dairy|d18|乌龙茶拿铁 乌龙鲜奶茶
+伯爵奶茶|Earl Grey milk tea|アールグレイミルクティー|boba|world|200ml|sugar caffeine dairy|d18|伯爵鲜奶茶
+港式丝袜奶茶|Hong Kong milk tea|香港式ミルクティー|boba|cn|150ml|sugar caffeine dairy|d18|港式奶茶 丝袜奶茶 冻奶茶
+泰式奶茶|Thai iced milk tea|タイミルクティー|boba|sea|150ml|sugar caffeine dairy|d18|泰奶 泰式红奶茶 cha yen ชาเย็น
+南洋拉茶|Teh tarik|テータリック|boba|sea|150ml|sugar caffeine dairy|d18|马来西亚拉茶 新加坡拉茶
+印度香料奶茶|Masala chai|マサラチャイ|boba|sa|150ml|sugar caffeine dairy spicy|d18|印度拉茶 印度奶茶 chai tea
+卡拉克奶茶|Karak chai|カラックチャイ|boba|me|150ml|sugar caffeine dairy|d18|海湾奶茶 karak tea
+咸奶茶|Mongolian salted milk tea|モンゴル風塩ミルクティー|boba|cn|150ml|salt caffeine dairy|d18|蒙古奶茶 内蒙古奶茶
+藏式酥油茶|Tibetan butter tea|チベットのバター茶|tea|cn|100ml|salt oily caffeine dairy|d18|酥油茶 po cha
+黑糖珍珠鲜奶|Brown sugar boba milk|黒糖タピオカミルク|boba|cn|150ml|sugar dairy|d19|脏脏鲜奶 虎纹鲜奶 黑糖波霸鲜奶 tiger milk
+黑糖珍珠奶茶|Brown sugar bubble tea|黒糖タピオカミルクティー|boba|cn|150ml|sugar caffeine dairy|d19|黑糖波霸奶茶
+焦糖烤奶茶|Caramel roasted milk tea|キャラメル焙煎ミルクティー|boba|cn|150ml|sugar caffeine dairy|d19|烤奶 焦糖奶茶
+黑糖姜奶|Brown sugar ginger milk|黒糖ジンジャーミルク|milk|cn|150ml|sugar dairy spicy|d19|黑糖姜汁牛奶
+芋泥鲜奶|Taro purée milk|タロイモミルク|boba|cn|150ml|sugar dairy|d20|芋头牛奶 芋泥牛乳 芋泥波波鲜奶
+香芋奶茶|Taro milk tea|タロイモミルクティー|boba|cn|150ml|sugar caffeine dairy|d20|芋泥奶茶 芋头奶茶
+紫薯牛奶|Purple sweet potato milk|紫いもミルク|milk|world|150ml|sugar dairy|d20|紫薯拿铁
+菲律宾紫山药奶昔|Ube shake|ウベシェイク|milk|sea|150ml|sugar dairy|d20|菲律宾紫薯奶昔 紫山药饮
+红豆牛奶冰沙|Sweet red bean milk slush|小豆ミルクスムージー|milk|cn|150ml|sugar dairy gas|d20|红豆冰沙 红豆冰
+抹茶拿铁|Matcha latte|抹茶ラテ|boba|jp|180ml|sugar caffeine dairy|d21|抹茶牛奶 抹茶鲜奶 抹茶奶茶 冰抹茶拿铁
+无糖抹茶拿铁|Unsweetened matcha latte|無糖抹茶ラテ|boba|jp|180ml|caffeine dairy|d21|无糖抹茶牛奶 纯抹茶拿铁
+抹茶燕麦拿铁|Matcha oat latte|抹茶オーツラテ|boba|world|180ml|sugar caffeine|d21|燕麦抹茶
+泰式绿奶茶|Thai green milk tea|タイグリーンミルクティー|boba|sea|150ml|sugar caffeine dairy|d21|泰绿 泰式绿奶
+斑斓牛奶|Pandan milk|パンダンミルク|milk|sea|150ml|sugar dairy|d21|班兰奶 香兰叶牛奶
+草莓果茶|Strawberry fruit tea|いちごフルーツティー|tea|cn|150ml|sugar acid caffeine|d22|草莓绿茶 草莓茶 水果茶
+葡萄乌龙茶|Grape oolong iced tea|ぶどうウーロンティー|tea|cn|150ml|sugar caffeine|d22|葡萄果茶 葡萄茶
+西柚茉莉茶|Grapefruit jasmine tea|グレープフルーツジャスミンティー|tea|cn|150ml|sugar acid caffeine|d22|满杯红柚 西柚茶
+荔枝红茶（果饮）|Lychee iced tea|ライチアイスティー|tea|cn|150ml|sugar caffeine|d22|荔枝果茶 荔枝冰茶
+杨梅果茶|Chinese bayberry tea|ヤマモモティー|tea|cn|150ml|sugar acid caffeine|d22|杨梅冰茶
+芝士蜜桃茶|Peach tea with cheese foam|桃チーズティー|boba|cn|150ml|sugar caffeine oily dairy|d23|芝芝桃桃 桃子奶盖茶
+芝士绿茶|Green tea with cheese foam|緑茶チーズティー|boba|cn|150ml|sugar caffeine oily dairy|d23|奶盖绿茶 芝士奶盖茶 茶奶盖
+海盐奶盖乌龙|Salted cream oolong tea|塩クリームウーロン茶|boba|cn|150ml|sugar caffeine salt oily dairy|d23|海盐奶盖茶 乌龙奶盖
+芝士葡萄茶|Grape tea with cheese foam|ぶどうチーズティー|boba|cn|150ml|sugar caffeine oily dairy|d23|多肉葡萄 芝芝葡萄
+芝士草莓茶|Strawberry tea with cheese foam|いちごチーズティー|boba|cn|150ml|sugar acid caffeine oily dairy|d23|莓莓芝士 芝芝莓莓
+意式浓缩咖啡|Espresso|エスプレッソ|coffee|eu|30ml|caffeine|d24|浓缩咖啡 espresso shot 意式特浓
+双份浓缩|Double espresso|ダブルエスプレッソ|coffee|eu|60ml|caffeine|d24|双份意式浓缩 doppio
+短萃浓缩|Ristretto|リストレット|coffee|eu|20ml|caffeine|d24|短萃咖啡 精粹浓缩
+长萃浓缩|Lungo|ルンゴ|coffee|eu|60ml|caffeine|d24|长萃咖啡
+土耳其咖啡（无糖）|Unsweetened Turkish coffee|無糖トルココーヒー|coffee|me|60ml|caffeine|d24|Türk kahvesi
+古巴甜咖啡|Cuban espresso|キューバンコーヒー|coffee|la|50ml|sugar caffeine|d24|cafecito café cubano
+阿拉伯小豆蔻咖啡|Arabic cardamom coffee|アラビックコーヒー|coffee|me|60ml|caffeine|d24|阿拉伯咖啡 qahwa
+埃塞俄比亚壶煮咖啡|Ethiopian jebena coffee|エチオピアのジェベナコーヒー|coffee|af|100ml|caffeine|d24|buna 埃塞俄比亚咖啡
+美式咖啡|Americano|アメリカーノ|coffee|world|180ml|caffeine|d25|热美式 美式黑咖啡 热黑咖啡 黑咖啡 黑咖 黑啡 caffè americano
+手冲咖啡|Pour-over coffee|ハンドドリップコーヒー|coffee|world|180ml|caffeine|d25|手冲 单品咖啡 手滤咖啡
+滴滤咖啡|Drip coffee|ドリップコーヒー|coffee|world|180ml|caffeine|d25|美式滴滤 滤泡咖啡 挂耳咖啡 filter coffee
+速溶黑咖啡|Instant black coffee|無糖インスタントコーヒー|coffee|world|150ml|caffeine|d25|纯速溶 无糖速溶咖啡
+低因咖啡|Decaffeinated coffee|カフェインレスコーヒー|coffee|world|180ml|caffeine|d25|脱咖啡因咖啡 低咖啡因咖啡 decaf デカフェ
+澳式长黑咖啡|Long black|ロングブラック|coffee|oc|150ml|caffeine|d25|澳黑 长黑
+法压咖啡|French press coffee|フレンチプレスコーヒー|coffee|world|180ml|caffeine|d25|法压壶 coffee press
+墨西哥肉桂咖啡|Café de olla|カフェ・デ・オジャ|coffee|la|120ml|caffeine sugar|d25|红糖肉桂咖啡
+冰美式|Iced Americano|アイスアメリカーノ|coffee|world|200ml|caffeine|d26|冰黑咖啡 美式冰咖啡 iced black coffee
+冷萃咖啡|Cold brew coffee|コールドブリューコーヒー|coffee|world|150ml|caffeine|d26|冰酿咖啡 冷泡咖啡 水出しコーヒー
+冰滴咖啡|Ice drip coffee|水出しドリップコーヒー|coffee|world|100ml|caffeine|d26|滴冰咖啡 Kyoto-style coffee
+气泡美式|Sparkling Americano|スパークリングアメリカーノ|coffee|world|150ml|caffeine fizzy|d26|苏打美式 气泡咖啡
+浓缩汤力咖啡|Espresso tonic|エスプレッソトニック|coffee|eu|150ml|caffeine sugar fizzy|d26|汤力美式
+冰柠咖啡|Iced lemon coffee|アイスレモンコーヒー|coffee|world|150ml|caffeine sugar acid|d26|柠檬美式 柠咖
+拿铁咖啡|Caffè latte|カフェラテ|coffee|eu|200ml|caffeine dairy|d27|热拿铁 拿铁 latte
+澳白咖啡|Flat white|フラットホワイト|coffee|oc|150ml|caffeine dairy|d27|馥芮白 澳瑞白 小白咖啡
+燕麦拿铁（无糖）|Unsweetened oat latte|無糖オーツミルクラテ|coffee|world|180ml|caffeine|d27|燕麦奶咖啡 燕麦咖啡
+豆奶拿铁（无糖）|Unsweetened soy latte|無糖ソイラテ|coffee|world|180ml|caffeine gas|d27|豆浆拿铁
+杏仁奶拿铁（无糖）|Unsweetened almond latte|無糖アーモンドミルクラテ|coffee|world|180ml|caffeine|d27|巴旦木拿铁
+法式欧蕾咖啡|Café au lait|カフェオレ|coffee|eu|180ml|caffeine dairy|d27|欧蕾咖啡 牛奶咖啡
+西班牙科尔塔多咖啡|Cortado|コルタード|coffee|eu|90ml|caffeine dairy|d27|西班牙切割咖啡
+香草拿铁|Vanilla latte|バニララテ|coffee|world|180ml|caffeine dairy sugar|d27|香草咖啡
+三合一速溶咖啡（含乳）|3-in-1 instant coffee with milk|乳成分入りスティックコーヒー|coffee|world|150ml|caffeine dairy sugar|d27|速溶奶咖 速溶咖啡
+卡布奇诺|Cappuccino|カプチーノ|coffee|eu|150ml|caffeine dairy|d28|卡布 卡布基诺
+浓缩玛奇朵|Espresso macchiato|エスプレッソマキアート|coffee|eu|50ml|caffeine dairy|d28|意式玛奇朵
+维也纳奶油咖啡|Viennese cream coffee|ウインナーコーヒー|coffee|eu|150ml|caffeine dairy oily sugar|d28|维也纳咖啡 奶油咖啡
+韩式泡沫咖啡|Dalgona coffee|ダルゴナコーヒー|coffee|kr|150ml|caffeine dairy sugar|d28|韩国椪糖咖啡 400次咖啡 달고나 커피
+冰拿铁|Iced latte|アイスカフェラテ|coffee|world|200ml|caffeine dairy|d29|冰咖啡拿铁 冰牛奶咖啡
+焦糖玛奇朵|Caramel macchiato|キャラメルマキアート|coffee|world|180ml|caffeine dairy sugar|d29|焦糖咖啡
+生椰拿铁（含糖）|Sweetened coconut latte|加糖ココナッツラテ|coffee|cn|180ml|caffeine sugar oily|d29|椰乳拿铁 椰奶咖啡
+越南冰滴炼乳咖啡|Vietnamese iced milk coffee|ベトナム練乳アイスコーヒー|coffee|sea|150ml|caffeine dairy sugar|d29|越南冰咖啡 cà phê sữa đá
+泰式冰咖啡（炼乳）|Thai iced coffee with condensed milk|タイ風練乳アイスコーヒー|coffee|sea|150ml|caffeine dairy sugar|d29|泰国冰咖啡
+港式鸳鸯|Hong Kong coffee milk tea|香港式コーヒーミルクティー|coffee|cn|150ml|caffeine dairy sugar|d29|鸳鸯奶茶 咖啡奶茶 yuenyeung
+脏咖啡|Dirty coffee|ダーティーコーヒー|coffee|world|120ml|caffeine dairy|d29|脏脏咖啡 dirty
+椰子美式|Coconut water Americano|ココナッツウォーターアメリカーノ|coffee|world|150ml|sugar caffeine|d29|椰青美式 椰子水咖啡
+冰博克拿铁|Latte with freeze-concentrated milk|濃縮ミルクのカフェラテ|coffee|cn|150ml|dairy caffeine oily|d29|冰博克咖啡 冰博客拿铁
+摩卡咖啡|Caffè mocha|カフェモカ|coffee|world|150ml|caffeine dairy chocolate sugar|d30|摩卡 巧克力咖啡
+白巧克力摩卡|White chocolate mocha|ホワイトチョコモカ|coffee|world|150ml|caffeine dairy chocolate sugar|d30|白摩卡
+摩卡咖啡冰沙|Blended iced mocha|モカフローズンコーヒー|coffee|world|150ml|caffeine dairy chocolate sugar oily|d30|摩卡星冰乐 摩卡冰乐
+咖啡冰沙（奶油顶）|Coffee frappé with whipped cream|ホイップ入りコーヒーフラッペ|coffee|world|150ml|caffeine dairy sugar oily|d30|星冰乐 奶油咖啡冰沙 coffee frappe
+爱尔兰咖啡|Irish coffee|アイリッシュコーヒー|alcohol|eu|0ml|alcohol caffeine dairy sugar oily|d30|威士忌咖啡
+澳式冰咖啡（冰淇淋）|Australian iced coffee with ice cream|アイスクリーム入り豪州アイスコーヒー|coffee|oc|150ml|dairy sugar oily caffeine|d30|澳式冰咖啡
+橙汁|Orange juice|オレンジジュース|juice|world|150ml|sugar acid|d31|鲜榨橙汁 纯橙汁 100%橙汁 香橙汁 NFC
+橘子汁|Mandarin juice|みかんジュース|juice|world|150ml|sugar acid|d31|柑橘汁 柑汁 蜜柑汁
+胡萝卜汁|Carrot juice|にんじんジュース|juice|world|150ml|sugar|d31|红萝卜汁
+沙棘果汁|Sea buckthorn juice|サジージュース|juice|cn|100ml|sugar acid|d31|沙棘汁 沙棘饮
+木瓜汁|Papaya juice|パパイヤジュース|juice|sea|150ml|sugar|d31|番木瓜汁
+苹果汁|Apple juice|りんごジュース|juice|world|150ml|sugar acid gas|d32|纯苹果汁 100%苹果汁 リンゴジュース
+梨汁|Pear juice|梨ジュース|juice|world|150ml|sugar gas|d32|雪梨汁 鲜榨梨汁
+白葡萄汁|White grape juice|白ぶどうジュース|juice|world|150ml|sugar acid|d32|白提汁
+菠萝汁|Pineapple juice|パイナップルジュース|juice|world|150ml|sugar acid|d32|凤梨汁
+荔枝汁|Lychee juice|ライチジュース|juice|cn|150ml|sugar|d32|荔枝饮
+甘蔗汁|Sugarcane juice|サトウキビジュース|juice|world|100ml|sugar|d32|鲜榨甘蔗汁 nước mía caldo de cana
+冰糖雪梨饮|Rock sugar pear drink|氷砂糖入り梨ドリンク|other|cn|150ml|sugar gas|d32|冰糖雪梨水 雪梨汤
+苹果醋饮料|Sweetened apple vinegar drink|加糖りんご酢ドリンク|other|world|150ml|sugar acid|d32|苹果醋 果醋饮品
+西瓜汁|Watermelon juice|すいかジュース|juice|world|150ml|sugar|d33|鲜榨西瓜汁 西瓜水
+番茄汁（无盐）|Unsalted tomato juice|食塩無添加トマトジュース|juice|world|150ml|sugar acid|d33|西红柿汁 纯番茄汁
+粉红西柚汁|Pink grapefruit juice|ピンクグレープフルーツジュース|juice|world|150ml|sugar acid|d33|葡萄柚汁 西柚汁
+红心番石榴汁|Pink guava juice|ピンクグァバジュース|juice|world|150ml|sugar|d33|芭乐汁 番石榴汁
+草莓汁|Strawberry juice|いちごジュース|juice|world|150ml|sugar acid|d33|鲜榨草莓汁
+墨西哥西瓜凉饮|Watermelon agua fresca|スイカのアグアフレスカ|other|la|150ml|sugar|d33|agua de sandía
+芒果冰沙|Mango smoothie|マンゴースムージー|juice|world|150ml|sugar|d34|芒果果昔 芒果沙冰
+芒果汁|Mango juice|マンゴージュース|juice|world|150ml|sugar|d34|芒果饮料 芒果果汁
+百香果汁|Passion fruit juice|パッションフルーツジュース|juice|world|100ml|sugar acid|d34|西番莲汁
+黄桃汁|Yellow peach juice|黄桃ジュース|juice|world|150ml|sugar gas|d34|桃汁 蜜桃汁
+杨枝甘露饮|Mango pomelo sago drink with milk|マンゴーとポメロのサゴミルク|boba|cn|150ml|sugar acid dairy oily|d34|杨枝甘露 芒果西米露
+芒果椰奶昔|Mango coconut smoothie|マンゴーココナッツスムージー|juice|sea|150ml|sugar oily|d34|芒果椰汁
+混合蔬菜汁|Mixed green vegetable juice|緑の野菜ジュース|juice|world|150ml|sugar|d35|绿色蔬菜汁 青菜汁 vegetable juice
+黄瓜汁|Cucumber juice|きゅうりジュース|juice|world|150ml|sugar|d35|青瓜汁
+芹菜汁|Celery juice|セロリジュース|juice|world|150ml|sugar|d35|西芹汁
+猕猴桃汁|Kiwifruit juice|キウイジュース|juice|world|150ml|sugar acid|d35|奇异果汁
+菠菜苹果果昔|Spinach and apple smoothie|ほうれん草とりんごのスムージー|juice|world|150ml|sugar gas|d35|绿果昔 绿色蔬果昔 green smoothie
+羽衣甘蓝汁|Kale juice|ケール青汁|juice|world|150ml|sugar gas|d35|青汁
+葡萄汁|Purple grape juice|紫ぶどうジュース|juice|world|150ml|sugar acid|d36|红葡萄汁 黑葡萄汁 葡萄原汁
+蓝莓汁|Blueberry juice|ブルーベリージュース|juice|world|150ml|sugar acid|d36|蓝莓果汁
+石榴汁|Pomegranate juice|ザクロジュース|juice|world|150ml|sugar acid|d36|红石榴汁
+酸樱桃汁|Tart cherry juice|タルトチェリージュース|juice|world|100ml|sugar acid|d36|樱桃汁 酸樱桃原汁
+西梅汁|Prune juice|プルーンジュース|juice|world|100ml|sugar gas|d36|西梅果汁 西梅饮
+桑葚汁|Mulberry juice|桑の実ジュース|juice|cn|150ml|sugar|d36|桑椹汁
+甜菜根汁|Beetroot juice|ビーツジュース|juice|world|150ml|sugar|d36|红菜头汁
+秘鲁紫玉米饮|Chicha morada|チチャ・モラーダ|other|la|150ml|sugar acid|d36|秘鲁紫玉米汁 无酒精紫玉米饮
+葡萄汽水|Grape soda|グレープソーダ|soda|world|150ml|sugar fizzy acid|d36|葡萄味汽水
+草莓酸奶昔|Strawberry yogurt smoothie|いちごヨーグルトスムージー|juice|world|150ml|sugar dairy|d37|酸奶草莓果昔
+草莓奶昔|Strawberry milkshake|いちごミルクシェイク|milk|world|150ml|sugar dairy oily|d37|草莓冰淇淋奶昔
+香蕉草莓果昔|Strawberry banana smoothie|いちごバナナスムージー|juice|world|150ml|sugar|d37|草莓香蕉冰沙
+蜜桃酸奶昔|Peach yogurt smoothie|桃ヨーグルトスムージー|juice|world|150ml|sugar dairy gas|d37|桃子酸奶昔
+火龙果酸奶昔|Dragon fruit yogurt smoothie|ドラゴンフルーツヨーグルトスムージー|juice|world|150ml|sugar dairy|d37|红心火龙果奶昔
+鲜柠檬水（加糖）|Sweet lemonade|レモネード（加糖）|other|world|150ml|sugar acid|d38|冰鲜柠檬水 美式柠檬水 柠檬汁
+蜂蜜柠檬水|Honey lemon drink|はちみつレモン|other|world|150ml|sugar acid|d38|蜂蜜柠檬茶 柠蜜
+青柠汁饮料|Limeade|ライムエード|other|world|150ml|sugar acid|d38|青柠水 酸柑水
+金桔柠檬饮|Kumquat lemonade|金柑レモネード|other|cn|150ml|sugar acid|d38|金柠 金橘柠檬
+薄荷柠檬冰饮|Limonana|リモナーナ|other|me|150ml|sugar acid mint|d38|薄荷柠檬汁 mint lemonade
+印度咸甜柠檬水|Salted sweet nimbu pani|インドの塩レモネード|other|sa|150ml|sugar acid salt|d38|shikanji
+无酒精莫吉托|Virgin mojito|バージンモヒート|soda|la|150ml|sugar acid mint fizzy|d38|无酒精莫吉多 青柠薄荷苏打 mocktail
+无糖柠檬汽水|Sugar-free lemon soda|無糖レモンソーダ|soda|world|150ml|fizzy acid|d38|零糖柠檬汽水
+莫吉托|Mojito|モヒート|alcohol|la|0ml|alcohol mint sugar acid fizzy|d38|莫吉多 朗姆薄荷鸡尾酒
+可乐|Cola|コーラ|soda|world|150ml|sugar caffeine fizzy acid|d39|可口可乐 百事可乐 碳酸饮料 汽水 coke pepsi
+无糖可乐|Sugar-free cola|ゼロシュガーコーラ|soda|world|150ml|caffeine fizzy acid|d39|零度可乐 健怡可乐 零糖可乐 diet cola zero cola
+无咖啡因可乐（含糖）|Caffeine-free regular cola|カフェインゼロの加糖コーラ|soda|world|150ml|sugar fizzy acid|d39|脱咖啡因可乐
+沙士（无咖啡因）|Caffeine-free root beer|ルートビア（カフェインなし）|soda|na|150ml|sugar fizzy|d39|沙示 根汁汽水 麦根沙士
+酸樱桃可乐|Cherry cola|チェリーコーラ|soda|na|150ml|sugar caffeine fizzy acid|d39|樱桃味可乐
+柠檬可乐|Lemon cola|レモンコーラ|soda|world|150ml|sugar caffeine fizzy acid|d39|冻柠乐 柠乐
+黑啤酒|Dark beer|黒ビール|alcohol|eu|0ml|alcohol fizzy|d39|黑啤 世涛 stout
+朗姆可乐|Rum and cola|ラムコーク|alcohol|la|0ml|alcohol sugar fizzy caffeine acid|d39|自由古巴 古巴自由 cuba libre
+橙味汽水|Orange soda|オレンジソーダ|soda|world|150ml|sugar fizzy acid|d40|橙子汽水 芬达 橘子水 橘子汽水
+姜汁汽水|Ginger ale|ジンジャーエール|soda|world|150ml|sugar fizzy|d40|干姜水 干姜汽水
+苹果汽水|Apple soda|アップルソーダ|soda|world|150ml|sugar fizzy acid|d40|苹果西打 苹果味汽水
+菠萝汽水|Pineapple soda|パインソーダ|soda|world|150ml|sugar fizzy acid|d40|凤梨汽水
+能量饮料（无气）|Still energy drink|無炭酸エナジードリンク|other|world|100ml|sugar caffeine|d40|无气功能饮料 牛磺酸咖啡因饮料
+运动饮料|Sports drink|スポーツドリンク|other|world|200ml|sugar|d41|运动水 等渗饮料 补充电解质饮料 isotonic drink
+维生素饮料（加糖）|Sweetened vitamin drink|加糖ビタミン飲料|other|world|150ml|sugar|d41|维他命饮料 维他命水 vitamin water
+能量饮料（含气）|Carbonated energy drink|炭酸入りエナジードリンク|soda|world|100ml|sugar caffeine fizzy acid|d41|功能饮料 提神饮料 能量汽水
+无糖能量汽水|Sugar-free carbonated energy drink|無糖炭酸エナジードリンク|soda|world|100ml|caffeine fizzy acid|d41|无糖能量饮料 sugar free energy drink
+椰子水|Coconut water|ココナッツウォーター|other|sea|150ml|sugar|d42|椰青水 椰水 纯椰子水
+加糖椰汁|Sweetened coconut milk drink|加糖ココナッツミルク飲料|milk|sea|150ml|sugar oily|d42|椰奶 椰子汁 椰乳饮品
+椰子气泡水|Sparkling coconut water|炭酸ココナッツウォーター|soda|sea|150ml|sugar fizzy|d42|椰青气泡水
+无酒精椰林飘香|Virgin piña colada|バージンピニャコラーダ|other|la|150ml|sugar acid oily|d42|凤梨椰奶冰沙 virgin pina colada
+姜茶（无糖）|Unsweetened ginger infusion|無糖しょうが湯|tea|world|150ml|spicy|d43|姜水 生姜茶 姜汤
+红糖姜茶|Ginger tea with brown sugar|黒糖しょうが湯|other|cn|150ml|sugar spicy|d43|红糖姜水 姜糖水
+蜂蜜姜茶|Honey ginger tea|はちみつしょうが湯|other|kr|150ml|sugar spicy|d43|韩国姜茶 생강차
+韩式水正果|Sujeonggwa|スジョンガ|other|kr|150ml|sugar spicy|d43|韩国桂皮生姜饮 수정과
+桂圆红枣茶|Longan and red date infusion|竜眼となつめのお茶|tea|cn|150ml||d43|红枣桂圆茶 无加糖桂圆茶
+蜂蜜水|Honey water|はちみつ水|other|world|150ml|sugar|d43|温蜂蜜水 蜜糖水
+罗望子饮|Tamarind agua fresca|タマリンドドリンク|other|la|150ml|sugar acid|d43|酸角汁 agua de tamarindo
+红茶菌饮料（含微量酒精）|Kombucha with trace alcohol|微量アルコールを含むコンブチャ|alcohol|world|0ml|alcohol acid fizzy caffeine sugar|d43|康普茶 红茶菌 发酵茶
+芒果拉西|Mango lassi|マンゴーラッシー|milk|sa|150ml|dairy sugar|d44|印度芒果酸奶饮
+甜拉西|Sweet lassi|スイートラッシー|milk|sa|150ml|dairy sugar|d44|印度甜酸奶饮 甜拉昔
+香蕉牛奶|Banana milk|バナナウユ|milk|kr|150ml|sugar dairy|d44|韩国香蕉奶 香蕉味牛奶 바나나우유 バナナミルク
+香蕉奶昔|Banana milkshake|バナナシェイク|milk|world|150ml|sugar dairy oily|d44|香蕉牛奶冰沙
+香草奶昔|Vanilla milkshake|バニラシェイク|milk|world|150ml|sugar dairy oily|d44|香草冰淇淋奶昔
+玉米汁|Sweet corn drink|とうもろこしドリンク|other|cn|150ml|sugar|d44|加糖玉米汁 鲜榨玉米汁
+印度姜黄奶|Turmeric milk|ターメリックミルク|milk|sa|150ml|dairy|d44|黄金牛奶 haldi doodh golden milk
+木瓜牛奶|Papaya milk|パパイヤミルク|milk|cn|150ml|sugar dairy|d44|木瓜奶 papaya milkshake
+墨西哥肉桂米乳（含奶）|Mexican horchata with milk|ミルク入りオルチャータ|other|la|150ml|sugar dairy|d45|肉桂米浆 horchata de arroz
+西班牙油莎豆饮|Horchata de chufa|タイガーナッツのオルチャータ|other|eu|150ml|sugar|d45|虎坚果奶 西班牙欧洽塔
+韩式甜米露|Sikhye|シッケ|other|kr|150ml|sugar|d45|韩式甜米汁 식혜
+米麴甘酒（无酒精）|Alcohol-free rice koji amazake|米麹甘酒（ノンアルコール）|other|jp|100ml|sugar|d45|米曲甘酒 米糀甘酒
+花生米浆|Sweet rice and peanut drink|ピーナッツ入り米ドリンク|other|cn|150ml|sugar|d45|台式米浆 米浆饮品
+韩式五谷粉饮|Sweetened misugaru|ミスカルドリンク（加糖）|other|kr|150ml|sugar gas|d45|谷物粉饮 미숫가루
+拉格啤酒|Lager|ラガービール|alcohol|world|0ml|alcohol fizzy|d46|啤酒 黄啤 生啤 扎啤 beer
+小麦啤酒|Wheat beer|小麦ビール|alcohol|eu|0ml|alcohol fizzy|d46|白啤 白啤酒 Weissbier
+印度淡色艾尔|India pale ale|インディア・ペールエール|alcohol|world|0ml|alcohol fizzy|d46|IPA 精酿啤酒
+苹果酒（起泡）|Sparkling hard cider|シードル|alcohol|eu|0ml|alcohol fizzy acid|d46|苹果发酵酒 cider
+无醇啤酒（0.0%）|Alcohol-free beer (0.0%)|ノンアルコールビール（0.0%）|soda|world|150ml|fizzy|d46|零度啤酒 无酒精啤酒
+红葡萄酒|Red wine|赤ワイン|alcohol|world|0ml|alcohol acid|d47|红酒 干红 葡萄酒 red wine
+桑格利亚酒|Sangria|サングリア|alcohol|eu|0ml|alcohol acid sugar|d47|水果红酒 西班牙水果酒
+热红酒|Mulled wine|ホットワイン|alcohol|eu|0ml|alcohol acid sugar|d47|香料红酒 Glühwein
+波特酒|Port wine|ポートワイン|alcohol|eu|0ml|alcohol sugar|d47|葡萄牙波特酒 Porto
+白葡萄酒|White wine|白ワイン|alcohol|world|0ml|alcohol acid|d48|干白 干白葡萄酒
+香槟|Champagne|シャンパン|alcohol|eu|0ml|alcohol acid fizzy|d48|起泡葡萄酒 气泡酒 sparkling wine
+桃红葡萄酒|Rosé wine|ロゼワイン|alcohol|world|0ml|alcohol acid|d48|桃红 玫瑰红酒 rose wine
+白酒|Baijiu|白酒（バイジウ）|alcohol|cn|0ml|alcohol|d49|烧酒 高度酒 中国白酒
+日本清酒|Sake|日本酒|alcohol|jp|0ml|alcohol|d49|清酒 せいしゅ
+韩国烧酒|Soju|韓国焼酎|alcohol|kr|0ml|alcohol|d49|韩式烧酒 소주
+日本烧酎|Shochu|焼酎|alcohol|jp|0ml|alcohol|d49|日本烧酒 焼ちゅう
+伏特加|Vodka|ウォッカ|alcohol|eu|0ml|alcohol|d49|俄式伏特加
+金酒|Gin|ジン|alcohol|eu|0ml|alcohol|d49|琴酒 杜松子酒
+龙舌兰酒|Tequila|テキーラ|alcohol|la|0ml|alcohol|d49|墨西哥龙舌兰
+白朗姆酒|White rum|ホワイトラム|alcohol|la|0ml|alcohol|d49|朗姆酒 兰姆酒
+威士忌|Whisky|ウイスキー|alcohol|world|0ml|alcohol|d50|威士忌酒 whiskey bourbon
+白兰地|Brandy|ブランデー|alcohol|world|0ml|alcohol|d50|干邑 cognac
+梅酒|Umeshu|梅酒|alcohol|jp|0ml|alcohol sugar acid|d50|青梅酒 日本梅酒
+黄酒|Chinese yellow rice wine|黄酒|alcohol|cn|0ml|alcohol|d50|绍兴酒 花雕酒
+威士忌苏打|Whisky highball|ハイボール|alcohol|jp|0ml|alcohol fizzy|d50|嗨棒 高球鸡尾酒

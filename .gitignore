@@ -1,0 +1,15 @@
+/.sites-checkout*/
+/.openai/
+/.work/
+/dist/
+/data/
+/node_modules/
+.env*
+!.env.example
+*.db*
+*.sqlite*
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db

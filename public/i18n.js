@@ -1,0 +1,211 @@
+// 三列分别对应中文、英文、日文。食物的名称与页面文案使用相同顺序。
+const dictionary = `
+brand|食养指南|Food Guide|食養ガイド
+browse|食物百科|Food guide|食べ物図鑑
+calendar|饮食日历|Meal planner|食事カレンダー
+routine|我的时间|My routine|スケジュール
+favorites|我的收藏|Favorites|お気に入り
+title|今天吃点什么？|What’s on the menu?|今日は何を食べる？
+hint|搜索食物、菜品、饮品…|Food or drink…|料理・飲み物を検索…
+popular|热门搜索|Popular|人気の検索
+search|搜索|Search|検索
+categories|食物分类|Categories|カテゴリー
+all|全部食物|All foods|すべて
+drinks|全部饮品|Drinks|飲み物
+grain|主食谷物|Grains & staples|ご飯・パン・麺
+veg|蔬菜菌菇|Veggies|野菜・きのこ
+fruit|新鲜水果|Fruit|果物
+meat|肉类蛋类|Meat & eggs|肉・卵
+fish|水产海鲜|Seafood|魚介類
+bean|豆类坚果|Beans & nuts|豆・ナッツ
+soup|汤羹锅物|Soups & pots|スープ・鍋
+snack|零食小吃|Snacks|軽食
+sweet|烘焙甜品|Desserts|スイーツ
+treats|零食甜品|Snacks & sweets|おやつ
+asia|中华菜系|Chinese cuisine|中華料理
+global|世界美食|World cuisine|世界の料理
+coffee|咖啡|Coffee|コーヒー
+water|水|Water|水
+milk|奶类饮品|Milk & dairy|ミルク類
+tea|茶饮|Tea|お茶
+boba|奶茶|Milk tea|ミルクティー
+juice|果蔬汁|Juices|ジュース
+soda|汽水|Soda|炭酸飲料
+alcohol|含酒精|Alcohol|アルコール
+other|其他饮品|Other drinks|その他の飲料
+region|全部菜系|All cuisines|全地域
+world|通用|International|各国共通
+cn|中式家常|Chinese|中国各地
+sc|川渝菜|Sichuan & Chongqing|四川・重慶
+gd|粤菜|Cantonese|広東
+hn|湘菜|Hunan|湖南
+js|苏菜|Jiangsu|江蘇
+zj|浙菜|Zhejiang|浙江
+sd|鲁菜|Shandong|山東
+fj|闽菜|Fujian|福建
+ah|徽菜|Anhui|安徽
+north|北方菜|Northern China|華北・東北
+nw|西北菜|Northwest China|中国西北
+yun|云贵桂|Southwest China|中国南西
+jp|日本料理|Japan|日本
+kr|韩国料理|Korea|韓国
+sea|东南亚|Southeast Asia|東南アジア
+sa|南亚|South Asia|南アジア
+eu|欧洲|Europe|ヨーロッパ
+na|北美|North America|北米
+la|拉美|Latin America|中南米
+me|中东|Middle East|中東
+af|非洲|Africa|アフリカ
+oc|大洋洲|Oceania|オセアニア
+any|全部|All|すべて
+regular|可以吃|Regular|普段通り
+moderate|适量吃|Moderate|控えめに
+limit|少吃|Limit|少なめに
+avoid|避免食用|Avoid|避ける
+regularD|可以喝|Regular|普段通り
+moderateD|适量喝|Moderate|控えめに
+limitD|少喝|Limit|少なめに
+avoidD|避免饮用|Avoid|避ける
+waterOften|按需分次|As needed|こまめに
+daily|每天 1 次|Once a day|1日1回
+twice|每天 1–2 次|1–2 times a day|1日1〜2回
+week3|每周 2–3 次|2–3 times a week|週2〜3回
+week2|每周 1–2 次|1–2 times a week|週1〜2回
+week|每周 1 次|Once a week|週1回
+month|每月 1–2 次|1–2 times a month|月1〜2回
+none|不安排|Skip|予定に入れない
+frequency|频率示例|Example frequency|頻度の例
+amount|每次参考量|Example serving|1回の量の目安
+each|每次|Per serving|1回
+filters|筛选|Filters|絞り込み
+reset|重置|Reset|リセット
+apply|查看结果|Show results|結果を見る
+more|加载更多|Load more|もっと見る
+top|回到顶部|Back to top|先頭へ
+type|细分类别|Food type|種類
+profile|饮食偏好|Dietary preferences|食事の設定
+general|日常饮食|Everyday|普段の食事
+reflux|关注反酸|Reflux triggers|胸やけに配慮
+bloat|容易胀气|Gas & bloating|お腹の張り
+lactose|关注乳糖|Lactose sensitivity|乳糖に配慮
+profileNote|选中的模式会提示常见诱因。每个人反应不同，无需一律忌口。|These settings flag possible triggers. Tolerance varies by person.|起こりやすい症状に合わせて表示します。反応には個人差があります。
+exclude|过滤含以下特征的条目|Hide entries tagged with|以下を除外
+excluded|我的忌口|My exclusions|避けるもの
+block|设为忌口|Avoid|避ける
+unblock|移出忌口|Remove exclusion|除外を解除
+blockNote|你已设置为忌口，不会加入推荐菜单。|You excluded this item from meal suggestions.|献立の候補から除外しました。
+spicy|辛辣|Spicy|辛味
+oily|油脂较多|Rich|脂質多め
+fried|油炸煎制|Fried|揚げ・焼き物
+salt|偏咸|Salty|塩分多め
+sugar|游离糖|Free sugars|遊離糖
+acid|偏酸|Acidic|酸味
+raw|可能生食|May be raw|生食の可能性
+gas|可能产气|May cause gas|ガスが出やすい
+dairy|含乳|Dairy|乳成分
+caffeine|咖啡因|Caffeine|カフェイン
+fizzy|含气|Carbonated|炭酸
+mint|薄荷|Mint|ミント
+chocolate|巧克力|Chocolate|チョコ
+processed|加工食品|Processed food|加工食品
+how|怎么吃更合适|Serving tips|食べ方の工夫
+howD|怎么喝更合适|Drink tips|飲み方の工夫
+why|按常见配方估计|Typical recipe|一般的なレシピ
+advice|份量和频率仅为普通成人的排餐示例，按实际配料、总摄入和个人感受调整。|Servings and timing are examples for adults. Adjust for ingredients, overall intake and tolerance.|量と頻度は成人の献立例です。原材料や一日の食事量、体調に合わせて調整してください。
+safety|已知过敏或医嘱禁食的食物请勿食用。配料标签不完整，点餐前请核实。|Avoid known allergens and foods your clinician has ruled out. Tags are incomplete. Check ingredients before ordering.|アレルギーや医師の指示で禁止された食品は避けてください。タグは網羅的ではありません。原材料をご確認ください。
+source|建议依据与说明|Sources & guidance|目安と出典
+illustration|AI 同类示意图|AI category illustration|AIによる同類のイメージ
+disclaimer|饮食建议仅供参考|General guidance|食事の目安
+empty|没有找到匹配的食物|No matching foods|該当する食品がありません
+clear|清除筛选|Clear filters|条件をクリア
+noFav|还没有收藏的食物|No favorites yet|お気に入りはまだありません
+addFav|加入收藏|Add to favorites|お気に入りに追加
+delFav|取消收藏|Remove from favorites|お気に入りを解除
+added|已收藏|Saved to favorites|追加しました
+removed|已取消收藏|Removed from favorites|解除しました
+plan|加入日历|Plan meal|予定に追加
+day|日期|Date|日付
+today|今天|Today|今日
+prev|上一周|Previous week|前週
+next|下一周|Next week|翌週
+meal|餐次|Meal|食事
+breakfast|早餐|Breakfast|朝食
+lunch|午餐|Lunch|昼食
+dinner|晚餐|Dinner|夕食
+extra|加餐|Snack|間食
+ideas|推荐搭配|Meal ideas|おすすめの献立
+makeDay|填充空白餐次|Fill empty meals|空の食事欄を埋める
+addFood|添加食物|Add food|食品を追加
+note|餐后感受|How did you feel?|食後の調子
+ok|舒适|Comfortable|快適
+heartburn|反酸|Heartburn|胸やけ
+gasNote|腹胀|Bloated|膨満感
+unsure|未记录|Not logged|未記録
+saved|已保存|Saved|保存しました
+pinned|已加入饮食日历|Added to meal planner|予定に追加しました
+dupe|这个餐次已经有了|Already in this meal|追加済みです
+schedule|日常时间表|Daily schedule|毎日の予定
+addTime|添加时间|Add event|予定を追加
+start|开始时间|Start|開始
+end|结束时间（可选）|End (optional)|終了（任意）
+event|事项|Event|予定
+morning|起床|Wake up|起床
+bed|休息|Bedtime|就寝
+duplicate|复制|Copy|複製
+personal|仅保存在此浏览器|Saved in this browser only|このブラウザにのみ保存
+edit|编辑|Edit|編集
+delete|删除|Delete|削除
+confirm|确认删除？|Delete this entry?|削除しますか？
+cancel|取消|Cancel|キャンセル
+close|关闭|Close|閉じる
+save|保存|Save|保存
+home|浏览食物|Explore foods|食品を見る
+account|用户菜单|User menu|ユーザーメニュー
+guest|普通用户|User|一般ユーザー
+admin|管理后台|Administration|管理画面
+adminRole|管理员|Administrator|管理者
+login|管理员登录|Admin sign-in|管理者ログイン
+logout|切换为普通用户|Switch to user|一般ユーザーに戻る
+password|管理密码|Administrator password|管理パスワード
+sign|登录|Sign in|ログイン
+invalid|登录失败或尝试过多，请稍后再试|Sign-in failed or too many attempts. Try again later.|ログインに失敗しました。しばらくしてからお試しください。
+manage|食物管理|Manage foods|食品管理
+maintenance|系统维护|Maintenance|システム管理
+hidden|已隐藏|Hidden|非表示
+hide|隐藏此条目|Hide this entry|この項目を非表示
+recover|恢复原设置|Restore defaults|初期設定に戻す
+default|按默认规则|Automatic|自動
+checkUpdate|检查更新|Check for updates|更新を確認
+upgrade|更新并重启|Update and restart|更新して再起動
+restart|重启网站|Restart site|再起動
+restarting|正在重启，请稍等…|Restarting…|再起動中…
+confirmRestart|会短暂中断服务，确定继续吗？|This briefly interrupts service. Continue?|一時的にサービスを停止します。続けますか？
+latest|已是最新版本|Up to date|最新です
+busy|处理中…|Working…|処理中…
+failed|操作未完成，请检查连接后重试|Could not complete this action. Check the connection and retry.|処理できませんでした。接続を確認して再試行してください。
+retry|重试|Retry|再試行
+back|返回|Back|戻る
+recipe|做法|Method|作り方
+otherChoice|也可以试试|You might also like|こちらもおすすめ
+summary|本周已安排|Planned this week|今週の予定
+times|次|times|回
+labelCalc|按包装计算含量|Calculate from the label|表示から計算
+per100|每 100|Per 100|100
+total|合计|Total|合計
+volume|实际份量|Serving size|実際の量
+sugars|糖|Sugar|糖類
+carbs|碳水化合物|Carbohydrates|炭水化物
+protein|蛋白质|Protein|たんぱく質
+fat|脂肪|Fat|脂質
+energy|热量|Energy|エネルギー
+sodium|钠|Sodium|ナトリウム
+storageFail|浏览器无法保存，请检查可用空间或隐私设置。|Could not save. Check browser storage and privacy settings.|保存できません。空き容量または設定を確認してください。
+`
+const strings = Object.fromEntries(dictionary.trim().split('\n').map(line=>{
+  const [key,...texts] = line.split('|')
+  return [key,texts]
+}))
+export const langs = ['zh','en','ja']
+export const labels = ['简体中文','English','日本語']
+export const translate = (locale, key) => strings[key]?.[locale] ?? key
+export const stringTable = strings

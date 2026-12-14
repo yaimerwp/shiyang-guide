@@ -1,0 +1,10 @@
+*
+!catalog
+!public
+!scripts
+!scripts/build.mjs
+!server
+!launcher.mjs
+!package.json
+!.dockerignore
+!Dockerfile
