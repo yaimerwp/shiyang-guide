@@ -4,9 +4,9 @@ import { fork } from 'node:child_process'
 import { once } from 'node:events'
 import { mkdtempSync, readFileSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { generateKeyPairSync, sign } from 'node:crypto'
+import { createHash, generateKeyPairSync, sign } from 'node:crypto'
 import { gzipSync } from 'node:zlib'
-import { unpack, newer } from '../server/update.mjs'
+import { unpack, newer, sharedImages } from '../server/update.mjs'
 
 mkdirSync('.work',{recursive:true})
 const data=mkdtempSync(resolve('.work','test-'))
@@ -55,6 +55,18 @@ test('Admin API requires authentication and same origin, SQLite persists across 
   assert.equal(user.changes[id].freq,'week3')
   assert.equal((await server.request('/api/logout',{},token)).status,200)
   assert.equal((await server.request('/api/change',change,token)).status,401)
+})
+test('Shared WebP assets are pinned and invalid paths and hashes are rejected',()=>{
+  const manifest=readFileSync('scripts/base-media.sha256','utf8').trim().split(/\r?\n/).map(line=>line.split('  ').reverse())
+  assert.equal(manifest.length,302)
+  assert.equal(new Set(manifest.map(([name])=>name)).size,302)
+  // 修改过的图片会打包，不要求其摘要与首版相同。
+  const banner=readFileSync('dist/garden.webp')
+  const digest=createHash('sha256').update(banner).digest('hex')
+  const files=[...sharedImages(process.cwd(),[['garden.webp',digest]])]
+  assert.deepEqual(files,[['garden.webp',banner]])
+  assert.throws(()=>[...sharedImages(process.cwd(),[['../garden.webp',manifest[1][1]]])],/path/)
+  assert.throws(()=>[...sharedImages(process.cwd(),[['garden.webp','0'.repeat(64)]])],/changed/)
 })
 test('Signed updates reject tampering, wrong versions and unsafe archive paths',()=>{
   const {privateKey,publicKey}=generateKeyPairSync('ed25519')

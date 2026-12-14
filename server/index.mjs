@@ -6,7 +6,7 @@ import { randomBytes, timingSafeEqual, createHash, scryptSync } from 'node:crypt
 import { gzipSync } from 'node:zlib'
 import { levels, frequencies } from '../dist/model.js'
 import { recipes } from '../dist/recipes.js'
-import { check, install } from './update.mjs'
+import { check, install, sharedImages } from './update.mjs'
 import pkg from '../package.json' with { type:'json' }
 
 const root=process.env.DATA_DIR
@@ -42,13 +42,18 @@ const attempts=new Map()
 const mime={'.js':'text/javascript; charset=utf-8','.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.webp':'image/webp','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.txt':'text/plain; charset=utf-8'}
 const files=new Map()
 // 只提供构建产物。数据库、密钥和服务端代码都不在可访问目录内。
+function addAsset(name,body) {
+  const ext=extname(name)
+  files.set('/'+name,{type:mime[ext],body,zip:ext!=='.webp'?gzipSync(body):null,etag:'"'+hash(body)+'"'})
+}
+if(existsSync('server/shared-media.json')){
+  const manifest=JSON.parse(readFileSync('server/shared-media.json'))
+  for(const [name,bytes] of sharedImages(process.env.BASE_DIR,manifest)) addAsset(name,bytes)
+}
 for(const path of readdirSync('dist',{recursive:true,withFileTypes:true})){
   if(!path.isFile()) continue
   const file=join(path.parentPath,path.name)
-  const ext=extname(file)
-  if(!mime[ext]) continue
-  const body=readFileSync(file)
-  files.set('/'+file.slice(5).replaceAll('\\','/'),{type:mime[ext],body,zip:ext!=='.webp'?gzipSync(body):null,etag:'"'+hash(body)+'"'})
+  if(mime[extname(file)]) addAsset(file.slice(5).replaceAll('\\','/'),readFileSync(file))
 }
 const publicKey=readFileSync(join(process.env.BASE_DIR,'server/release.pub'))
 const requiredOrigin=process.env.PUBLIC_ORIGIN && new URL(process.env.PUBLIC_ORIGIN).origin
@@ -136,6 +141,9 @@ async function route(req,res,path) {
     try {
       if(path==='/api/upgrade') dir=basename(await install(pkg.version,root,publicKey))
     }catch(e){updating=false;throw e}
+    // 网络中断时不切换版本，也不阻止下一次操作。
+    res.once('close',()=>{if(!res.writableFinished) updating=false})
+    if(res.destroyed){updating=false;return}
     res.once('finish',()=>process.send({type:'restart',dir}))
     return json(res,{restarting:true},202)
   }

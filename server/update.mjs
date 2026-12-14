@@ -1,4 +1,4 @@
-import { verify } from 'node:crypto'
+import { createHash, verify } from 'node:crypto'
 import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, renameSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { gunzipSync } from 'node:zlib'
@@ -12,16 +12,35 @@ export function newer(a,b) {
   return diff.find(n=>n!==0)>0
 }
 async function download(url,max) {
-  const response=await fetch(url,{signal:AbortSignal.timeout(60000),headers:{'User-Agent':'shiyang-guide'}})
-  if (!response.ok || Number(response.headers.get('content-length'))>max) throw Error('Download unavailable')
-  const bytes=[]
-  let size=0
-  for await(const chunk of response.body) {
-    size+=chunk.byteLength
-    if(size>max) throw Error('Unexpected download size')
-    bytes.push(chunk)
+  // 慢速连接只要持续收到数据就能继续。遇到中断释放请求，限制整个下载的总时长。
+  const controller=new AbortController()
+  const idle=setTimeout(()=>controller.abort(),60000)
+  const signal=AbortSignal.any([controller.signal,AbortSignal.timeout(20*60*1000)])
+  try {
+    const response=await fetch(url,{signal,headers:{'User-Agent':'shiyang-guide'}})
+    if (!response.ok || Number(response.headers.get('content-length'))>max) throw Error('Download unavailable')
+    const bytes=[]
+    let size=0
+    for await(const chunk of response.body) {
+      idle.refresh()
+      size+=chunk.byteLength
+      if(size>max) throw Error('Unexpected download size')
+      bytes.push(chunk)
+    }
+    return Buffer.concat(bytes)
+  } finally {
+    clearTimeout(idle)
+    controller.abort()
   }
-  return Buffer.concat(bytes)
+}
+// 只复用基础镜像的 WebP 文件。缺失或不匹配时拒绝启动新版，由启动器回退。
+export function* sharedImages(root,manifest) {
+  for(const [name,digest] of manifest){
+    if(!/^(?:photos\/)?[\w-]+\.webp$/.test(name)) throw Error('Invalid shared image path')
+    const bytes=readFileSync(join(root,'dist',name))
+    if(createHash('sha256').update(bytes).digest('hex')!==digest) throw Error('Base image changed: '+name)
+    yield [name,bytes]
+  }
 }
 export async function check(current) {
   const meta=JSON.parse(await download(`https://api.github.com/repos/${github}/releases/latest`,1024*1024))
