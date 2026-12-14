@@ -18,7 +18,8 @@ test('All language pages link to existing guides, headings and repository assets
     for(const [,href] of text.matchAll(/(?:\]\(|(?:href|src)=")([^")\n]+)/g)){
       if(/^https?:/.test(href)) continue
       const [url,hash]=href.split('#')
-      const path=resolve(dirname(file),url)
+      // 首页目录既有相对路径，也有直接定位本页标题的锚点。
+      const path=url?resolve(dirname(file),url):resolve(file)
       assert.ok(existsSync(path),file+' → '+href)
       if(hash){
         const headings=readFileSync(path,'utf8').split('\n').filter(line=>line.startsWith('#')).map(line=>line.replace(/^#+\s+/,'').trim().toLowerCase().replaceAll(' ','-'))

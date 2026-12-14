@@ -1,25 +1,67 @@
 <p align="center"><a href="README.md">简体中文</a>　·　<strong>English</strong>　·　<a href="README.ja.md">日本語</a></p>
 
 <p align="center">
-  <img src="docs/assets/shiyang.webp" width="100%" alt="Shiyang Guide · Shiyang Guide">
+  <img src="docs/assets/shiyang.webp" width="100%" alt="Shiyang Guide">
 </p>
 
-<p align="center"><strong>A self-hosted food guide in three languages. Check portions, read nutrition labels and plan your meals.</strong></p>
-<p align="center">1,755 foods & drinks　·　325 grocery entries　·　25 step-by-step recipes</p>
+<p align="center"><strong>A trilingual food guide for digestive comfort, grocery shopping and meal planning.</strong></p>
+<p align="center">1,755 entries　·　480 drinks　·　25 step-by-step recipes</p>
 
 <p align="center">
   <a href="https://food-guide.yaimerwp.chatgpt.site/"><img src="docs/assets/demo-en.svg" width="140" alt="Try it online"></a>&nbsp;&nbsp;<a href="docs/deployment.en.md"><img src="docs/assets/deploy-en.svg" width="140" alt="Deploy"></a>
 </p>
 
-<p align="center">
-  <a href="docs/user-guide.en.md">User guide</a>　·　
-  <a href="docs/admin.en.md">Administration</a>　·　
-  <a href="docs/maintenance.md">Development (中文)</a>　·　
-  <a href="https://github.com/yaimerwp/shiyang-guide/releases">Releases</a>
-</p>
+<p align="center"><a href="#overview">Overview</a>　·　<a href="#scope-and-sources">Scope and sources</a>　·　<a href="docs/user-guide.en.md">User guide</a>　·　<a href="docs/admin.en.md">Administration</a>　·　<a href="docs/maintenance.md">Development (中文)</a></p>
 
-<p align="center">Explore without an account. Docker includes administration and SQLite.</p>
+## Overview
+
+**Shiyang Guide** is a food reference and meal planner for adults. It helps you think about digestive comfort when eating out, shopping for groceries or cooking at home. Look up typical ingredients and serving examples, then add a dish to your calendar.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="public/photos/b01.webp" width="100%" alt="Pumpkin millet porridge"><br>
+      <strong>Breakfast portions</strong><br>
+      Compare a sample serving and frequency with your routine.
+    </td>
+    <td width="33%" valign="top">
+      <img src="public/photos/p26.webp" width="100%" alt="Bottled latte"><br>
+      <strong>At the store</strong><br>
+      Search “Nescafé latte” and use the label to calculate sugar per bottle.
+    </td>
+    <td width="33%" valign="top">
+      <img src="public/photos/c12.webp" width="100%" alt="Pork rib soup"><br>
+      <strong>Dinner for two</strong><br>
+      Scale the ingredients for two and check off steps while the soup simmers.
+    </td>
+  </tr>
+</table>
+
+### Explore and plan
+
+- **Food guide**　Search in Chinese, English or Japanese. Browse by ingredient, regional Chinese cuisine, world cuisine or guidance level. Favorites and exclusions follow each dish.
+- **Groceries**　325 entries cover snacks, instant meals, canned foods, bottled tea, coffee and dairy. Enter the figures on your label to scale seven values, including sugar, sodium and caffeine, to your portion.
+- **Recipes and calendar**　Scale recipes for 1–8 people. Explore holiday dishes. Four colors mark breakfast, lunch, dinner and snacks. Fill gaps in a day, record how you felt and edit your routine.
+
+### Use and deployment
+
+[Try the demo](https://food-guide.yaimerwp.chatgpt.site/) on your phone, tablet or computer without signing in. Favorites, exclusions, preferences, cooking progress, plans and routines stay in this browser for this site. They do not sync between devices. Clearing site data removes these records.
+
+[Deploy with one Docker Compose command](docs/deployment.en.md). One container serves the front end, API and SQLite database. [Administrators](docs/admin.en.md) can adjust portions, frequencies and ratings, hide entries, add video links, check for signed updates and restart the app.
+
+## Scope and sources
+
+**How to read the four levels**　🟢 Regular　🟡 Moderate　🟠 Limit　🔴 Avoid
+
+The guide considers typical preparation, sugar, salt, fat, caffeine and personal preferences. For example, choosing the reflux setting can change the rating of an unsweetened latte because of its caffeine. Alcohol, potentially raw items and personal exclusions stay out of meal plans.
+
+**Portions and frequencies**　The project provides example menus for adults. The references cover general nutrition principles and possible triggers. Individual responses vary. “Once or twice a week” is an example for planning, never a clinical safety threshold.
+
+> [!IMPORTANT]
+> This guide cannot replace diagnosis or treatment. Follow clinical advice, avoid known allergens and confirm ingredients before ordering or buying. Tags may be incomplete. The 350 AI illustrations represent similar foods. Check the actual product for packaging, portions and ingredients.
+
+**Sources**　[NIDDK on gastritis](https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy/eating-diet-nutrition) · [Reflux](https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition) · [Gas and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/eating-diet-nutrition) · [WHO on healthy eating](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) · [FDA on labels](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label) · [Allergies](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know) · [CDC food safety](https://www.cdc.gov/food-safety/foods/safer-food-choices.html) · [Cooking temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures)
 
 ---
 
-<p align="center"><sub>Serving sizes and frequencies are examples for adults. <a href="docs/user-guide.en.md#scope-and-sources">Scope and sources</a></sub></p>
+<p align="center"><a href="docs/user-guide.en.md">User guide</a>　·　<a href="docs/deployment.en.md">Deploy with Docker</a>　·　<a href="docs/admin.en.md">Administration</a>　·　<a href="https://github.com/yaimerwp/shiyang-guide/releases">Releases</a></p>
