@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="44" viewBox="0 0 148 44" role="img" aria-label="一键部署">
+  <rect x=".5" y=".5" width="147" height="43" rx="13" fill="#e8f6ed" stroke="#b6dec6"/>
+  <text x="65" y="27.3" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="600" font-size="15" fill="#096844">一键部署</text>
+  <path d="M112 22h13m-6-6 6 6-6 6" fill="none" stroke="#096844" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

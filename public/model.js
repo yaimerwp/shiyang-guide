@@ -1,4 +1,7 @@
 export const drinkTypes = 'water milk tea coffee boba juice soda alcohol other'.split(' ')
+export const snackShelves = ['crisps','biscuits','candy','fruitNut','savory','bakery','breakfastBox']
+export const drinkShelves = ['shopCoffee','shopTea','shopMilk','shopSoda','shopEnergy','shopJuice','shopWater']
+export const shelves = [...snackShelves,'instant','cans',...drinkShelves]
 export const categories = ['grain','veg','fruit','meat','fish','bean','soup','snack','sweet', ...drinkTypes]
 export const china = 'cn sc gd hn js zj sd fj ah north nw yun'.split(' ')
 export const foreign = 'jp kr sea sa eu na la me af oc'.split(' ')
@@ -36,11 +39,33 @@ export function guide(row, mode='general', blocked=[]) {
 }
 export function inCategory(row, cat) {
   if (cat === 'all') return true
+  if (cat === 'market') return !!row.shelf
   if (cat === 'drinks') return isDrink(row)
   if (cat === 'asia') return china.includes(row.region) && !isDrink(row)
   if (cat === 'global') return foreign.includes(row.region) && !isDrink(row)
   if (cat === 'treats') return ['sweet','snack'].includes(row.cat)
   return row.cat === cat
+}
+// 侧栏显示点进该分类能看到的数量。菜系和食材分类可以交叉，不能直接累加。
+export function categoryCounts(rows, keys, favorites, savedOnly, except) {
+  const saved = new Set(favorites)
+  const counts = Object.fromEntries(keys.map(k=>[k,0]))
+  counts.favorites=0
+  for(const row of rows){
+    if(row.hidden) continue
+    const liked=saved.has(row.id)
+    if(liked) counts.favorites++
+    if(savedOnly) counts.all++
+    if((savedOnly && !liked) || except.some(tag=>row.tags.includes(tag))) continue
+    for(const k of keys) if(!(savedOnly && k==='all') && inCategory(row,k)) counts[k]++
+  }
+  return counts
+}
+// 筛选面板的实时计数与确认后的列表共用同一组判定。
+export function passesFilters(row, {cat,area,type,except,level,shelf}, mode, blocked) {
+  if(shelf && (shelf==='packed'?!row.shelf:shelf==='otherFoods'?!!row.shelf:row.shelf!==shelf)) return false
+  return inCategory(row,cat) && (!area || row.region===area) && (!type || row.cat===type)
+    && !except.some(f=>row.tags.includes(f)) && (level==='any' || guide(row,mode,blocked).level===level)
 }
 // 大类关键词优先显示常用基础款，仍保留含该词的菜品和别名。
 const staples = new Map([
@@ -56,7 +81,14 @@ export function rank(row, query) {
   if (matches.includes(query) || staples.get(query)?.includes(row.name[0])) return 0
   if (matches.some(name => name.startsWith(query))) return 1
   if (matches.some(name => name.includes(query))) return 2
-  return row.terms[3].includes(query) ? 3 : 10
+  if(row.terms[3].includes(query)) return 3
+  // 允许品牌名与口味之间省略系列名，例如“雀巢咖啡拿铁”。
+  if(row.shelf && query.length>=3 && matches.some(name=>{
+    let i=0
+    for(const char of name) if(char===query[i]) i++
+    return i===query.length
+  })) return 3
+  return 10
 }
 // 每轮每张示意图最多出现一次，先展示不同食物，再给出同类做法。
 export function diversify(rows) {

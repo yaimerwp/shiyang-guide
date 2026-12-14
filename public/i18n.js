@@ -11,7 +11,9 @@ recipeTitle|今日菜谱|Recipe collection|今日のレシピ
 recipeSearch|搜索菜谱或食材|Search recipes or ingredients|料理名・食材で検索
 quick|15 分钟内|15 min or less|15分以内
 cookTime|分钟|min|分
-recipeLink|查看菜谱|View recipe|レシピを見る
+recipeLink|查看做法|View recipe|レシピを見る
+cookNow|做法|Recipe|作り方
+backFood|返回详情|Back to details|詳細に戻る
 ingredients|所需食材|Ingredients|材料
 steps|烹饪步骤|Instructions|作り方
 serves|人份|servings|人分
@@ -38,6 +40,34 @@ fish|水产海鲜|Seafood|魚介類
 bean|豆类坚果|Beans & nuts|豆・ナッツ
 soup|汤羹锅物|Soups & pots|スープ・鍋
 snack|零食小吃|Snacks|軽食
+market|商超食品|Groceries|市販食品
+packed|商超包装|Packaged|市販品
+otherFoods|其他|Other|その他
+shelves|全部品类|All categories|全種類
+allSnacks|全部零食|All snacks|全ての軽食
+allRegions|全部地区|All regions|全地域
+allLevels|全部等级|All levels|全ランク
+crisps|薯片膨化|Crisps & puffs|ポテトチップス類
+biscuits|饼干曲奇|Cookies|ビスケット
+candy|糖果巧克力|Candy|チョコ・あめ
+fruitNut|坚果果干|Nuts & fruit|ナッツ・果物
+savory|肉干辣条|Savory snacks|おつまみ
+bakery|糕点冰品|Cake & ice cream|菓子・アイス
+breakfastBox|早餐谷物|Cereal & bars|シリアル類
+instant|方便速食|Quick meals|即席食品
+cans|罐头熟食|Canned & deli|缶詰・総菜
+shopCoffee|商超咖啡|Store coffee|市販コーヒー
+shopTea|包装茶饮|Packaged tea|市販のお茶
+shopMilk|乳品豆乳|Milk & soy|乳製品・豆乳
+shopSoda|汽水气泡水|Soft drinks|炭酸飲料
+shopEnergy|运动功能|Sports & energy|スポーツ・エナジー
+shopJuice|包装果汁|Juice drinks|市販ジュース
+shopWater|瓶装水|Bottled water|ボトル水
+labelRead|选购时看什么|What to check|選ぶポイント
+packNote|按常见配方归类，地区、口味和规格可能不同。请核对手中的包装。|Based on typical recipes. Check your pack for the exact variety, market and size.|一般的な配合による分類です。地域や種類、容量によって異なるため手元の表示をご確認ください。
+packSize|实际食用量|Amount used|飲食する量
+labelBase|标签基准|Label basis|表示の基準量
+perLabel|标注含量|Label value|表示量
 sweet|烘焙甜品|Desserts|スイーツ
 treats|零食甜品|Snacks & sweets|おやつ
 asia|中华菜系|Chinese cuisine|中華料理
@@ -102,6 +132,16 @@ frequency|频率示例|Example frequency|頻度の例
 amount|每次参考量|Example serving|1回の量の目安
 each|每次|Per serving|1回
 filters|筛选|Filters|絞り込み
+rating|建议等级|Guidance level|おすすめ度
+short_general|日常|Default|通常
+short_reflux|反酸|Reflux|胸やけ
+short_bloat|胀气|Bloating|お腹の張り
+short_lactose|乳糖|Lactose|乳糖
+omit|排除|Hide|除外する項目
+filterSafety|标签可能不全，有过敏或忌口请核对配料。|Tags may be incomplete. Check ingredients for allergens and restrictions.|タグには限りがあります。アレルギーや食事制限がある方は原材料をご確認ください。
+nutrient|营养成分|Nutrient|栄養成分
+calcTitle|包装换算|Label calculator|栄養表示の換算
+regionLabel|菜系|Cuisine|地域
 reset|重置|Reset|リセット
 apply|查看结果|Show results|結果を見る
 more|加载更多|Load more|もっと見る
@@ -150,8 +190,12 @@ removed|已取消收藏|Removed from favorites|解除しました
 plan|加入日历|Plan meal|予定に追加
 day|日期|Date|日付
 today|今天|Today|今日
-prev|上一周|Previous week|前週
-next|下一周|Next week|翌週
+prev|上个月|Previous month|前の月
+next|下个月|Next month|次の月
+pickMonth|选择月份|Choose month|年月を選択
+festival|节日餐桌|Holiday pick|季節の一品
+monthPlan|本月已安排|Days planned|今月の予定
+dayUnit|天|days|日
 meal|餐次|Meal|食事
 breakfast|早餐|Breakfast|朝食
 lunch|午餐|Lunch|昼食

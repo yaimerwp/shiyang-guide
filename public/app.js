@@ -1,15 +1,14 @@
-import { areas, categories, drinkTypes, china, foreign, flags, frequencies, modes, levels, guide, normalize, enrich, inCategory, rank, diversify } from './model.js'
+import { areas, categories, drinkTypes, shelves, snackShelves, china, foreign, flags, frequencies, modes, levels, guide, normalize, enrich, categoryCounts, passesFilters, rank, diversify } from './model.js'
 import { labels, langs, translate } from './i18n.js'
-import { sources, reading, tips } from './guide.js'
+import { sources, reading, tips, packageGuide } from './guide.js'
 import { recipes, pantry, portions } from './recipes.js'
+import { isoDate, moveMonth, monthGrid } from './calendar.js'
 
 const $ = selector => document.querySelector(selector)
 const main = $('#content'), modal = $('dialog')
 const safe = value => String(value ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const icon = (name, size=20) => `<svg aria-hidden="true" class="icon" width="${size}" height="${size}"><use href="/icons.svg#${name}"/></svg>`
-function localDay(date = new Date()) {
-  return [date.getFullYear(), String(date.getMonth()+1).padStart(2,'0'), String(date.getDate()).padStart(2,'0')].join('-')
-}
+const localDay=(date=new Date())=>isoDate(date)
 function shift(date, offset) {
   const d = new Date(date+'T12:00')
   d.setDate(d.getDate()+offset)
@@ -33,13 +32,20 @@ const info = r => guide(r,pref.mode,pref.blocked)
 const byId = id => all.find(r=>r.id===id)
 const byName = name => rows.find(r=>r.name[0]===name)
 const nav = {browse:'book-open',book:'chef-hat',calendar:'calendar-days',routine:'clock'}
-const sidebar = {all:-1,grain:0,veg:1,fruit:4,meat:2,fish:3,bean:5,soup:6,milk:7,drinks:8,snack:9,sweet:10,asia:11,global:12}
+const sidebar = {all:-1,market:-2,grain:0,veg:1,fruit:4,meat:2,fish:3,bean:5,soup:6,milk:7,drinks:8,snack:9,sweet:10,asia:11,global:12}
+const storePicks=['雀巢咖啡丝滑拿铁','乐事原味薯片','东方树叶茉莉花茶','奥利奥原味夹心饼干','可口可乐零度无糖','旺旺雪饼','伊利纯牛奶','康师傅红烧牛肉面','卫龙大面筋','星巴克星冰乐咖啡味（瓶装）','每日坚果（原味）','养乐多原味','旺仔牛奶（红罐）','三得利乌龙茶（无糖）','德芙丝滑牛奶巧克力','焦糖爆米花','三得利 BOSS 无糖黑咖啡','洽洽香瓜子','红牛维生素功能饮料','好丽友巧克力派','统一阿萨姆奶茶','三全猪肉白菜水饺（熟）','格力高百奇巧克力棒','宝矿力水特','糖水黄桃罐头','梦龙香草味冰淇淋']
 const featured = ['南瓜小米粥','清蒸鲈鱼','番茄炒蛋','珍珠奶茶','蒸水蛋','西兰花','牛肉面','拿铁咖啡','香蕉','麻辣火锅','白切鸡','原味无糖酸奶','小笼包','日式太卷寿司','清炒时蔬','玛格丽特披萨','煎三文鱼','苹果','麻婆豆腐','燕麦粥','绿茶','宫保鸡丁','纯牛奶','虾仁炒饭','三文鱼握寿司','草莓','排骨汤','饺子','美式咖啡','橙汁','红烧肉']
-const defaults = () => ({cat:'all',level:'any',q:'',area:'',type:'',except:[]})
+const defaults = () => ({cat:'all',level:'any',q:'',area:'',type:'',shelf:'',except:[]})
 let filters=defaults(), activeDay=localDay(), page='browse', menu='', draft=null
 let savedOnly=false, recipeFilter='any', recipeQuery='', servingCount=1, activeRecipe=''
 let raw=[], all=[], rows=[], result=[], loaded=0, session={}, version='', backend=false
-let observer, toastTimer, dialogRestore, working=false
+let observer, toastTimer, dialogRestore, recipeOrigin, working=false
+// 保留原生对话框的焦点管理，系统开启减弱动态效果时直接切换内容。
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)')
+function reveal(el,from,duration=200) {
+  if(!el || reducedMotion.matches) return
+  el.animate([from,{transform:'none',opacity:1}],{duration,easing:'cubic-bezier(.2,.75,.22,1)'})
+}
 function announce(message) {
   $('#toast').textContent = message
   $('#toast').classList.add('visible')
@@ -56,10 +62,9 @@ async function api(path,body) {
   return res.json()
 }
 function indexData() {
-  all = raw.map(row=>enrich(row,session.changes)).sort((a,b)=>{
-    const order = r => {const n=featured.indexOf(r.name[0]); return n<0?100:n}
-    return order(a)-order(b)
-  })
+  const picks=new Map([...featured,...storePicks].map((name,i)=>[name,i]))
+  const order=r=>picks.get(r.name[0])??100
+  all = raw.map(row=>enrich(row,session.changes)).sort((a,b)=>order(a)-order(b))
   rows = all.filter(row=>!row.hidden)
 }
 async function init() {
@@ -102,6 +107,10 @@ function header() {
   $('#top').innerHTML=icon('chevron-up')
   $('#top').setAttribute('aria-label',t('top'))
 }
+function updateCounts() {
+  const counts=categoryCounts(rows,Object.keys(sidebar),pref.favorites,savedOnly,filters.except)
+  for(const el of main.querySelectorAll('aside [data-count]')) el.textContent=counts[el.dataset.count]
+}
 function render() {
   header()
   observer?.disconnect()
@@ -112,8 +121,8 @@ function render() {
   const fav=savedOnly
   main.className='wrap library'
   main.innerHTML=`<aside aria-label="${t('categories')}"><h2>${t('categories')}<button class="info" aria-label="${t('source')}" title="${t('source')}" data-act="source">${icon('info',17)}</button></h2>
-    <button data-act="favorites" aria-pressed="${fav}" class="saved-filter ${fav?'on':''}">${icon('heart',21)}<span>${t('favorites')}</span></button>
-    ${Object.entries(sidebar).map(([key,n])=>`<button data-act="cat" data-id="${key}" class="${filters.cat===key?'chosen':''}">${n<0?icon('layout-grid',22):`<i class="foodicon pos${n}"></i>`}<span>${t(key)}</span></button>`).join('')}
+    <button data-act="favorites" aria-pressed="${fav}" class="saved-filter ${fav?'on':''}">${icon('heart',21)}<span>${t('favorites')}</span><small data-count="favorites"></small></button>
+    ${Object.entries(sidebar).map(([key,n])=>`<button data-act="cat" data-id="${key}" class="${filters.cat===key?'chosen':''}">${n<0?icon(key==='market'?'basket':'layout-grid',22):`<i class="foodicon pos${n}"></i>`}<span>${t(key)}</span><small data-count="${key}"></small></button>`).join('')}
   </aside><div class="catalog">
     <h1 class="sr-only">${t(fav?'favorites':'browse')}</h1>
     <form id="search" role="search">
@@ -138,36 +147,71 @@ function levelButton(level) {
   const selected=filters.level===level
   return `<button class="${level} ${selected?'on':''}" data-act="level" data-id="${level}" aria-pressed="${selected}" aria-label="${t(key)}">${level==='any'?'':'<i></i>'}<span>${t(key)}</span><span class="compact">${t('short_'+shortKey)}</span></button>`
 }
+// 同一行承载品类、等级与其余筛选。长列表点开后用网格，避免横向滑动。
+function quickGroup() {
+  switch(filters.cat) {
+    case 'global': return ['area','allRegions',foreign]
+    case 'asia': return ['area','region',china]
+    case 'drinks': return ['shelf','drinks',['packed','otherFoods',...drinkTypes]]
+    case 'snack': return ['shelf','allSnacks',['packed','otherFoods',...snackShelves]]
+    case 'market': return ['shelf','shelves',shelves]
+    default: return ['area','region',areas]
+  }
+}
 function controls() {
-  const count=Number(!!filters.type)+filters.except.length+Number(pref.mode!=='general')+Number(!!filters.area)
-  const subtypes=filters.cat==='drinks'?drinkTypes:filters.cat==='asia'?china:filters.cat==='global'?foreign:[]
-  const chosen=filters.cat==='drinks'?filters.type:filters.area
-  const subnav=subtypes.length?`<div class="subnav">${['',...subtypes].map(key=>`<button data-act="sub" data-id="${key}" aria-pressed="${chosen===key}">${t(key||'any')}</button>`).join('')}</div>`:''
-  $('.controls').innerHTML=`${subnav}<div class="levels">${['any',...levels].map(levelButton).join('')}</div>
-    <div class="filterset"><button class="region" data-act="area">${t(filters.area||'region')}${icon('chevron-down',16)}</button>
+  updateCounts()
+  const [field,title]=quickGroup()
+  const grouped=['asia','global','drinks','snack','market'].includes(filters.cat)
+  const chosen=filters[field] || (filters.cat==='drinks'?filters.type:'')
+  const selected=[['mode',pref.mode==='general'?'':pref.mode],['type',filters.type],['area',filters.area],['shelf',filters.shelf],...filters.except.map(k=>['except',k])].filter(([key,k])=>k && !(grouped && key!=='except' && chosen===k))
+  const count=selected.length
+  const levelKey=filters.level==='any'?'allLevels':filters.level+(['drinks','milk'].includes(filters.cat)?'D':'')
+  $('.controls').innerHTML=`<div class="browse-bar ${grouped?'grouped':''}">
+    <div class="levels">${['any',...levels].map(levelButton).join('')}</div>
+    <button class="region ${chosen?'filtered':''}" data-act="area" aria-haspopup="dialog"><span>${t(chosen||title)}</span>${icon('chevron-down',15)}</button>
+    <button class="level-picker ${filters.level} ${filters.level==='any'?'':'filtered'}" data-act="levelPicker" aria-haspopup="dialog"><span>${t(levelKey)}</span>${icon('chevron-down',15)}</button>
     <button class="filter ${count?'filtered':''}" aria-label="${t('filters')}" data-act="filter">${icon('sliders-horizontal',17)}<span>${t('filters')}</span>${count?`<b>${count}</b>`:''}</button></div>
-    ${count?`<div class="selected">${[pref.mode==='general'?'':pref.mode,filters.type,filters.area,...filters.except].filter(Boolean).map(k=>`<button data-act="removeFilter" data-id="${k}">${filters.except.includes(k)?'− ':''}${t(k)}${icon('x',14)}</button>`).join('')}</div>`:''}`
+    ${count?`<div class="selected">${selected.map(([field,k])=>`<button data-act="removeFilter" data-id="${k}" data-key="${field}">${field==='except'?'− ':''}${t(k)}${icon('x',14)}</button>`).join('')}</div>`:''}`
+}
+function quickOptions(levelOnly=false) {
+  const [field,title,keys]=levelOnly?['level','allLevels',levels]:quickGroup()
+  const current=filters[field] || (filters.cat==='drinks'?filters.type:'')
+  const list=[levelOnly?'any':'',...keys].map(k=>{
+    const label=!k||k==='any'?title:levelOnly && ['drinks','milk'].includes(filters.cat)?k+'D':k
+    return `<button data-act="quick" data-key="${field}" data-id="${k}" aria-pressed="${k===current}">${levelOnly&&k!=='any'?`<i class="${k}"></i>`:''}${t(label)}</button>`
+  }).join('')
+  show(t(levelOnly?'rating':title),`<div class="area-list ${levelOnly?'level-list':''}">${list}</div>`,'region-dialog')
 }
 function matches(row, query) {
   if (!query) return 0
   const score=rank(row,query)
   if (score<10) return score
-  const words = [row.cat,row.region, ...row.tags].map(k=>normalize(t(k)))
+  const words = [row.cat,row.region,...row.tags,...(row.shelf?['market','packed',row.shelf]:[])].map(k=>normalize(t(k)))
   return words.includes(query) ? 4 : 10
 }
-function updateList() {
-  observer?.disconnect()
-  const {level,cat,area,type,except,q}=filters
-  const query=normalize(q)
+function filteredRows(criteria,mode) {
+  const query=normalize(criteria.q)
+  const saved=savedOnly?new Set(pref.favorites):null
   const buckets=[[],[],[],[],[]]
   for(const r of rows){
-    if(savedOnly && !pref.favorites.includes(r.id)) continue
-    if(!inCategory(r,cat) || (area && r.region!==area) || (type && r.cat!==type) || except.some(f=>r.tags.includes(f))) continue
-    if(level!=='any' && info(r).level!==level) continue
+    if(saved && !saved.has(r.id)) continue
+    if(!passesFilters(r,criteria,mode,pref.blocked)) continue
     const s=matches(r,query)
     if(s<10) buckets[s].push(r)
   }
-  result=buckets.flatMap(diversify)
+  return buckets
+}
+function updateList() {
+  observer?.disconnect()
+  const groups=filteredRows(filters,pref.mode)
+  // 选中零食或饮品时先混排常见商品和餐饮，避免货架食品沉到列表尾部。
+  if(!filters.q && ['snack','drinks','milk'].includes(filters.cat)){
+    const picks=new Set(storePicks)
+    const first=groups[0].filter(r=>picks.has(r.name[0]))
+    const rest=groups[0].filter(r=>!picks.has(r.name[0]))
+    groups[0]=first.flatMap((r,i)=>[r,...rest.slice(i,i+1)]).concat(rest.slice(first.length))
+  }
+  result=groups.flatMap(diversify)
   loaded=0
   $('.cards').innerHTML=''
   if(!result.length){
@@ -179,6 +223,7 @@ function updateList() {
     if(entries[0].isIntersecting && loaded<result.length) appendCards()
   },{rootMargin:'280px'})
   appendCards()
+  reveal($('.cards'),{opacity:.55,transform:'translateY(5px)'},175)
 }
 function badge(g) {
   return `<span class="badge ${g.level}">${icon({regular:'circle-check',moderate:'circle-minus',limit:'circle-alert',avoid:'circle-x'}[g.level],15)}${t(g.level+(g.drink?'D':''))}</span>`
@@ -190,10 +235,11 @@ function heart(row) {
 }
 function card(row) {
   const g=info(row)
+  const cook=recipes[row.name[0]]?`<button class="cook-shortcut" data-act="cook" data-id="${row.id}" aria-label="${t('recipeLink')} · ${safe(nameOf(row))}">${icon('chef-hat',16)}${t('cookNow')}</button>`:''
   return `<article><button class="detail" data-act="detail" data-id="${row.id}">
-    <div class="shot"><img loading="lazy" src="/photos/${row.photo}.webp" alt="" width="295" height="192"></div>
+    <div class="shot"><img loading="lazy" src="/photos/${row.photo}.webp" alt="" width="295" height="192">${row.shelf?`<span class="pack-label">${icon('basket',14)}${t(row.shelf)}</span>`:''}</div>
     <div class="caption"><div class="pair"><h3>${safe(nameOf(row))}</h3>${badge(g)}</div>
-    <div class="meta">${icon('clock',15)}${t(g.freq)}<i></i>${portion(g)}${pref.locale===0?' / 次':''}</div></div></button>${heart(row)}</article>`
+    <div class="meta">${icon('clock',15)}${t(g.freq)}<i></i>${portion(g)}${pref.locale===0?' / 次':''}</div></div></button>${cook}${heart(row)}</article>`
 }
 function appendCards() {
   const more=$('[data-act="more"]')
@@ -209,12 +255,17 @@ function close() {
   document.body.classList.remove('dialog-open')
 }
 function show(title,content,kind='') {
-  if(!modal.open) dialogRestore=document.activeElement
+  const swap=modal.open
+  if(!swap) dialogRestore=document.activeElement
   modal.className=kind
   modal.innerHTML=`<div class="modal-heading"><h2 id="modalTitle">${safe(title)}</h2><button class="square" data-act="close" aria-label="${t('close')}">${icon('x')}</button></div>${content}`
   document.body.classList.add('dialog-open')
   if(!modal.open) modal.showModal()
+  else modal.querySelector('[data-act="close"]').focus({preventScroll:true})
   modal.scrollTop=0
+  const sheet=kind && matchMedia('(max-width:760px)').matches
+  if(swap) reveal(modal.children[1],{opacity:.25,transform:`translateX(${kind.includes('recipe-dialog')?14:-10}px)`})
+  else reveal(modal,{opacity:.2,transform:sheet?'translateY(50px)':'translateY(8px) scale(.975)'},245)
 }
 modal.addEventListener('close',()=>{
   if(modal.open) return
@@ -229,16 +280,60 @@ function options(keys,key,empty) {
   return (empty?`<option value="">${t(empty)}</option>`:'')+keys.map(k=>`<option value="${k}" ${key===k?'selected':''}>${t(k)}</option>`).join('')
 }
 const select = (name,list)=>`<div class="select"><select name="${name}">${list}</select>${icon('chevron-down',17)}</div>`
-function filterDialog(areaOnly=false) {
+// 只有提交才改变筛选。细分类别与左栏同一层级时，同步高亮左栏。
+function readFilters(form) {
+  const values=new FormData(form)
+  const next={...filters,area:values.get('area')||'',type:values.get('type')||'',shelf:values.get('shelf')||'',except:values.getAll('except')}
+  if(next.cat==='snack') next.type=''
+  else if(categories.includes(next.cat)){
+    next.cat=next.type in sidebar?next.type:'all'
+    if(next.cat!=='all') next.type=''
+  }
+  return {next,mode:values.get('mode')}
+}
+function previewFilters(form) {
+  const {next,mode}=readFilters(form)
+  const count=filteredRows(next,mode).reduce((n,group)=>n+group.length,0)
+  form.querySelector('output').textContent=count
+}
+function filterDialog() {
   const regions=filters.cat==='asia'?china:filters.cat==='global'?foreign:areas
-  const types=filters.cat==='drinks'?drinkTypes:categories
-  const chips=(list,field,current,multiple=false)=>`<div class="chips">${list.map(k=>`<label><input type="${multiple?'checkbox':'radio'}" name="${field}" value="${k}" ${(multiple?current.includes(k):current===k)?'checked':''}><span>${t(k||'region')}</span></label>`).join('')}</div>`
-  const detail=areaOnly?chips(['',...regions],'area',filters.area):`<h3>${t('profile')}</h3>${chips(Object.keys(modes),'mode',pref.mode)}<p class="muted">${t('profileNote')}</p>
-    <div class="mobile-levels">${chips(['any',...levels],'level',filters.level)}</div>
-    <div class="two"><label>${t('type')}${select('type',options(types,filters.type,'any'))}</label><label>${t('region')}${select('area',options(regions,filters.area,'region'))}</label></div>
-    <h3>${t('exclude')}</h3>${chips(flags,'except',filters.except,true)}
-    <p class="muted">${t('safety')}</p>`
-  show(t(areaOnly?'region':'filters'),`<form id="${areaOnly?'areaForm':'filters'}" class="stack">${detail}<div class="actions"><button type="button" class="subtle" data-act="reset" data-id="${areaOnly?'area':''}">${t('reset')}</button><button class="primary">${t('apply')}</button></div></form>`)
+  const types=filters.cat==='drinks'?drinkTypes:['asia','global'].includes(filters.cat)?categories.filter(c=>!drinkTypes.includes(c)):categories
+  const current=categories.includes(filters.cat)?filters.cat:filters.type
+  const byShelf=['snack','drinks','market'].includes(filters.cat)
+  const choices=filters.cat==='market'?shelves:['packed','otherFoods',...(filters.cat==='snack'?snackShelves:[])]
+  const extra=byShelf?`<label>${t('shelves')}${select('shelf',options(choices,filters.shelf,'any'))}</label>`:`<label>${t('regionLabel')}${select('area',options(regions,filters.area,'region'))}</label>`
+  const chips=(list,field,current,multiple=false)=>`<div class="chips ${field}">${list.map(k=>`<label><input type="${multiple?'checkbox':'radio'}" name="${field}" value="${k}" aria-label="${t(k)}" ${(multiple?current.includes(k):current===k)?'checked':''}><span>${t(multiple?k:'short_'+k)}</span></label>`).join('')}</div>`
+  show(t('filters'),`<form id="filters" class="stack">
+    <fieldset><legend>${t('profile')}</legend>${chips(Object.keys(modes),'mode',pref.mode)}</fieldset>
+    <div class="two">${filters.cat==='snack'?'':`<label>${t('type')}${select('type',options(types,current,'any'))}</label>`}${extra}</div>
+    <fieldset><legend>${t('omit')}</legend>${chips(flags,'except',filters.except,true)}</fieldset>
+    <p class="muted">${t('filterSafety')}</p>
+    <div class="actions fixed"><button type="button" class="subtle" data-act="reset">${icon('rotate-ccw',16)}${t('reset')}</button>
+      <button class="primary">${t('apply')}<output aria-live="polite"></output></button></div>
+    </form>`,'filter-dialog')
+  previewFilters($('#filters'))
+}
+function calculator(g,row) {
+  const nutrients=['sugars','sodium','caffeine','carbs','protein','fat','energy']
+  const focus=row.shelf?packageGuide(row)[0]:'sugars'
+  return `<section class="calculator" aria-label="${t('labelCalc')}">
+    <div class="pair"><h3>${t('calcTitle')}</h3><output aria-live="polite">${t('total')} —</output></div>
+    <div class="calc-fields ${row.shelf?'pack-fields':''}">
+      <label>${t('nutrient')}${select('nutrient',options(nutrients,focus))}</label>
+      ${row.shelf?`<label>${t('labelBase')}<span class="number"><input type="number" id="basis" inputmode="decimal" min="0.01" max="10000" step="any" value="100"><span>${g.unit}</span></span></label>`:''}
+      <label>${row.shelf?t('perLabel'):t('per100')+' '+g.unit}<span class="number"><input type="number" inputmode="decimal" min="0" max="100000" step="any" id="per" placeholder="—"><span id="unit">${['caffeine','sodium'].includes(focus)?'mg':'g'}</span></span></label>
+      <label>${t(row.shelf?'packSize':'volume')}<span class="number"><input type="number" inputmode="decimal" min="0.01" max="10000" step="any" value="${g.portion}" id="size"><span>${g.unit}</span></span></label>
+    </div></section>`
+}
+function calculate() {
+  const nutrient=$('[name="nutrient"]').value
+  const unit={energy:'kcal',sodium:'mg',caffeine:'mg'}[nutrient]||'g'
+  $('#unit').textContent=unit
+  const n=$('#per'), s=$('#size'), basis=$('#basis')
+  const valid=[n,s,basis].every(el=>!el || el.value && el.validity.valid)
+  const sum=valid?n.valueAsNumber*s.valueAsNumber/(basis?.valueAsNumber??100):null
+  $('.calculator output').textContent=t('total')+' '+(valid?(sum>0 && sum<.01?'<0.01':Number(sum.toFixed(2)))+' '+unit:'—')
 }
 function detail(row) {
   const g=info(row)
@@ -247,23 +342,22 @@ function detail(row) {
   const frequent=Object.entries(pref.planner).filter(([date])=>date>=currentMonday&&date<=shift(currentMonday,6)).flatMap(([,day])=>Object.values(day)).filter(m=>m.ids?.includes(row.id)).length
   const suggested=diversify(rows.filter(r=>r.id!==row.id && r.photo!==row.photo && (g.drink?drinkTypes.includes(r.cat):r.cat===row.cat) && info(r).level==='regular' && !filters.except.some(f=>r.tags.includes(f)))).slice(0,3)
   show(nameOf(row),`<div class="food-body">
-    <div class="local-photo"><img src="/photos/${row.photo}.webp" alt="${t('illustration')}">${heart(row)}<small>${t('illustration')}</small></div>
-    <div class="food-info">
-      <div class="pair">${badge(g)}<span class="muted">${t(row.cat)} · ${t(row.region)}</span></div>
-      <div class="facts"><div>${t('frequency')}<b>${t(g.freq)}</b></div><div>${t('amount')}<b>${portion(g)}</b></div></div>
-      ${row.tags.length?`<div class="tags">${row.tags.map(k=>`<span class="${g.triggers.includes(k)?'warn':''}">${t(k)}</span>`).join('')}</div>`:''}
-      <h3>${t(g.drink?'howD':'how')}</h3>
-      ${g.excluded?`<p>${t('blockNote')}</p>`:tips(row,g,pref.mode).map(line=>`<p>${tr(line)}</p>`).join('')}
+    <div class="food-cover">
+      <div class="local-photo"><img src="/photos/${row.photo}.webp" alt="${t('illustration')}">${heart(row)}<small>${t('illustration')}</small></div>
       ${recipe?`<button class="open-recipe" data-act="cook" data-id="${row.id}">${icon('chef-hat')}${t('recipeLink')}<span>${recipe[0]} ${t('cookTime')}</span>${icon('chevron-right',17)}</button>`:''}
-      ${g.portion?`<details><summary>${t('labelCalc')}</summary>
-        <div class="stack calculator">${select('nutrient',options(['sugars','sodium','caffeine','carbs','protein','fat','energy'],'sugars'))}
-        <div class="two"><label>${t('per100')} ${g.unit} (<span id="unit">g</span>)<input type="number" min="0" max="100000" step="any" id="per"></label>
-        <label>${t('volume')} (${g.unit})<input type="number" min="1" max="10000" value="${g.portion}" id="size"></label></div>
-        <output>${t('total')} —</output></div></details>`:''}
-      <p class="muted">${t('advice')} ${t('safety')}</p><button class="link" data-act="source">${icon('info',16)}${t('source')}</button>
-      ${frequent?`<p>${t('summary')} ${frequent} ${t('times')}</p>`:''}
-      ${suggested.length?`<h3>${t('otherChoice')}</h3><div class="inline">${suggested.map(r=>`<button data-act="detail" data-id="${r.id}">${safe(nameOf(r))}</button>`).join('')}</div>`:''}
-    </div></div><div class="actions fixed">
+    </div>
+    <div class="food-info">
+      <div class="pair">${badge(g)}<span class="muted">${row.shelf?t('market')+' · '+t(row.shelf):t(row.cat)+' · '+t(row.region)}</span></div>
+      <div class="facts"><div>${t('frequency')}<b>${t(g.freq)}</b></div><div>${t('amount')}<b>${portion(g)}</b></div></div>
+      ${frequent?`<p class="muted">${t('summary')} ${frequent} ${t('times')}</p>`:''}
+      ${row.tags.length?`<div class="tags">${row.tags.map(k=>`<span class="${g.triggers.includes(k)?'warn':''}">${t(k)}</span>`).join('')}</div>`:''}
+      <div class="suggestion"><h3>${t(row.shelf?'labelRead':g.drink?'howD':'how')}</h3>
+      ${g.excluded?`<p>${t('blockNote')}</p>`:tips(row,g,pref.mode).map(line=>`<p>${tr(line)}</p>`).join('')}</div>
+      ${g.portion?calculator(g,row):''}
+    </div>
+    ${suggested.length?`<div class="alternatives"><h3>${t('otherChoice')}</h3><div class="inline">${suggested.map(r=>`<button data-act="detail" data-id="${r.id}">${safe(nameOf(r))}</button>`).join('')}</div></div>`:''}
+    <div class="food-footnote"><p class="muted">${row.shelf?t('packNote'):''}${t('advice')} ${t('safety')}</p><button class="link" data-act="source">${icon('info',16)}${t('source')}</button></div>
+    </div><div class="actions fixed">
       <button data-act="block" data-id="${row.id}" class="subtle">${icon('circle-minus',18)}${t(g.excluded?'unblock':'block')}</button>
       ${g.level==='avoid'?'':`<button data-act="plan" data-id="${row.id}" class="primary">${icon('calendar-plus',18)}${t('plan')}</button>`}
     </div>`,'food-dialog')
@@ -279,29 +373,69 @@ function setMeal(day,key,value) {
   pref.planner[day][key]=value
   persist()
 }
-function weekLabel() {
-  const locale=langs[pref.locale], first=monday(activeDay)
-  const format=(day,fmt)=>new Intl.DateTimeFormat(locale,fmt).format(new Date(day+'T12:00'))
-  const period=`<button data-act="move" data-id="-7" class="square" aria-label="${t('prev')}">${icon('chevron-left')}</button>
-    <b>${format(activeDay,{year:'numeric',month:'long'})}</b>
-    <button data-act="move" data-id="7" class="square" aria-label="${t('next')}">${icon('chevron-right')}</button>`
-  const dates=Array.from({length:7},(_,i)=>{
-    const d=shift(first,i)
-    return `<button data-act="day" data-id="${d}" class="${d===activeDay?'chosen':''}">${format(d,{weekday:'short'})}<b>${Number(d.slice(-2))}</b>${meals.some(k=>mealData(d,k).ids.length)?'<i></i>':''}</button>`
-  })
-  return `<div class="week"><div class="period">${period}<button data-act="day" data-id="${localDay()}" class="link">${t('today')}</button></div><div class="dates">${dates.join('')}</div></div>`
+function selectDay(day) {
+  const changed=day.slice(0,7)!==activeDay.slice(0,7)
+  activeDay=day
+  calendar()
+  const selected=$('.dates .chosen')
+  selected?.focus({preventScroll:true})
+  if(changed) reveal($('.dates'),{transform:'translateY(7px)',opacity:.4})
+  else reveal(selected,{transform:'scale(.93)'},165)
+  reveal($('.day-plan'),{transform:'translateY(4px)',opacity:.55})
 }
 function calendar() {
-  main.className='wrap personal'
-  main.innerHTML=`<div class="section-title"><div><h1>${t('calendar')}</h1><p class="muted">${t('personal')}</p></div>
-    <button class="primary" data-act="fill">${icon('chef-hat',19)}${t('makeDay')}</button></div>${weekLabel()}
-    <div class="meals">${meals.map((key,i)=>{
-      const meal=mealData(activeDay,key)
-      return `<section class="meal"><div class="pair"><h2>${icon(icons[i])}${t(key)}</h2>
-        <button class="link" data-act="pick" data-id="${key}">${icon('plus',17)}${t('addFood')}</button></div>
-      <div>${meal.ids.map(id=>byId(id)).filter(Boolean).map(r=>`<div class="small-row">${mini(r)}<button class="square" aria-label="${t('delete')}" data-act="removeMeal" data-key="${key}" data-id="${r.id}">${icon('x',17)}</button></div>`).join('')}</div>
-      ${meal.ids.length?`<div class="note"><label>${t('note')}${select(key,options(['unsure','ok','heartburn','gasNote'],meal.note))}</label></div>`:`<button class="empty-meal" aria-label="${t('addFood')} · ${t(key)}" data-act="pick" data-id="${key}">${icon('plus',22)}</button>`}</section>`
-    }).join('')}</div><p class="muted">${t('advice')} ${t('safety')}</p>`
+  const cells=monthGrid(activeDay)
+  const today=localDay(), current=cells.find(c=>c.key===activeDay)
+  const locale=langs[pref.locale]
+  const format=(date,fmt)=>new Intl.DateTimeFormat(locale,fmt).format(date)
+  const title=format(current.date,{month:'long',year:'numeric'})
+  const dayTitle=format(current.date,{month:'short',day:'numeric',weekday:'short'})
+  const weekdays=cells.slice(0,7).map(c=>`<span>${format(c.date,{weekday:pref.locale===1?'short':'narrow'})}</span>`).join('')
+  let planned=0
+  const dates=cells.map(({key,date,outside,events})=>{
+    const filled=meals.filter(m=>mealData(key,m).ids.length)
+    if(!outside && filled.length) planned++
+    const tag=events[0]
+    const label=[format(date,{dateStyle:'full'}),...events.map(e=>tr(e.label)),...filled.map(t)].join(' · ')
+    const tooFar=key<'1900-01-01' || key>'2100-12-31'
+    return `<button data-act="day" data-id="${key}" class="${outside?'outside':''} ${tag?.tone||''} ${key===activeDay?'chosen':''}" aria-label="${label}" aria-pressed="${key===activeDay}" ${key===today?'aria-current="date"':''} ${tooFar?'disabled':''}>
+      <b>${date.getDate()}</b>${tag?`<span>${tr(tag.label)}</span>`:''}
+      <i class="meal-dots">${filled.map(m=>`<i class="${m}"></i>`).join('')}</i></button>`
+  }).join('')
+  const holidayList=cells.flatMap(c=>c.events.map(e=>`<button class="${e.tone}" data-act="day" data-id="${c.key}"><b>${c.date.getDate()}</b>${tr(e.label)}</button>`)).join('')
+  const holidayFoods=current.events.map(e=>byName(e.food)).filter(r=>r && info(r).level!=='avoid')
+  const mealCards=meals.map((key,i)=>{
+    const meal=mealData(activeDay,key)
+    const foods=meal.ids.map(byId).filter(Boolean)
+    return `<section class="meal ${key}">
+      <button class="meal-add" data-act="pick" data-id="${key}" aria-label="${t('addFood')} · ${t(key)}">
+        <span>${icon(icons[i],19)}</span>${t(key)}<span>${icon('plus',18)}</span></button>
+      ${foods.map(r=>`<div class="small-row">${mini(r)}<button class="square" aria-label="${t('delete')} · ${safe(nameOf(r))}" data-act="removeMeal" data-key="${key}" data-id="${r.id}">${icon('x',16)}</button></div>`).join('')}
+      ${foods.length?`<div class="note"><label>${t('note')}${select(key,options(['unsure','ok','heartburn','gasNote'],meal.note))}</label></div>`:''}
+    </section>`
+  }).join('')
+  main.className='wrap personal planner'
+  main.innerHTML=`<div class="section-title"><h1>${t('calendar')}</h1><small>${t('personal')}</small></div>
+    <div class="month-layout">
+      <section class="month-card">
+        <div class="period">
+          <label class="month-select">${title}${icon('chevron-down',17)}<input type="month" id="pickMonth" aria-label="${t('pickMonth')}" value="${activeDay.slice(0,7)}" min="1900-01" max="2100-12"></label>
+          <button data-act="move" data-id="-1" class="square" aria-label="${t('prev')}" ${activeDay.startsWith('1900-01')?'disabled':''}>${icon('chevron-left')}</button>
+          <button data-act="day" data-id="${today}" class="today">${t('today')}</button>
+          <button data-act="move" data-id="1" class="square" aria-label="${t('next')}" ${activeDay.startsWith('2100-12')?'disabled':''}>${icon('chevron-right')}</button>
+        </div>
+        <div class="weekdays">${weekdays}</div><div class="dates">${dates}</div>
+        <div class="month-summary">${meals.map(m=>`<span class="${m}"><i></i>${t(m)}</span>`).join('')}
+          <b>${t('monthPlan')} ${planned} ${pref.locale===1 && planned===1?'day':t('dayUnit')}</b></div>
+        ${holidayList?`<div class="holidays">${holidayList}</div>`:''}
+      </section>
+      <section class="day-plan">
+        <div class="pair"><h2 aria-live="polite">${dayTitle}</h2><button class="link" data-act="fill">${icon('chef-hat',17)}${t('makeDay')}</button></div>
+        ${current.events.length?`<div class="festival ${current.events[0].tone}"><b>${current.events.map(e=>tr(e.label)).join(' · ')}</b>
+          ${holidayFoods.map(r=>`<button data-act="detail" data-id="${r.id}">${t('festival')} · ${safe(nameOf(r))}${icon('chevron-right',15)}</button>`).join('')}</div>`:''}
+        <div class="meals">${mealCards}</div>
+      </section>
+    </div><p class="muted">${t('advice')} ${t('safety')}</p>`
 }
 function mini(row,action='detail') {
   const g=info(row)
@@ -403,7 +537,7 @@ function editRow(row) {
   const protectedFood=row.tags.includes('raw') || row.cat==='alcohol'
   show(nameOf(row),`<form id="change" data-id="${row.id}" class="stack">
     ${protectedFood?'':`<label>${t('amount')} (${info(row).unit})<input type="number" name="amount" min="1" max="2000" required value="${parseInt(row.amount,10)}"></label>
-    <label>${t('filters')}${select('level',options(levels,o.level,'default'))}</label>
+    <label>${t('rating')}${select('level',options(levels,o.level,'default'))}</label>
     <label>${t('frequency')}${select('freq',options(frequencies.filter(k=>k!=='none'),o.freq,'default'))}</label>`}
     ${recipes[row.name[0]]?`<label>${t('videoLink')}<input type="url" placeholder="https://" pattern="https://.+" maxlength="500" name="video" value="${safe(o.video)}"></label>`:''}
     <label class="checkbox"><input type="checkbox" name="hidden" ${row.hidden?'checked':''}>${t('hide')}</label>
@@ -483,7 +617,17 @@ async function act(button) {
       return render()
     case 'bookFilter': recipeFilter=id; return updateRecipes()
     case 'bookReset': recipeFilter='any'; recipeQuery=''; return cookbook()
-    case 'cook': return openRecipe(row)
+    case 'cook':
+      // 从详情进入做法时保留换算输入和阅读位置；从卡片直达时不创建返回记录。
+      recipeOrigin=button.closest('.food-cover')?{scroll:modal.scrollTop,calc:$('.calculator')}:null
+      return openRecipe(row)
+    case 'backFood':
+      detail(row)
+      if(recipeOrigin?.calc) $('.calculator')?.replaceWith(recipeOrigin.calc)
+      modal.scrollTop=recipeOrigin?.scroll||0
+      $('.food-cover .open-recipe')?.focus({preventScroll:true})
+      recipeOrigin=null
+      return
     case 'portion': {
       servingCount=Math.min(8,Math.max(1,servingCount+Number(id)))
       return updateIngredients()
@@ -497,7 +641,7 @@ async function act(button) {
     case 'restartSteps': pref.cooking[id]=[]; persist(); return updateSteps()
     case 'home': return navigate('browse')
     case 'language': pref.locale=Number(id); persist(); return render()
-    case 'top': return window.scrollTo({top:0,behavior:'smooth'})
+    case 'top': return window.scrollTo({top:0,behavior:reducedMotion.matches?'instant':'smooth'})
     case 'clear': filters=defaults(); return render()
     case 'clearQ': changeQuery(''); return $('#query').focus()
     case 'cat':
@@ -510,32 +654,41 @@ async function act(button) {
       window.scrollTo(0,0)
       return refreshResults()
     case 'level': filters.level=id; return refreshResults()
-    case 'sub':
-      if(filters.cat==='drinks') filters.type=id
-      else filters.area=id
-      refreshResults()
-      $('.subnav [aria-pressed="true"]').scrollIntoView({block:'nearest',inline:'nearest'})
-      return
     case 'filter': return filterDialog()
-    case 'area': return filterDialog(true)
+    case 'area': return quickOptions()
+    case 'levelPicker': return quickOptions(true)
+    case 'quick':
+      if(key==='shelf'){
+        filters.shelf=drinkTypes.includes(id)?'':id
+        if(filters.cat==='drinks' || filters.cat==='market') filters.type=drinkTypes.includes(id)?id:''
+      }else filters[key]=id
+      close()
+      return refreshResults()
     case 'removeFilter':
-      if(id===pref.mode){pref.mode='general';persist()}
-      if(id===filters.type) filters.type=''
-      if(id===filters.area) filters.area=''
-      filters.except=filters.except.filter(k=>k!==id)
+      if(key==='mode'){pref.mode='general';persist()}
+      if(key==='type') filters.type=''
+      if(key==='area') filters.area=''
+      if(key==='shelf') filters.shelf=''
+      if(key==='except') filters.except=filters.except.filter(k=>k!==id)
       return refreshResults()
     case 'reset':
-      if(id==='area') filters.area=''
-      else {pref.mode='general'; persist();filters=defaults()}
+      pref.mode='general'
+      persist()
+      filters={...defaults(),q:filters.q,cat:filters.cat,level:filters.level}
       close()
-      if(page!=='browse') page='browse'
-      return render()
+      return page==='browse'?refreshResults():navigate('browse')
     case 'more': return appendCards()
     case 'heart': {
       const liked=toggle(pref.favorites,id)
-      document.querySelectorAll(`.heart[data-id="${id}"]`).forEach(el=>{el.outerHTML=heart(row)})
+      for(const el of document.querySelectorAll(`.heart[data-id="${id}"]`)){
+        el.setAttribute('aria-pressed',liked)
+        el.setAttribute('aria-label',t(liked?'delFav':'addFav')+' '+nameOf(row))
+        el.classList.toggle('liked',liked)
+        if(liked) reveal(el.firstElementChild,{transform:'scale(.6)'},230)
+      }
+      if(page==='browse') updateCounts()
       if(page==='browse' && savedOnly) updateList()
-      if(page==='book') updateRecipes()
+      if(page==='book' && recipeFilter==='favorites') updateRecipes()
       if(!modal.open) announce(t(liked?'added':'removed'))
       break
     }
@@ -548,8 +701,8 @@ async function act(button) {
     case 'close': return close()
     case 'source': return showSource()
     case 'plan': return plan(row)
-    case 'day': activeDay=id; return calendar()
-    case 'move': activeDay=shift(activeDay,Number(id)); return calendar()
+    case 'day': return selectDay(id)
+    case 'move': return selectDay(moveMonth(activeDay,Number(id)))
     case 'pick': return picker(id)
     case 'choose': return addMeal(row,draft,activeDay)
     case 'fill': return fillDay()
@@ -587,21 +740,17 @@ async function submit(form) {
       $('#query').blur()
       window.scrollTo(0,0)
       break
-    case 'areaForm':
-      filters.area=data.area||''
-      close()
-      return refreshResults()
-    case 'filters':
-      pref.mode=data.mode
-      filters.level=data.level
-      filters.except=values.getAll('except')
-      filters.area=data.area
-      filters.type=data.type
-      if(data.type && !['all','asia','global','drinks'].includes(filters.cat)) filters.cat='all'
+    case 'filters': {
+      const {next,mode}=readFilters(form)
+      const same=page==='browse' && next.cat===filters.cat
+      pref.mode=mode
+      filters=next
       persist()
       close()
-      if(page!=='browse') page='browse'
-      return render()
+      page='browse'
+      window.scrollTo(0,0)
+      return same?refreshResults():render()
+    }
     case 'plan': return addMeal(byId(id),data.meal,data.day)
     case 'event': {
       const e=pref.events[id]
@@ -649,19 +798,16 @@ document.addEventListener('input',e=>{
   if(target.id==='manage') manage(target.value)
   if(target.id==='recipeQuery') {recipeQuery=target.value; updateRecipes()}
   if(target.closest('.calculator')){
-    const nutrient=$('[name="nutrient"]').value
-    const unit={energy:'kcal',sodium:'mg',caffeine:'mg'}[nutrient]||'g'
     if(target.name==='nutrient') $('#per').value=''
-    $('#unit').textContent=unit
-    const n=$('#per'), s=$('#size')
-    const sum=Number((Number(n.value)*Number(s.value)/100).toFixed(2))
-    $('output').textContent=t('total')+' '+(s.value && n.value && n.validity.valid && s.validity.valid?sum+' '+unit:'—')
+    calculate()
   }
 })
 document.addEventListener('compositionend',e=>{
   if(e.target.id==='query') changeQuery(e.target.value)
 })
 document.addEventListener('change',e=>{
+  if(e.target.id==='pickMonth' && e.target.value && e.target.validity.valid) return selectDay(e.target.value+'-01')
+  if(e.target.form?.id==='filters') previewFilters(e.target.form)
   if(e.target.closest('.note')){
     const key=e.target.name
     setMeal(activeDay,key,{...mealData(activeDay,key),note:e.target.value})
@@ -731,7 +877,7 @@ function openRecipe(row) {
       </div>
       <div id="steps"></div><p class="muted">${t(g.excluded?'blockNote':'safety')}</p>
     </div>
-    </div><div class="actions fixed"><button data-act="detail" data-id="${row.id}" class="subtle">${icon('book-open',18)}${t('browse')}</button>
+    </div><div class="actions fixed"><button data-act="${recipeOrigin?'backFood':'detail'}" data-id="${row.id}" class="subtle">${icon(recipeOrigin?'chevron-left':'book-open',18)}${t(recipeOrigin?'backFood':'browse')}</button>
     ${g.level==='avoid'?'':`<button data-act="plan" data-id="${row.id}" class="primary">${icon('calendar-plus',18)}${t('plan')}</button>`}</div>`,'food-dialog recipe-dialog')
   updateIngredients()
   updateSteps()
@@ -754,5 +900,10 @@ function updateSteps() {
     const done=completed.includes(i)
     return `<button aria-pressed="${done}" data-act="step" data-key="${i}" data-id="${activeRecipe}"><b>${done?icon('check',17):i+1}</b><span>${safe(tr(step))}</span></button>`
   }).join('')
-  if(page==='book') updateRecipes()
+  // 仅刷新当前菜谱卡片的进度，避免勾选步骤时重建整个列表。
+  const shot=main.querySelector(`.recipe-cards [data-id="${activeRecipe}"] .shot`)
+  if(shot){
+    shot.querySelector('.progress-label')?.remove()
+    if(completed.length) shot.insertAdjacentHTML('beforeend',`<span class="progress-label">${icon('circle-check',15)} ${completed.length}/${steps.length}</span>`)
+  }
 }

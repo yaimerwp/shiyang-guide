@@ -7,6 +7,7 @@ export const pantry = {
   oat:'原味燕麦片|Rolled oats|オーツ麦',banana:'香蕉果肉|Peeled banana|バナナ',milk:'巴氏杀菌牛奶|Pasteurized milk|殺菌牛乳',
   broth:'低盐高汤|Low-salt stock|減塩スープ',rice:'新鲜熟米饭|Freshly cooked rice|炊きたてのご飯',
   chicken:'去皮鸡胸肉|Skinless chicken breast|皮なし鶏むね肉',salmon:'三文鱼柳|Salmon fillet|生鮭の切り身',
+  ribs:'小块猪排骨|Pork ribs, cut into short pieces|豚スペアリブ（カット済み）',corn:'带芯甜玉米|Corn on the cob|芯付きとうもろこし',
   udon:'熟乌冬面|Cooked udon|ゆでうどん',carrot:'胡萝卜|Carrot|にんじん',pasta:'干意面|Dried spaghetti|乾燥スパゲッティ',
   basil:'罗勒叶|Basil|バジル',onion:'洋葱|Onion|玉ねぎ',shrimp:'去壳虾仁|Peeled shrimp|むきえび',
   broccoli:'西兰花|Broccoli|ブロッコリー',noodle:'干挂面|Dried noodles|乾麺',
@@ -22,6 +23,12 @@ export const recipes = {
     '小米淘洗干净。南瓜去皮去籽，切成约 1 厘米的小丁。|Rinse the millet. Peel and seed the pumpkin, then cut into 1 cm cubes.|粟を洗い、かぼちゃの皮と種を取り、1cm角に切ります。',
     '水烧开后放入小米，搅拌几下，转小火煮约 15 分钟。|Add millet to boiling water, stir and simmer for about 15 minutes.|沸騰した湯に粟を入れ、混ぜて弱火で約15分煮ます。',
     '加入南瓜再煮约 15 分钟，轻压几块南瓜，让粥自然变稠。|Simmer with the pumpkin for about 15 minutes until tender. Mash a few cubes to thicken.|かぼちゃを加えて柔らかくなるまで約15分煮て、少しつぶしてとろみをつけます。'
+  ]],
+  排骨汤:[65,'dinner',{ribs:120,corn:80,ginger:3,water:400},[
+    '玉米切成小段，姜切丝。将排骨放入小锅，倒入冷水。|Cut the corn into rounds and shred the ginger. Place the ribs in a small pot with the cold water.|とうもろこしを輪切りにし、生姜を千切りにします。小鍋にスペアリブと分量の水を入れます。',
+    '中火煮开，撇去浮沫。放入姜丝，盖上锅盖留一条缝，小火炖约 35 分钟。|Bring to a boil over medium heat and skim off the foam. Add the ginger, cover partially and simmer for about 35 minutes.|中火で沸かし、アクを取ります。生姜を加え、ふたを少しずらして弱火で約35分煮ます。',
+    '加入玉米，再炖约 20 分钟，直至排骨熟透、肉质软嫩。汤少时补些热水。|Add the corn and simmer for about 20 more minutes, until the pork is fully cooked and tender. Top up with hot water as needed.|とうもろこしを加え、肉の中心まで火が通って柔らかくなるまで、さらに約20分煮ます。煮詰まったらお湯を足します。',
+    '撇去表面浮油，连玉米和排骨一起盛出。|Skim the fat from the surface and serve the broth with the ribs and corn.|表面の余分な脂を取り、とうもろこしと肉をスープと一緒に盛り付けます。'
   ]],
   清蒸鲈鱼:[20,'dinner',{bass:120,ginger:4,scallion:3,soy:4},[
     '鱼肉去刺擦干，切成厚度相近的块，平铺在耐热盘中。|Remove bones, pat dry and arrange evenly thick pieces in a heatproof dish.|骨を取り、水分を拭いて厚さをそろえ、耐熱皿に並べます。',

@@ -1,8 +1,21 @@
-# 维护说明
+[项目首页](../README.md)　/　[部署指南](deployment.md)　/　[前台使用](user-guide.md)　/　[后台管理](admin.md)
+
+# 开发与维护
+
+## 本地开发和静态部署
+
+需要 Node.js 24 或更高版本。应用使用内置模块，可以直接运行。
+
+```sh
+npm test
+npm start
+```
+
+默认使用 `data/` 和 [127.0.0.1:8787](http://127.0.0.1:8787/)。可用 `DATA_DIR`、`HOST`、`PORT` 调整。静态托管执行 `node scripts/build.mjs --static`，将 `dist/` 部署到域名根目录。静态版保留查询、个人规划、筛选和菜谱。后台和在线更新需要运行服务端。
 
 ## 数据和图片
 
-`catalog/` 下的 UTF-8 文本每行一条，九个字段使用竖线分隔。
+`catalog/` 下的 UTF-8 文本每行一条，前九个字段使用竖线分隔。
 
 ```text
 中文名|English|日本語|分类|地区|份量|特征|图片编号|检索别名
@@ -10,13 +23,23 @@
 
 分类、地区、标签与频率在 [model.js](../public/model.js) 定义。常见配方只标注已知特征，空字段不代表无过敏原。份量使用整数克或毫升。图片位于 `public/photos/`，编号与文件名一致。中文名的散列作为条目标识符，修改中文名需要同时考虑已有收藏、日历和管理配置的迁移。
 
+商超条目在 [market.txt](../catalog/market.txt)，第十列使用 `shelves` 中的货架分类。建议份量与等级按同类配方估计。标签值由访客从实物抄录，默认不填。换算按「标签标注含量 × 实际食用量 ÷ 标签基准量」，分子与分母使用同一种重量或体积单位。商品示例可参考[雀巢](https://www.nestle.com.cn/media/pressreleases/20210304-nestle-launches-new-ready-to-drink-product-sakura-souffle-smoovlatte-in-china)、[农夫山泉](https://www.nongfuspring.com/mobile/goods/detail-all.html?id=1&pid=2)、[雪碧](https://www.coca-cola.com/cn/zh/brands/sprite)、[芬达](https://www.coca-cola.com/cn/zh/brands/fanta)和[亿滋](https://www.mondelezinternational.com/china/)。产品名供检索，不代表与品牌存在合作关系，实际配方和在售情况请向厂商确认。
+
+目前有 100 种基础食物、639 道中华餐饮、369 道世界料理、322 条常规饮品和 325 条商超记录。商超记录含 158 条饮品。总数为 1,755，其中饮品 480 条。分类数允许交叉。350 张同类示意图及封面详见[生成提示词](image-prompts.md)。线性图标沿用 [Lucide 许可](../public/LUCIDE-LICENSE.txt)。
+
 发布前执行 `npm test`。新增图片或修改总数时需同步更新测试、说明和三语文案。抽查过的地区菜式参考包括[日本农林水产省](https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6156/index.html)、[西班牙旅游局](https://www.spain.info/en/recipe/paella/)与[联合国教科文组织](https://ich.unesco.org/en/RL/ceebu-jn-the-culinary-art-of-senegal-01748)。
+
+## 月历和节日
+
+[月历](../public/calendar.js)按本地自然日排餐，周一为每周首日。中国传统节日采用 [lunar-javascript 1.7.4](https://github.com/6tail/lunar-javascript) 离线计算的 1900–2100 年公历日期，运行时无外部依赖。[日期表](../public/festival-dates.js)按春节、元宵、清明、端午、七夕、中秋、重阳、冬至的顺序存储，每年一行。除夕取春节前一天。复活节以西方公历算法计算，感恩节按美国日期。不同节日可以在同一天出现。
+
+核对数据可查[香港天文台年历](https://www.hko.gov.hk/en/gts/astron2026/almanac2026_index.htm)、[2027 年节假日资料](https://www.labour.gov.hk/chs/news/latest_holidays2027.htm)、[美国联邦节日](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/)和[西方复活节日期](https://www.usccb.org/resources/2026cal.pdf)。节日用来提供当日菜品灵感，未纳入各地调休安排。
 
 ## 菜谱与教学视频
 
 [recipes.js](../public/recipes.js) 以百科的中文名关联食谱。每道菜依次填写预计分钟数、餐次、单人份食材用量和三语步骤。原材料名称保存在 `pantry` 中，公制单位与按个计数的食材分别显示。调整步骤顺序时要考虑已有勾选进度。
 
-自托管版登录管理后台后，在条目管理中搜索已附菜谱的菜名，点铅笔图标，填写「教学视频链接」并保存。仅接受不带账号密码的 HTTPS 网址。访客打开菜谱后可点击「观看教学视频」，由新标签页打开原视频。留空或清空链接会隐藏按钮。默认不附视频，网站不托管视频文件，管理端保存的链接仅在当前部署生效。
+在自托管版的「食物管理」中搜索已有菜谱的菜名，点铅笔图标，填写「教学视频链接」并保存。仅接受不带账号密码的 HTTPS 网址。访客打开菜谱后可点击「观看教学视频」，由新标签页打开原视频。留空或清空链接会隐藏按钮。默认不附视频，网站不托管视频文件，管理端保存的链接仅在当前部署生效。具体操作见[后台管理](admin.md)。
 
 ## 应用更新
 

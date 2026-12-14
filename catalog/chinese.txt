@@ -81,7 +81,7 @@
 苏式焖肉面|Suzhou braised pork noodles|蘇州風豚の角煮麺|grain|js|300g|oily salt|c10|苏州汤面
 安徽牛肉板面|Anhui beef banmian|安徽風牛肉のピリ辛平麺|grain|ah|300g|salt spicy oily|c10|太和板面
 重庆小面|Chongqing spicy noodles|重慶小麺|grain|sc|250g|spicy salt oily|c10|麻辣小面
-方便面|Instant noodle soup|インスタントラーメン|grain|cn|300g|salt oily processed|c10|泡面 速食面 桶面 方便面饼 碗面
+方便面|Instant noodle soup|インスタントラーメン|grain|cn|300g|salt oily processed|p21|泡面 速食面 桶面 方便面饼 碗面
 白切鸡|White-cut chicken|広東風ゆで鶏|meat|gd|100g||c11|白斩鸡 baiqieji
 葱油鸡|Chicken with scallion oil|鶏肉のネギ油がけ|meat|cn|100g|oily|c11|葱油淋鸡
 盐焗鸡|Salt-baked chicken|鶏の塩釜焼き|meat|gd|90g|salt|c11|客家盐焗鸡
@@ -600,9 +600,9 @@
 桂花糕|Osmanthus rice cake|キンモクセイの米菓子|sweet|cn|55g|sugar|c72|桂花米糕
 桃酥|Chinese walnut-style cookies|中華風サクサククッキー|sweet|cn|30g|sugar oily|c72|中式桃酥
 枣泥酥|Date paste pastry|ナツメあんパイ|sweet|cn|40g|sugar oily|c72|枣泥饼
-原味薯片|Salted potato chips|うす塩ポテトチップス|snack|cn|25g|fried salt processed|c73|薯片 薄脆薯片
-膨化薯片|Stacked potato crisps|成形ポテトチップス|snack|cn|25g|oily salt processed|c73|复合薯片 罐装薯片
-辣味薯片|Hot chili potato chips|辛口ポテトチップス|snack|cn|25g|fried salt spicy processed|c73|麻辣薯片
+原味薯片|Salted potato chips|うす塩ポテトチップス|snack|cn|25g|fried salt processed|p01|薯片 薄脆薯片
+膨化薯片|Stacked potato crisps|成形ポテトチップス|snack|cn|25g|oily salt processed|p01|复合薯片 罐装薯片
+辣味薯片|Hot chili potato chips|辛口ポテトチップス|snack|cn|25g|fried salt spicy processed|p01|麻辣薯片
 虾条|Prawn crackers|エビスナック|snack|cn|25g|salt oily processed|c73|虾味条
 锅巴|Crispy rice crackers|おこげスナック|snack|cn|25g|salt fried processed|c73|小米锅巴
 脆香米饼|Puffed rice crackers|うるち米のせんべい|snack|cn|25g|sugar salt processed|c73|雪饼 仙贝
@@ -613,12 +613,12 @@
 魔芋爽|Spicy konjac strips|ピリ辛こんにゃくスナック|snack|cn|30g|spicy salt oily processed|c73|魔芋零食 素毛肚
 香辣豆干|Spicy dried tofu|ピリ辛豆腐ジャーキー|snack|cn|30g|spicy salt oily processed|c73|麻辣豆干 豆腐干零食
 鱿鱼丝|Shredded dried squid|さきいか|snack|cn|20g|salt sugar processed|c73|即食鱿鱼丝
-风干牛肉干|Air-dried beef jerky|干し牛肉|snack|north|25g|salt processed|c73|内蒙古牛肉干
+风干牛肉干|Air-dried beef jerky|干し牛肉|snack|north|25g|salt processed|p18|内蒙古牛肉干
 黄油曲奇|Butter cookies|バタークッキー|sweet|cn|25g|sugar dairy oily processed|c74|曲奇饼干
-苏打饼干|Soda crackers|ソーダクラッカー|snack|cn|30g|salt oily processed|c74|苏打咸饼干
+苏打饼干|Soda crackers|ソーダクラッカー|snack|cn|30g|salt oily processed|p08|苏打咸饼干
 全麦饼干|Whole wheat biscuits|全粒粉ビスケット|snack|cn|30g|oily sugar processed gas|c74|粗粮饼干
 消化饼干|Digestive biscuits|ダイジェスティブビスケット|snack|cn|30g|sugar oily processed|c74|消化饼
-夹心饼干|Sandwich cookies|クリームサンドクッキー|sweet|cn|25g|sugar oily processed|c74|奶油夹心饼干
+夹心饼干|Sandwich cookies|クリームサンドクッキー|sweet|cn|25g|sugar oily processed|p06|奶油夹心饼干
 牛奶饼干|Milk biscuits|ミルクビスケット|sweet|cn|30g|sugar dairy oily processed|c74|牛乳饼干
 压缩饼干|Compressed biscuits|圧縮ビスケット|snack|cn|40g|sugar salt oily processed|c74|压缩干粮
 蛋卷|Crispy egg rolls|中華風エッグロールクッキー|sweet|cn|25g|sugar oily|c74|酥脆鸡蛋卷
@@ -626,14 +626,14 @@
 沙琪玛|Sachima puffed pastry bars|沙琪瑪（揚げ麺菓子）|sweet|cn|35g|fried sugar|c74|萨其马 沙其玛
 芝麻薄脆|Sesame crisps|ゴマ薄焼きクッキー|sweet|cn|25g|sugar oily|c74|芝麻薄饼
 燕麦饼干|Oat cookies|オートミールクッキー|sweet|cn|30g|sugar oily processed|c74|燕麦曲奇
-巧克力威化|Chocolate wafer bars|チョコウエハース|sweet|cn|25g|sugar oily dairy chocolate processed|c75|巧克力威化饼干
-牛奶巧克力|Milk chocolate|ミルクチョコレート|sweet|cn|20g|sugar dairy oily chocolate|c75|牛奶巧克力块
-黑巧克力|Dark chocolate|ダークチョコレート|sweet|cn|20g|chocolate oily caffeine|c75|黑巧
+巧克力威化|Chocolate wafer bars|チョコウエハース|sweet|cn|25g|sugar oily dairy chocolate processed|p09|巧克力威化饼干
+牛奶巧克力|Milk chocolate|ミルクチョコレート|sweet|cn|20g|sugar dairy oily chocolate|p12|牛奶巧克力块
+黑巧克力|Dark chocolate|ダークチョコレート|sweet|cn|20g|chocolate oily caffeine|p12|黑巧
 白巧克力|White chocolate|ホワイトチョコレート|sweet|cn|20g|sugar dairy oily|c75|白巧
 巧克力派|Chocolate-coated sponge pie|チョコパイ|sweet|cn|30g|sugar oily dairy chocolate processed|c75|巧克力蛋糕派
-巧克力雪糕|Chocolate ice cream bar|チョコアイスバー|sweet|cn|65g|sugar dairy oily chocolate processed|c75|脆皮雪糕
+巧克力雪糕|Chocolate ice cream bar|チョコアイスバー|sweet|cn|65g|sugar dairy oily chocolate processed|p20|脆皮雪糕
 花生牛轧糖|Peanut nougat|ピーナッツヌガー|sweet|cn|20g|sugar oily dairy|c75|台湾牛轧糖
 芝麻糖|Sesame brittle|ゴマ飴|sweet|cn|20g|sugar oily|c75|黑芝麻糖
 花生糖|Peanut brittle|ピーナッツ飴|sweet|cn|20g|sugar oily|c75|花生酥糖
-麦片能量棒|Cereal energy bar|シリアルバー|snack|cn|30g|sugar processed|c75|谷物棒 燕麦棒
-威化饼干|Vanilla wafers|バニラウエハース|sweet|cn|25g|sugar oily dairy processed|c75|奶油味威化
+麦片能量棒|Cereal energy bar|シリアルバー|snack|cn|30g|sugar processed|p10|谷物棒 燕麦棒
+威化饼干|Vanilla wafers|バニラウエハース|sweet|cn|25g|sugar oily dairy processed|p09|奶油味威化
