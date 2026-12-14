@@ -23,9 +23,9 @@ tutorial|观看教学视频|Watch tutorial|動画を見る
 videoLink|教学视频链接（可选）|Video URL (optional)|動画のURL（任意）
 recipeNote|用量按人数换算，烹饪时间为估计值。|Quantities scale with servings. Times are estimates.|人数に応じて分量を換算します。調理時間は目安です。
 noRecipe|未找到合适的菜谱|No matching recipes|該当するレシピがありません
-title|今天吃点什么？|What’s on the menu?|今日は何を食べる？
+title|今天要吃点什么？|What to eat today?|今日は何を食べる？
 hint|搜索食物、菜品、饮品…|Food or drink…|料理・飲み物を検索…
-popular|热门搜索|Popular|人気の検索
+searchFav|搜索我的收藏|Search favorites|お気に入りを検索
 search|搜索|Search|検索
 categories|食物分类|Categories|カテゴリー
 all|全部食物|All foods|すべて

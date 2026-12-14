@@ -70,7 +70,7 @@ npm start
 
 饮食与胃部症状可参考 [NIDDK 胃炎与饮食](https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy/eating-diet-nutrition)、[反流](https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition)、[胀气](https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/eating-diet-nutrition)和 [WHO 健康饮食](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)。食物安全参考 [FDA 过敏原](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know) 与 [CDC 食品安全](https://www.cdc.gov/food-safety/foods/safer-food-choices.html)。
 
-300 张本地 AI 摄影风格示意图由同类食物共用，不代表特定商户的商品、配料或实物份量。另有分类图标与首页插画，详见[生成提示词](docs/image-prompts.md)。线性图标沿用 [Lucide 许可](public/LUCIDE-LICENSE.txt)。
+300 张本地 AI 摄影风格示意图由同类食物共用，不代表特定商户的商品、配料或实物份量。另有分类图标与项目封面，详见[生成提示词](docs/image-prompts.md)。线性图标沿用 [Lucide 许可](public/LUCIDE-LICENSE.txt)。
 
 ## English
 

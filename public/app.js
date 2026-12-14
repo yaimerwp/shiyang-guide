@@ -35,7 +35,6 @@ const byName = name => rows.find(r=>r.name[0]===name)
 const nav = {browse:'book-open',book:'chef-hat',calendar:'calendar-days',routine:'clock'}
 const sidebar = {all:-1,grain:0,veg:1,fruit:4,meat:2,fish:3,bean:5,soup:6,milk:7,drinks:8,snack:9,sweet:10,asia:11,global:12}
 const featured = ['南瓜小米粥','清蒸鲈鱼','番茄炒蛋','珍珠奶茶','蒸水蛋','西兰花','牛肉面','拿铁咖啡','香蕉','麻辣火锅','白切鸡','原味无糖酸奶','小笼包','日式太卷寿司','清炒时蔬','玛格丽特披萨','煎三文鱼','苹果','麻婆豆腐','燕麦粥','绿茶','宫保鸡丁','纯牛奶','虾仁炒饭','三文鱼握寿司','草莓','排骨汤','饺子','美式咖啡','橙汁','红烧肉']
-const popular = ['小米粥|Oatmeal|おかゆ','奶茶|Milk tea|ミルクティー','咖啡|Coffee|コーヒー','火锅|Hot pot|鍋','牛奶|Milk|牛乳','鸡蛋|Egg|卵']
 const defaults = () => ({cat:'all',level:'any',q:'',area:'',type:'',except:[]})
 let filters=defaults(), activeDay=localDay(), page='browse', menu='', draft=null
 let savedOnly=false, recipeFilter='any', recipeQuery='', servingCount=1, activeRecipe=''
@@ -116,11 +115,13 @@ function render() {
     <button data-act="favorites" aria-pressed="${fav}" class="saved-filter ${fav?'on':''}">${icon('heart',21)}<span>${t('favorites')}</span></button>
     ${Object.entries(sidebar).map(([key,n])=>`<button data-act="cat" data-id="${key}" class="${filters.cat===key?'chosen':''}">${n<0?icon('layout-grid',22):`<i class="foodicon pos${n}"></i>`}<span>${t(key)}</span></button>`).join('')}
   </aside><div class="catalog">
-    <section class="hero ${fav?'fav':''}">
-      <div><h1>${t(fav?'favorites':'title')}${fav?'':`<svg width="33" height="33" viewBox="0 0 33 33" aria-hidden="true"><path d="M4 26Q0 9 14 4Q19 15 4 26" fill="#56ad78"/><path d="M10 29Q19 13 31 17Q30 28 10 29" fill="#94c766"/></svg>`}</h1>
-      <form id="search" role="search">${icon('search',23)}<input autocomplete="off" aria-label="${t('search')}" placeholder="${t('hint')}" value="${safe(filters.q)}" id="query" maxlength="100"><button type="button" data-act="clearQ" aria-label="${t('clear')}" ${filters.q?'':'hidden'}>${icon('x',17)}</button><button class="primary">${t('search')}</button></form>
-      ${fav?'':`<div class="hot"><span>${t('popular')}</span>${popular.map(p=>`<button data-act="popular" data-id="${tr(p)}">${tr(p)}</button>`).join('')}</div>`}</div>
-    </section>
+    <h1 class="sr-only">${t(fav?'favorites':'browse')}</h1>
+    <form id="search" role="search">
+      ${icon('search',21)}
+      <input id="query" type="search" enterkeyhint="search" autocomplete="off" aria-label="${t(fav?'searchFav':'hint')}" placeholder="${t(fav?'searchFav':'title')}" value="${safe(filters.q)}" maxlength="100">
+      <button type="button" data-act="clearQ" aria-label="${t('clear')}" ${filters.q?'':'hidden'}>${icon('x',16)}</button>
+      <button class="primary">${t('search')}</button>
+    </form>
     <div class="controls"></div>
     <div class="cards"></div>
     <footer></footer>
@@ -515,7 +516,6 @@ async function act(button) {
       refreshResults()
       $('.subnav [aria-pressed="true"]').scrollIntoView({block:'nearest',inline:'nearest'})
       return
-    case 'popular': filters=defaults(); filters.q=id; return render()
     case 'filter': return filterDialog()
     case 'area': return filterDialog(true)
     case 'removeFilter':
@@ -585,7 +585,7 @@ async function submit(form) {
     case 'search':
       changeQuery($('#query').value.trim())
       $('#query').blur()
-      if(innerWidth<700) $('.controls').scrollIntoView({block:'start'})
+      window.scrollTo(0,0)
       break
     case 'areaForm':
       filters.area=data.area||''

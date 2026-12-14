@@ -45,7 +45,7 @@ nav .on{background:white;box-shadow:0 1px 2px #00000013,0 2px 7px #13151a12}
 .dropdown [aria-pressed=true]{color:var(--green);font-weight:600;justify-content:space-between}
 .dropdown button:hover,.square:hover,.mini:hover{background:#f1f8f4}
 .library{display:grid;grid-template-columns:clamp(180px,14.5vw,215px) minmax(0,1fr);align-items:start;gap:var(--gap);padding-block:var(--gap) 50px}
-aside,.hero,article,.week,.timeline,.settings,.meal{border-radius:var(--round)}
+aside,article,.week,.timeline,.settings,.meal{border-radius:var(--round)}
 aside,.week,.timeline,.settings,.meal,article{background:white;border:1px solid #dfe4e6bb;box-shadow:var(--shadow)}
 aside{position:sticky;top:calc(var(--bar) + var(--gap));max-height:calc(100dvh - var(--bar) - 2 * var(--gap));overflow-y:auto;padding:20px 11px 15px;overscroll-behavior:contain;scrollbar-width:none}
 aside::-webkit-scrollbar,.levels::-webkit-scrollbar{display:none}
@@ -78,23 +78,20 @@ aside button .icon{width:30px;stroke-width:2.05}
 .pos14{background-position:66.66666666666667% 100%}
 .pos15{background-position:100% 100%}
 .catalog{min-width:0}
-.hero{position:relative;overflow:hidden;background:linear-gradient(112deg,#e9f8ed,#e4f5ed 60%);padding:29px clamp(26px,3vw,50px) 26px;isolation:isolate}
-.hero:after{content:"";position:absolute;background:url(/garden.webp) center/contain no-repeat;width:43%;height:106%;right:1.5%;top:-3%;z-index:-1;mask-image:radial-gradient(ellipse 51% 68%,#000 70%,transparent)}
-.hero>div{width:59%;max-width:670px}
-.hero h1{display:flex;color:#163e30;align-items:center;gap:4px;font-size:clamp(1.8rem,2.45vw,2.38rem);letter-spacing:.025em;margin-bottom:20px}
-.hero h1 svg{align-self:flex-start;margin-top:-1px;transform:rotate(13deg)}
-#search{display:flex;align-items:center;padding:5px 5px 5px 18px;border-radius:15px;box-shadow:0 3px 12px #2365450a,0 0 0 1px #d9ebe1;background:white;height:56px;color:#828e88;gap:12px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#search{display:flex;align-items:center;padding:5px 5px 5px 17px;border-radius:16px;box-shadow:var(--shadow),0 0 0 1px #dfe4e6;background:white;height:54px;color:#74817a;gap:10px}
 #search:focus-within{box-shadow:0 0 0 2px #77c8a2}
-#search input{min-width:0;flex:1;outline:0;border:none;color:var(--ink);padding:0;background:transparent}
-#search input::placeholder{color:#8a958f}
+#search input{min-width:0;flex:1;height:100%;outline:0;border:none;color:var(--ink);padding:0;background:transparent;appearance:none}
+#search input::placeholder{color:#68746e;opacity:1}
+#search input::-webkit-search-cancel-button{display:none}
+#search [data-act="clearQ"]{width:32px;height:100%;flex:none}
+#search [data-act="clearQ"] svg{background:#e7ebe9;border-radius:50%;padding:3px;width:21px;height:21px}
 .primary,.subtle,.inline button{font-weight:600;border-radius:11px;min-height:42px;padding:8px 18px}
 .primary{background:#128c5c;color:white;border:1px solid #128c5c}
 .primary:hover{background:#087b50;color:white}
 .subtle,.inline button{border:1px solid var(--edge);background:white}
 #search .primary{height:100%;min-width:90px;letter-spacing:.02em}
-.hot{display:flex;gap:clamp(13px,1.4vw,22px);white-space:nowrap;align-items:center;margin-top:15px;font-size:.875rem;color:#405b50;overflow:auto;scrollbar-width:none}
-.hot span{color:#627c71}
-.controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:23px 0 19px;scroll-margin-top:5px}
+.controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 0}
 .levels,.filterset,.selected,.inline,.tags,.actions,.pair,.two,.facts,.section-title,.small-row,.period,.meta,.meal h2{display:flex;align-items:center}
 .levels,.filterset{gap:10px}
 .subnav{display:flex;gap:7px;overflow:auto;width:100%;scrollbar-width:thin;scrollbar-color:#d4e1d9 transparent;padding-bottom:5px}
@@ -224,8 +221,7 @@ summary{color:var(--green);font-weight:600}
 html:not([lang="zh"]) .caption .pair{flex-wrap:wrap}
 html:not([lang="zh"]) .caption{display:flex;flex-direction:column;flex:1}
 html:not([lang="zh"]) .caption .meta{margin-top:auto;padding-top:9px}
-html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
-@media(min-width:1600px){.hero{padding-block:36px}.cards{gap:22px}}
+@media(min-width:1600px){.cards{gap:22px}}
 @media(max-width:1300px){
   :root{--gap:19px}
   .wrap{width:94%}
@@ -235,12 +231,9 @@ html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
   .badge{font-size:.8125rem;padding:4px 7px}
   .levels button,.filterset button{font-size:.9rem;padding:6px 12px}
   .levels,.filterset{gap:8px}
-  .hero:after{width:40%}
 }
 @media(max-width:1180px){
   .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .hero>div{width:62%}
-  .hero:after{width:37%;right:1%}
   nav button{padding-inline:14px}
   .account{gap:12px}
   .user{padding-left:12px}
@@ -255,8 +248,6 @@ html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
   aside button{gap:8px;min-height:48px;font-size:.9375rem;padding:6px 7px}
   aside h2{margin-left:9px}
   .region{display:none}
-  .hero{padding:23px}
-  .hero h1{margin-bottom:15px}
   #search{height:49px;gap:7px;padding:4px 4px 4px 13px}
   #search .primary{min-width:64px;min-height:37px}
   .shot{aspect-ratio:1.55}
@@ -264,7 +255,6 @@ html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
   .caption .pair{flex-wrap:wrap}
   .caption .meta{font-size:.815rem;gap:4px}
   .caption .meta i{margin-inline:2px}
-  .hot{gap:12px}
   nav button{gap:6px;font-size:.94rem;padding-inline:10px}
   .bar{gap:10px}
 }
@@ -273,10 +263,6 @@ html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
   .brand{font-size:1.2rem;gap:7px}
   .brand img{width:33px}
   nav .icon,.user .icon+svg,.user>svg,.lang>svg+svg{display:none}
-  .hero{padding:20px}
-  .hero h1{font-size:1.55rem}
-  .hero h1 svg{width:24px;height:24px}
-  .hero:after{background-size:cover;background-position:20% center;mask-image:linear-gradient(to right,transparent,#000 15%);right:0}
   .controls{gap:8px;padding:16px 0}
   .levels{gap:6px}
   .levels button,.filterset button{padding:6px 9px;font-size:.875rem}
@@ -319,11 +305,6 @@ html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
   aside button{flex-direction:column;text-align:center;gap:4px;padding:9px 2px;font-size:.875rem;line-height:1.28;min-height:67px;font-weight:500}
   aside button .icon{height:25px;margin-bottom:4px}
   aside h2{display:none}
-  .hero h1{font-size:1.42rem}
-  .hero{padding:17px}
-  .hero:after{width:36%}
-  .hot{margin-top:11px}
-  .hero>div{width:65%}
   .controls{flex-wrap:nowrap;position:relative}
   .levels{flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;container-type:inline-size}
   .controls:has(.selected),.controls:has(.subnav){flex-wrap:wrap}
@@ -355,21 +336,12 @@ html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
   .library{--rail:77px}
   aside{padding-inline:4px;padding-left:calc(4px + env(safe-area-inset-left))}
   aside button{font-size:.815rem;letter-spacing:0;overflow-wrap:anywhere}
-  .hero{padding:16px 11px 11px}
-  .hero>div{width:100%}
-  .hero:after{width:39%;height:51%;top:-2%;background-size:contain;mask-image:linear-gradient(to right,transparent,#000 16%)}
-  .hero h1{font-size:clamp(1.075rem,4.85vw,1.35rem);margin:4px 0 19px;letter-spacing:0}
-  html:not([lang="zh"]) .hero h1{font-size:1.04rem;width:68%;min-height:35px;margin:0 0 8px}
-  .hero h1 svg{width:18px;height:18px}
-  html:not([lang="zh"]) .hero h1 svg{display:none}
-  .hot{font-size:.8125rem;gap:12px;padding:0 1px 2px}
-  .hot span{display:none}
-  #search{height:43px;border-radius:11px;padding:3px 3px 3px 9px;gap:6px}
+  #search{height:46px;border-radius:14px;padding:4px 4px 4px 11px;gap:6px}
   #search>.icon{width:18px}
   #search input{font-size:1rem}
   #search input::placeholder{font-size:.875rem}
-  #search .primary{min-width:50px;font-size:.875rem;padding:4px 10px;border-radius:9px}
-  .controls{padding:12px 0;gap:5px}
+  #search .primary{min-width:50px;font-size:.875rem;padding:4px 10px;border-radius:10px}
+  .controls{padding:10px 0;gap:5px}
   .levels{gap:4px}
   .levels button{padding:5px 2px;flex:1;font-size:.84rem;min-height:36px;gap:4px}
   .levels button i{width:5px;height:5px}
@@ -414,7 +386,6 @@ html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
 @media(max-width:390px){
   .library{--rail:69px}
   .brand{font-size:1.08rem}
-  .hero h1 svg{display:none}
   .section-title{align-items:flex-start}
   .personal h1{font-size:1.35rem}
   .primary,.subtle,.actions.fixed button{padding:7px 10px}
@@ -482,6 +453,9 @@ html:not([lang="zh"]) .hero h1{letter-spacing:-.03em}
   .food-dialog .modal-heading:before{content:"";position:absolute;top:9px;left:calc(50% - 19px);width:38px;height:5px;border-radius:4px;background:#d3d5d8}
 }
 @media(max-width:360px){
+  #search{padding-left:7px;gap:4px}
+  #search input::placeholder{font-size:.815rem}
+  #search .primary{min-width:44px;padding-inline:7px}
   .stepper{gap:2px}
   .stepper button{width:31px;height:31px}
   .recipe-cards .meta .icon{display:none}

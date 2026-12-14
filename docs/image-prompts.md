@@ -1,6 +1,6 @@
 # 图片生成说明
 
-以下素材均由内置 ImageGen 生成。首页插画为 public/garden.webp，其余素材按行分格导出到 public/photos/，同类条目共用示意图。每个分组按行从左到右排列，每张 25 幅。
+以下素材均由内置 ImageGen 生成。项目封面为 public/garden.webp，其余素材按行分格导出到 public/photos/，同类条目共用示意图。每个分组按行从左到右排列，每张 25 幅。
 
 ## garden
 
