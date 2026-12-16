@@ -1,100 +1,100 @@
-南瓜小米粥|Millet porridge with pumpkin|かぼちゃと粟のお粥|grain|cn|200g||b01|小米南瓜粥 黄金粥 pumpkin congee
-小米粥|Millet porridge|粟粥|grain|cn|200g||b02|黄小米 米粥
-白粥|Rice congee|白がゆ|grain|cn|200g||b03|大米粥 稀饭 白米粥 おかゆ
-燕麦粥|Oatmeal|オートミール粥|grain|world|180g|gas|b04|燕麦片 麦片 porridge oats
-黑米粥|Black rice porridge|黒米粥|grain|cn|180g|gas|b05|紫米粥
-鸡丝粥|Chicken congee|鶏粥|grain|cn|220g||b06|鸡肉粥
-皮蛋瘦肉粥|Century egg and pork congee|ピータンと豚肉のお粥|grain|gd|220g|salt|b07|广东粥
-白米饭|Steamed rice|白ご飯|grain|world|150g||b08|大米 白饭 米饭 rice ごはん
-糙米饭|Brown rice|玄米ご飯|grain|world|140g|gas|b09|糙米
-杂粮饭|Multigrain rice|雑穀ご飯|grain|world|150g|gas|b10|五谷饭 粗粮
-豌豆饭|Rice with peas|豆ご飯|grain|world|150g|gas|b11|青豆饭
-白馒头|Steamed wheat bun|中華蒸しパン|grain|cn|80g||b12|馍 白面馒头
-全麦面包|Wholemeal bread|全粒粉パン|grain|world|60g|gas|b13|全麦吐司 toast
-白吐司|White bread|食パン|grain|world|60g||b14|白面包 白土司
-原味贝果|Plain bagel|プレーンベーグル|grain|world|80g||b15|百吉饼
-清汤面|Noodles in clear broth|あっさり汁そば|grain|cn|220g||b16|阳春面 挂面 面条
-水煮玉米|Boiled sweet corn|ゆでとうもろこし|grain|world|100g|gas|b17|玉蜀黍 玉米棒
-蒸红薯|Steamed sweet potato|蒸しさつまいも|grain|world|100g|gas|b18|番薯 红苕 地瓜
-蒸紫薯|Steamed purple sweet potato|蒸し紫芋|grain|world|100g|gas|b19|紫番薯
-蒸南瓜|Steamed pumpkin|蒸しかぼちゃ|veg|world|120g||b20|金瓜
-水煮土豆|Boiled potatoes|ゆでじゃがいも|grain|world|130g||b21|洋芋 马铃薯
-蒸山药|Steamed Chinese yam|蒸し長芋|grain|cn|100g||b22|淮山 铁棍山药
-蒸芋头|Steamed taro|蒸し里芋|grain|world|100g||b23|芋艿
-红豆汤|Sweet adzuki bean soup|小豆のぜんざい|sweet|cn|150ml|sugar gas|b24|红豆沙
-银耳莲子羹|Snow fungus and lotus seed soup|白きくらげと蓮の実の甘いスープ|sweet|cn|150ml|sugar|b25|银耳汤
-香蕉|Banana|バナナ|fruit|world|100g||b26|芭蕉
-苹果|Apple|りんご|fruit|world|120g|gas|b27|リンゴ 富士
-雪梨|Asian pear|梨|fruit|world|120g|gas|b28|鸭梨 梨子
-橙子|Orange|オレンジ|fruit|world|120g|acid|b29|脐橙 甜橙
-西柚|Grapefruit|グレープフルーツ|fruit|world|100g|acid|b30|葡萄柚
-猕猴桃|Kiwifruit|キウイ|fruit|world|80g|acid|b31|奇异果
-草莓|Strawberries|いちご|fruit|world|100g|acid|b32|士多啤梨
-蓝莓|Blueberries|ブルーベリー|fruit|world|80g||b33|越橘
-葡萄|Grapes|ぶどう|fruit|world|100g||b34|提子
-西瓜|Watermelon|すいか|fruit|world|150g||b35|スイカ
-哈密瓜|Cantaloupe|赤肉メロン|fruit|world|120g||b36|甜瓜
-芒果|Mango|マンゴー|fruit|world|100g||b37|芒果肉
-菠萝|Pineapple|パイナップル|fruit|world|100g|acid|b38|凤梨
-火龙果|Dragon fruit|ドラゴンフルーツ|fruit|world|100g||b39|pitaya
-樱桃|Cherries|さくらんぼ|fruit|world|80g||b40|车厘子
-柿子|Persimmon|柿|fruit|world|100g||b41|甜柿
-水蜜桃|Peach|桃|fruit|world|120g|gas|b42|桃子
-李子|Plum|すもも|fruit|world|80g|acid|b43|布林
-石榴|Pomegranate|ざくろ|fruit|world|80g|acid|b44|安石榴
-木瓜|Papaya|パパイヤ|fruit|world|120g||b45|番木瓜
-牛油果|Avocado|アボカド|fruit|world|50g||b46|鳄梨
-荔枝|Lychee|ライチ|fruit|world|80g||b47|荔枝肉
-红枣|Dried jujubes|干しなつめ|fruit|cn|20g||b48|大枣 干枣
-葡萄干|Raisins|レーズン|fruit|world|20g||b49|提子干
-无花果|Fig|いちじく|fruit|world|80g||b50|
-西兰花|Broccoli|ブロッコリー|veg|world|100g|gas|b51|绿花椰菜
-花菜|Cauliflower|カリフラワー|veg|world|100g|gas|b52|菜花 花椰菜
-菠菜|Spinach|ほうれん草|veg|world|100g||b53|
-小白菜|Bok choy|チンゲン菜|veg|cn|100g||b54|油菜 上海青 青菜
-大白菜|Napa cabbage|白菜|veg|cn|120g|gas|b55|娃娃菜
-卷心菜|Cabbage|キャベツ|veg|world|100g|gas|b56|包菜 圆白菜 甘蓝
-生菜|Lettuce|レタス|veg|world|80g||b57|
-芹菜|Celery|セロリ|veg|world|80g||b58|西芹
-芦笋|Asparagus|アスパラガス|veg|world|80g||b59|
-熟四季豆|Cooked green beans|さやいんげんの煮物|veg|world|100g|gas|b60|豆角
-豌豆|Peas|グリーンピース|veg|world|60g|gas|b61|青豆
-黄瓜|Cucumber|きゅうり|veg|world|100g||b62|青瓜
-西葫芦|Zucchini|ズッキーニ|veg|world|120g||b63|角瓜
-茄子|Eggplant|なす|veg|world|100g||b64|aubergine
-番茄|Tomato|トマト|veg|world|100g|acid|b65|西红柿
-胡萝卜|Carrot|にんじん|veg|world|100g||b66|红萝卜
-白萝卜|Daikon radish|大根|veg|world|100g||b67|
-莲藕|Lotus root|れんこん|veg|cn|80g||b68|藕片
-香菇|Shiitake mushroom|しいたけ|veg|world|70g||b69|冬菇
-木耳|Wood ear mushroom|きくらげ|veg|cn|50g||b70|黑木耳
-洋葱|Onion|玉ねぎ|veg|world|40g|gas|b71|圆葱
-大蒜|Garlic|にんにく|veg|world|5g|gas|b72|蒜头
-甜椒|Bell peppers|パプリカ|veg|world|80g||b73|彩椒 灯笼椒
-秋葵|Okra|オクラ|veg|world|80g||b74|
-海带|Kelp|昆布|veg|world|30g||b75|海藻
-水煮蛋|Boiled egg|ゆで卵|meat|world|50g||b76|鸡蛋 白煮蛋 boiled eggs
-煎蛋|Fried egg|目玉焼き|meat|world|50g|fried|b77|荷包蛋
-鸡胸肉|Cooked chicken breast|鶏むね肉|meat|world|90g||b78|鸡肉
-原味烤鸡腿|Plain roast chicken leg|薄味のローストチキンレッグ|meat|world|90g|oily|b79|
-瘦牛肉|Lean beef|牛赤身肉|meat|world|80g||b80|牛肉片
-瘦猪肉|Lean pork|豚赤身肉|meat|world|80g||b81|里脊肉
-羊排|Lamb chops|ラムチョップ|meat|world|80g|oily|b82|羊肉
-煎三文鱼|Pan-seared salmon|鮭のソテー|fish|world|90g||b83|鲑鱼
-清蒸鳕鱼|Steamed cod|たらの蒸し物|fish|world|90g||b84|鳕鱼排
-熟金枪鱼|Cooked tuna|加熱したまぐろ|fish|world|80g||b85|吞拿鱼 鲔鱼
-水煮虾仁|Boiled shrimp|ゆでむきえび|fish|world|80g||b86|虾肉
-熟青口贝|Cooked mussels|ムール貝の蒸し物|fish|world|80g||b87|贻贝
-嫩豆腐|Silken tofu|絹ごし豆腐|bean|world|100g||b88|水豆腐
-豆腐皮|Tofu skin|湯葉|bean|cn|50g||b89|千张
-毛豆|Edamame|枝豆|bean|world|70g|gas|b90|青大豆
-熟黄豆|Cooked soybeans|ゆで大豆|bean|world|50g|gas|b91|大豆
-熟红腰豆|Cooked kidney beans|赤いんげん豆の煮物|bean|world|60g|gas|b92|芸豆
-熟鹰嘴豆|Cooked chickpeas|ゆでひよこ豆|bean|world|60g|gas|b93|鸡心豆
-核桃仁|Walnuts|くるみ|bean|world|15g||b94|核桃
-巴旦木|Almonds|アーモンド|bean|world|15g||b95|扁桃仁
-腰果|Cashews|カシューナッツ|bean|world|15g||b96|
-花生米|Peanuts|落花生|bean|world|15g||b97|花生仁
-南瓜籽|Pumpkin seeds|かぼちゃの種|bean|world|15g||b98|瓜子仁
-蜂蜜|Honey|はちみつ|sweet|world|10g|sugar|b99|纯蜂蜜
-奶酪|Cheese|チーズ|snack|world|20g|salt dairy|b100|芝士 起司
+715c1190c24cdf|南瓜小米粥|Millet porridge with pumpkin|かぼちゃと粟のお粥|grain|cn|200g||b01|小米南瓜粥 黄金粥 pumpkin congee
+8051fcbe087643|小米粥|Millet porridge|粟粥|grain|cn|200g||b02|黄小米 米粥
+581da6ad4c5181|白粥|Rice congee|白がゆ|grain|cn|200g||b03|大米粥 稀饭 白米粥 おかゆ
+d3bd15f65ffd4a|燕麦粥|Oatmeal|オートミール粥|grain|world|180g|gas|b04|燕麦片 麦片 porridge oats
+57fed0bd9e977c|黑米粥|Black rice porridge|黒米粥|grain|cn|180g|gas|b05|紫米粥
+06a708d78fa6d7|鸡丝粥|Chicken congee|鶏粥|grain|cn|220g||b06|鸡肉粥
+04f088308e37d9|皮蛋瘦肉粥|Century egg and pork congee|ピータンと豚肉のお粥|grain|gd|220g|salt|b07|广东粥
+b18a34fbdf818b|白米饭|Steamed rice|白ご飯|grain|world|150g||b08|大米 白饭 米饭 rice ごはん
+3180d0c3d5e446|糙米饭|Brown rice|玄米ご飯|grain|world|140g|gas|b09|糙米
+14b014de85449a|杂粮饭|Multigrain rice|雑穀ご飯|grain|world|150g|gas|b10|五谷饭 粗粮
+da85ac2d14d5c2|豌豆饭|Rice with peas|豆ご飯|grain|world|150g|gas|b11|青豆饭
+a3bec06b92498d|白馒头|Steamed wheat bun|中華蒸しパン|grain|cn|80g||b12|馍 白面馒头
+d2283ad932b89e|全麦面包|Wholemeal bread|全粒粉パン|grain|world|60g|gas|b13|全麦吐司 toast
+1910f02b8f53ff|白吐司|White bread|食パン|grain|world|60g||b14|白面包 白土司
+0bec450527641b|原味贝果|Plain bagel|プレーンベーグル|grain|world|80g||b15|百吉饼
+59897c03d544db|清汤面|Noodles in clear broth|あっさり汁そば|grain|cn|220g||b16|阳春面 挂面 面条
+af9345547b4e40|水煮玉米|Boiled sweet corn|ゆでとうもろこし|grain|world|100g|gas|b17|玉蜀黍 玉米棒
+35f570025998ed|蒸红薯|Steamed sweet potato|蒸しさつまいも|grain|world|100g|gas|b18|番薯 红苕 地瓜
+aaefa0be589012|蒸紫薯|Steamed purple sweet potato|蒸し紫芋|grain|world|100g|gas|b19|紫番薯
+36bb2955a56394|蒸南瓜|Steamed pumpkin|蒸しかぼちゃ|veg|world|120g||b20|金瓜
+6e090038d2e3a0|水煮土豆|Boiled potatoes|ゆでじゃがいも|grain|world|130g||b21|洋芋 马铃薯
+107ad59b9cbd1b|蒸山药|Steamed Chinese yam|蒸し長芋|grain|cn|100g||b22|淮山 铁棍山药
+f1aa1f91f76ffd|蒸芋头|Steamed taro|蒸し里芋|grain|world|100g||b23|芋艿
+88a0a54654183e|红豆汤|Sweet adzuki bean soup|小豆のぜんざい|sweet|cn|150ml|sugar gas|b24|红豆沙
+d931d336561add|银耳莲子羹|Snow fungus and lotus seed soup|白きくらげと蓮の実の甘いスープ|sweet|cn|150ml|sugar|b25|银耳汤
+dbf9f9c94fc90b|香蕉|Banana|バナナ|fruit|world|100g||b26|芭蕉
+50537dab76505d|苹果|Apple|りんご|fruit|world|120g|gas|b27|リンゴ 富士
+c57f05e1df44ea|雪梨|Asian pear|梨|fruit|world|120g|gas|b28|鸭梨 梨子
+c8d3209aaa4aaf|橙子|Orange|オレンジ|fruit|world|120g|acid|b29|脐橙 甜橙
+bfe102d0b12224|西柚|Grapefruit|グレープフルーツ|fruit|world|100g|acid|b30|葡萄柚
+6743bd96fb2dc0|猕猴桃|Kiwifruit|キウイ|fruit|world|80g|acid|b31|奇异果
+c76f6a79f6dbcf|草莓|Strawberries|いちご|fruit|world|100g|acid|b32|士多啤梨
+d23250b7c80a03|蓝莓|Blueberries|ブルーベリー|fruit|world|80g||b33|越橘
+ae86f9a1daef05|葡萄|Grapes|ぶどう|fruit|world|100g||b34|提子
+3e3f03caa0435a|西瓜|Watermelon|すいか|fruit|world|150g||b35|スイカ
+e8205f1a2e89c1|哈密瓜|Cantaloupe|赤肉メロン|fruit|world|120g||b36|甜瓜
+b8246e4fd8938a|芒果|Mango|マンゴー|fruit|world|100g||b37|芒果肉
+1e93a661562a89|菠萝|Pineapple|パイナップル|fruit|world|100g|acid|b38|凤梨
+6c4d7161654bd6|火龙果|Dragon fruit|ドラゴンフルーツ|fruit|world|100g||b39|pitaya
+9f1aa4ba71d8a1|樱桃|Cherries|さくらんぼ|fruit|world|80g||b40|车厘子
+41ecfe1ee941b2|柿子|Persimmon|柿|fruit|world|100g||b41|甜柿
+93a9948ff5d876|水蜜桃|Peach|桃|fruit|world|120g|gas|b42|桃子
+29913aea852fb1|李子|Plum|すもも|fruit|world|80g|acid|b43|布林
+64e861c0b886f0|石榴|Pomegranate|ざくろ|fruit|world|80g|acid|b44|安石榴
+726cedae44b016|木瓜|Papaya|パパイヤ|fruit|world|120g||b45|番木瓜
+09f00a522e023e|牛油果|Avocado|アボカド|fruit|world|50g||b46|鳄梨
+517ee6dc6a29de|荔枝|Lychee|ライチ|fruit|world|80g||b47|荔枝肉
+8ab03abc97001d|红枣|Dried jujubes|干しなつめ|fruit|cn|20g||b48|大枣 干枣
+b597151f9e9cb7|葡萄干|Raisins|レーズン|fruit|world|20g||b49|提子干
+1e7901bbeae8fb|无花果|Fig|いちじく|fruit|world|80g||b50|
+1fdb83f31be268|西兰花|Broccoli|ブロッコリー|veg|world|100g|gas|b51|绿花椰菜
+467c55eef5229d|花菜|Cauliflower|カリフラワー|veg|world|100g|gas|b52|菜花 花椰菜
+2babb323b7140a|菠菜|Spinach|ほうれん草|veg|world|100g||b53|
+be4d0775b3233e|小白菜|Bok choy|チンゲン菜|veg|cn|100g||b54|油菜 上海青 青菜
+ad3ce8a1dbe0c0|大白菜|Napa cabbage|白菜|veg|cn|120g|gas|b55|娃娃菜
+4e88d1c4336b4a|卷心菜|Cabbage|キャベツ|veg|world|100g|gas|b56|包菜 圆白菜 甘蓝
+9a5267bf4b3a8a|生菜|Lettuce|レタス|veg|world|80g||b57|
+c1755c51d3a239|芹菜|Celery|セロリ|veg|world|80g||b58|西芹
+46c20ccccc5ae7|芦笋|Asparagus|アスパラガス|veg|world|80g||b59|
+245fd5e0da6f29|熟四季豆|Cooked green beans|さやいんげんの煮物|veg|world|100g|gas|b60|豆角
+3d6229ff65c65d|豌豆|Peas|グリーンピース|veg|world|60g|gas|b61|青豆
+e1337e15ca73d2|黄瓜|Cucumber|きゅうり|veg|world|100g||b62|青瓜
+e9666eb42587ba|西葫芦|Zucchini|ズッキーニ|veg|world|120g||b63|角瓜
+8ac7c1f48e3134|茄子|Eggplant|なす|veg|world|100g||b64|aubergine
+516f6a50c4a8e3|番茄|Tomato|トマト|veg|world|100g|acid|b65|西红柿
+dd1a68cb2c35fb|胡萝卜|Carrot|にんじん|veg|world|100g||b66|红萝卜
+e343a434416e33|白萝卜|Daikon radish|大根|veg|world|100g||b67|
+74a93f5f0f9518|莲藕|Lotus root|れんこん|veg|cn|80g||b68|藕片
+2d7fe74d093b59|香菇|Shiitake mushroom|しいたけ|veg|world|70g||b69|冬菇
+deb9acd8cdce75|木耳|Wood ear mushroom|きくらげ|veg|cn|50g||b70|黑木耳
+edc855182ce2f9|洋葱|Onion|玉ねぎ|veg|world|40g|gas|b71|圆葱
+2053d8521c937d|大蒜|Garlic|にんにく|veg|world|5g|gas|b72|蒜头
+bb00f7cf068079|甜椒|Bell peppers|パプリカ|veg|world|80g||b73|彩椒 灯笼椒
+9c099c4bc2806e|秋葵|Okra|オクラ|veg|world|80g||b74|
+3d03091e423547|海带|Kelp|昆布|veg|world|30g||b75|海藻
+55a098283c4984|水煮蛋|Boiled egg|ゆで卵|meat|world|50g||b76|鸡蛋 白煮蛋 boiled eggs
+446a3148f2c4ba|煎蛋|Fried egg|目玉焼き|meat|world|50g|fried|b77|荷包蛋
+51f14137547888|鸡胸肉|Cooked chicken breast|鶏むね肉|meat|world|90g||b78|鸡肉
+18f33c9447d9bb|原味烤鸡腿|Plain roast chicken leg|薄味のローストチキンレッグ|meat|world|90g|oily|b79|
+bb53090ec0a38f|瘦牛肉|Lean beef|牛赤身肉|meat|world|80g||b80|牛肉片
+645528e904d832|瘦猪肉|Lean pork|豚赤身肉|meat|world|80g||b81|里脊肉
+892cd95dfa18c3|羊排|Lamb chops|ラムチョップ|meat|world|80g|oily|b82|羊肉
+d06f1b639c4e0d|煎三文鱼|Pan-seared salmon|鮭のソテー|fish|world|90g||b83|鲑鱼
+06b54be126b174|清蒸鳕鱼|Steamed cod|たらの蒸し物|fish|world|90g||b84|鳕鱼排
+013f2e1e906dbc|熟金枪鱼|Cooked tuna|加熱したまぐろ|fish|world|80g||b85|吞拿鱼 鲔鱼
+187379ea5af7fa|水煮虾仁|Boiled shrimp|ゆでむきえび|fish|world|80g||b86|虾肉
+345c57409b4d67|熟青口贝|Cooked mussels|ムール貝の蒸し物|fish|world|80g||b87|贻贝
+92ae187c1daf69|嫩豆腐|Silken tofu|絹ごし豆腐|bean|world|100g||b88|水豆腐
+360f6567527343|豆腐皮|Tofu skin|湯葉|bean|cn|50g||b89|千张
+a620962e36d0ec|毛豆|Edamame|枝豆|bean|world|70g|gas|b90|青大豆
+b51f3c38aea04b|熟黄豆|Cooked soybeans|ゆで大豆|bean|world|50g|gas|b91|大豆
+3ee4ab603022f8|熟红腰豆|Cooked kidney beans|赤いんげん豆の煮物|bean|world|60g|gas|b92|芸豆
+c58d91323914df|熟鹰嘴豆|Cooked chickpeas|ゆでひよこ豆|bean|world|60g|gas|b93|鸡心豆
+007317471a1466|核桃仁|Walnuts|くるみ|bean|world|15g||b94|核桃
+3dd9ecbfa029bf|巴旦木|Almonds|アーモンド|bean|world|15g||b95|扁桃仁
+29ffcbc62ecbe3|腰果|Cashews|カシューナッツ|bean|world|15g||b96|
+c3b6f141295b88|花生米|Peanuts|落花生|bean|world|15g||b97|花生仁
+569ab93bc96985|南瓜籽|Pumpkin seeds|かぼちゃの種|bean|world|15g||b98|瓜子仁
+7b026c56a42424|蜂蜜|Honey|はちみつ|sweet|world|10g|sugar|b99|纯蜂蜜
+04081d3010bade|奶酪|Cheese|チーズ|snack|world|20g|salt dairy|b100|芝士 起司

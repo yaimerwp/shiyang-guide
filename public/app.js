@@ -1,7 +1,8 @@
 import { areas, categories, drinkTypes, shelves, snackShelves, china, foreign, flags, frequencies, modes, levels, guide, normalize, enrich, categoryCounts, passesFilters, rank, diversify } from './model.js'
 import { labels, langs, translate } from './i18n.js'
 import { sources, reading, tips, packageGuide } from './guide.js'
-import { recipes, pantry, portions } from './recipes.js'
+import { recipes, pantry, portions, shoppingList } from './recipes.js'
+import { initial, meals, readRecords, commit, parseBackup, storageKey } from './records.js'
 import { isoDate, moveMonth, monthGrid } from './calendar.js'
 
 const $ = selector => document.querySelector(selector)
@@ -15,16 +16,9 @@ function shift(date, offset) {
   return localDay(d)
 }
 const monday = day => shift(day,-((new Date(day+'T12:00').getDay()+6)%7))
-const meals = ['breakfast','lunch','dinner','extra']
 const icons = ['sunrise','sun','sunset','coffee']
-const daily = ['07:00 morning','08:00 breakfast','12:00 lunch','15:30 extra','18:30 dinner','22:30 bed'].map(v=>{
-  const [time,key] = v.split(' ')
-  return {time,key}
-})
-const pref = {locale:0, favorites:[], blocked:[], planner:{}, events:daily, mode:'general', cooking:{}}
-try {
-  Object.assign(pref, JSON.parse(localStorage.getItem('shiyang-v1') || '{}'))
-} catch { /* 隐私模式下仍可查询。 */ }
+let pref=initial(), storageError=false
+try {pref=readRecords()} catch {storageError=true}
 const t = key => translate(pref.locale,key)
 const tr = str => str.split('|')[pref.locale]
 const nameOf = r => r.name[pref.locale]
@@ -46,18 +40,73 @@ function reveal(el,from,duration=200) {
   if(!el || reducedMotion.matches) return
   el.animate([from,{transform:'none',opacity:1}],{duration,easing:'cubic-bezier(.2,.75,.22,1)'})
 }
-function announce(message) {
-  $('#toast').textContent = message
-  $('#toast').classList.add('visible')
+let undoAction, backupPreview, readOnly=false, loading=true, loadFailed=false
+function announce(message,undo=null) {
+  const toast=$('#toast')
+  toast.textContent=message
+  undoAction=undo
+  if(undo) toast.insertAdjacentHTML('beforeend',`<button data-act="undo">${t('undo')}</button>`)
+  toast.classList.add('visible')
   clearTimeout(toastTimer)
-  toastTimer=setTimeout(()=>$('#toast').classList.remove('visible'),2300)
+  toastTimer=setTimeout(()=>{
+    toast.classList.remove('visible')
+    toast.replaceChildren()
+    undoAction=null
+  },undo?8500:3400)
 }
-function persist() {
-  try { localStorage.setItem('shiyang-v1', JSON.stringify(pref)) }
-  catch { announce(t('storageFail')) }
+function warn(message){
+  if(!modal.open) return announce(message)
+  let alert=modal.querySelector('.save-error')
+  if(!alert){
+    modal.querySelector('.modal-heading').insertAdjacentHTML('afterend','<p class="save-error" role="alert"></p>')
+    alert=modal.querySelector('.save-error')
+  }
+  alert.textContent=message
+  modal.scrollTop=0
 }
-async function api(path,body) {
-  const res=await fetch('/api/'+path,{cache:'no-store', ...(body?{method:'POST',headers:{'Content-Type':'application/json','X-Shiyang':'1'},body:JSON.stringify(body)}:{})})
+async function persist(edit,restore=false){
+  if(readOnly) throw Error('offline')
+  const next=structuredClone(pref)
+  edit(next)
+  try {pref=await commit(pref,next,restore)}
+  catch(err){throw Error(err.message==='recordConflict'?'recordConflict':'storageFail')}
+}
+function summary(data){
+  const values={favorites:data.favorites.length,excluded:data.blocked.length,meal:Object.values(data.planner).flatMap(Object.values).filter(m=>m.ids.length).length,routine:data.events.length,book:Object.values(data.cooking).filter(steps=>steps.length).length,shopping:Object.values(data.checked).flat().length}
+  return `<div class="record-summary">${Object.entries(values).map(([key,n])=>`<div class="pair">${t(key)}<b>${n}</b></div>`).join('')}</div>`
+}
+function backupDialog(){
+  backupPreview=null
+  show(t('backup'),`<div class="stack"><p class="muted">${t('backupWarning')}</p>${summary(pref)}
+    <button class="subtle" data-act="export">${icon('download')}${t('exportFile')}</button>
+    <label>${t('importFile')}<input type="file" id="import" accept=".json,application/json"></label>
+    <section id="preview" class="stack" aria-live="polite"></section></div>`,'sheet')
+}
+async function previewBackup(input){
+  backupPreview=null
+  const preview=$('#preview'), file=input.files[0]
+  preview.replaceChildren()
+  if(!file) return
+  try{
+    if(file.size>10*1024*1024) throw Error()
+    const data=parseBackup(await file.text())
+    if(!input.isConnected || input.files[0]!==file) return
+    backupPreview=data
+    preview.innerHTML=summary(data)+`<p>${t('replaceWarning')}</p><button class="primary" data-act="restore">${t('restore')}</button>`
+  }catch{preview.textContent=t('invalidRecord')}
+}
+function exportFile(){
+  let data
+  try{data=readRecords()}catch{throw Error('storageFail')}
+  const file=JSON.stringify({format:'shiyang-backup',version:1,data},null,2)
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([file],{type:'application/json'}))
+  a.download='shiyang-'+localDay()+'.json'
+  a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+async function api(path,body,signal) {
+  const res=await fetch('/api/'+path,{cache:'no-store',signal, ...(body?{method:'POST',headers:{'Content-Type':'application/json','X-Shiyang':'1'},body:JSON.stringify(body)}:{})})
   if(!res.ok) throw Object.assign(Error(path),{status:res.status})
   return res.json()
 }
@@ -67,21 +116,40 @@ function indexData() {
   all = raw.map(row=>enrich(row,session.changes)).sort((a,b)=>order(a)-order(b))
   rows = all.filter(row=>!row.hidden)
 }
-async function init() {
-  try {
+const isPublic=document.documentElement.hasAttribute('data-static')
+async function init(){
+  loading=true
+  loadFailed=false
+  const early=$('#early-query')
+  if(early){
+    const focus=early===document.activeElement
+    filters.q=early.value
+    render()
+    if(focus) $('#query').focus({preventScroll:true})
+  }else updateList()
+  try{
     const [catalog,status]=await Promise.all([
-      fetch('/foods.json').then(r=>r.json()),
-      document.documentElement.hasAttribute('data-static')?null:api('status')
+      fetch('/foods.json').then(r=>{if(!r.ok) throw Error(); return r.json()}),
+      isPublic?null:api('status',null,AbortSignal.timeout(4000)).catch(()=>null)
     ])
     raw=catalog.rows
     version=catalog.version
     backend=!!status?.changes
-    session=status || {}
+    readOnly=!isPublic && !backend
+    session=backend?status:{}
     indexData()
-    render()
-  } catch {
-    main.innerHTML=`<section class="empty">${t('failed')}<button class="primary" data-act="retry">${t('retry')}</button></section>`
+    loading=false
+    header()
+    updateCounts()
+    updateList()
+    if($('#filters')) previewFilters($('#filters'))
+    openLink()
+  }catch{
+    loading=false
+    loadFailed=true
+    updateList()
   }
+  if(storageError) warn(t('storageFail'))
 }
 function header() {
   document.documentElement.lang=langs[pref.locale]
@@ -98,7 +166,7 @@ function header() {
         ${menu==='user'?`<div class="dropdown">
           <strong>${t(session.admin?'adminRole':'guest')}</strong>
           <button class="menu-language" data-act="lang">${icon('globe')}${t('language')}<span>${labels[pref.locale]}</span>${icon('chevron-right',16)}</button>
-          ${item('filter','profile','sliders-horizontal')+item('excluded','excluded','circle-minus')+item('source','source','info')}
+          ${item('filter','profile','sliders-horizontal')+item('excluded','excluded','circle-minus')+item('backup','backup','download')+item('source','source','info')}
           ${backend?(session.admin?item('nav','admin','settings')+item('logout','logout','log-out'):item('login','login','lock-keyhole')):''}
         </div>`:''}
       </div>
@@ -108,6 +176,7 @@ function header() {
   $('#top').setAttribute('aria-label',t('top'))
 }
 function updateCounts() {
+  if(loading || loadFailed) return
   const counts=categoryCounts(rows,Object.keys(sidebar),pref.favorites,savedOnly,filters.except)
   for(const el of main.querySelectorAll('aside [data-count]')) el.textContent=counts[el.dataset.count]
 }
@@ -132,6 +201,7 @@ function render() {
       <button class="primary">${t('search')}</button>
     </form>
     <div class="controls"></div>
+    <div class="load-state" role="status"></div>
     <div class="cards"></div>
     <footer></footer>
   </div>`
@@ -201,8 +271,20 @@ function filteredRows(criteria,mode) {
   }
   return buckets
 }
-function updateList() {
+function updateList(preserve=false) {
   observer?.disconnect()
+  const grid=$('.cards')
+  if(!grid) return
+  grid.setAttribute('aria-busy',loading)
+  const status=$('.load-state')
+  status.innerHTML=loading?`<span class="sr-only">${t('loading')}</span>`:loadFailed||readOnly?
+    `<div class="notice">${t(loadFailed?'failed':'offline')}<button class="link" data-act="retry">${t('retry')}</button></div>`:''
+  if(loading || loadFailed){
+    if(loading && grid.querySelector('.placeholder')) return
+    $('footer').replaceChildren()
+    grid.innerHTML=loading?`<article aria-hidden="true" class="placeholder"><div class="shot"></div><div class="caption"><i></i><i></i><i></i></div></article>`.repeat(12):''
+    return
+  }
   const groups=filteredRows(filters,pref.mode)
   // 选中零食或饮品时先混排常见商品和餐饮，避免货架食品沉到列表尾部。
   if(!filters.q && ['snack','drinks','milk'].includes(filters.cat)){
@@ -212,8 +294,10 @@ function updateList() {
     groups[0]=first.flatMap((r,i)=>[r,...rest.slice(i,i+1)]).concat(rest.slice(first.length))
   }
   result=groups.flatMap(diversify)
+  const limit=preserve?Math.max(loaded,28):28
   loaded=0
-  $('.cards').innerHTML=''
+  grid.querySelectorAll(':scope > :not([data-food])').forEach(el=>el.remove())
+  const old=new Map([...grid.children].map(el=>[el.dataset.food,el]))
   if(!result.length){
     const noFav=savedOnly && !rows.some(r=>pref.favorites.includes(r.id))
     $('.cards').innerHTML=`<div class="empty">${icon(noFav?'heart':'search',38)}<h2>${t(noFav?'noFav':'empty')}</h2><button class="primary" data-act="${noFav?'home':'clear'}">${t(noFav?'home':'clear')}</button></div>`
@@ -222,8 +306,7 @@ function updateList() {
   observer=new IntersectionObserver(entries=>{
     if(entries[0].isIntersecting && loaded<result.length) appendCards()
   },{rootMargin:'280px'})
-  appendCards()
-  reveal($('.cards'),{opacity:.55,transform:'translateY(5px)'},175)
+  appendCards(old,limit)
 }
 function badge(g) {
   return `<span class="badge ${g.level}">${icon({regular:'circle-check',moderate:'circle-minus',limit:'circle-alert',avoid:'circle-x'}[g.level],15)}${t(g.level+(g.drink?'D':''))}</span>`
@@ -233,33 +316,104 @@ function heart(row) {
   const liked=pref.favorites.includes(row.id)
   return `<button class="heart ${liked?'liked':''}" data-act="heart" aria-pressed="${liked}" aria-label="${t(liked?'delFav':'addFav')} ${safe(nameOf(row))}" data-id="${row.id}">${icon('heart',19)}</button>`
 }
-function card(row) {
-  const g=info(row)
-  const cook=recipes[row.name[0]]?`<button class="cook-shortcut" data-act="cook" data-id="${row.id}" aria-label="${t('recipeLink')} · ${safe(nameOf(row))}">${icon('chef-hat',16)}${t('cookNow')}</button>`:''
-  return `<article><button class="detail" data-act="detail" data-id="${row.id}">
-    <div class="shot"><img loading="lazy" src="/photos/${row.photo}.webp" alt="" width="295" height="192">${row.shelf?`<span class="pack-label">${icon('basket',14)}${t(row.shelf)}</span>`:''}</div>
-    <div class="caption"><div class="pair"><h3>${safe(nameOf(row))}</h3>${badge(g)}</div>
-    <div class="meta">${icon('clock',15)}${t(g.freq)}<i></i>${portion(g)}${pref.locale===0?' / 次':''}</div></div></button>${cook}${heart(row)}</article>`
+function hint(row,g){
+  if(g.excluded) return t('personalBlock')
+  if(g.triggers.length) return t('possible')+' · '+g.triggers.map(t).join('、')
+  if(row.shelf) return tr('核对包装上的|Check the label for |表示で確認 · ')+t(packageGuide(row)[0])
+  if(row.cat==='grain' && !row.tags.length) return tr('搭配蔬菜和蛋白质食物|Pair with vegetables and protein|野菜とたんぱく質を添えて')
+  if(row.cat==='boba') return tr('点小杯，少加糖浆和珍珠|Try a small cup with less syrup and tapioca.|小さめでシロップとタピオカは控えめに。')
+  const line=tr(tips(row,g,pref.mode)[0]).split(/[。.]/)[0]
+  return pref.locale===0?line:line+(pref.locale===1?'.':'。')
 }
-function appendCards() {
+function photo(row,lazy=true){
+  return `<img ${lazy?'loading="lazy"':''} decoding="async" data-cat="${row.cat}" src="/photos/${row.photo}.webp" alt="">`
+}
+document.addEventListener('error',e=>{
+  const img=e.target
+  if(!img.dataset?.cat) return
+  const box=document.createElement('span')
+  box.className='no-photo'
+  box.innerHTML=icon('utensils',22)+t(img.dataset.cat)
+  img.replaceWith(box)
+},true)
+function card(row){
+  const g=info(row)
+  const cook=recipes[row.id]?`<button class="cook-shortcut" data-act="cook" data-id="${row.id}" aria-label="${t('recipeLink')} · ${safe(nameOf(row))}">${icon('chef-hat',16)}${t('cookNow')}</button>`:''
+  const sample=g.portion?`${t('sample')} · ${t(g.freq)} · ${portion(g)}`:t('none')
+  return `<article data-food="${row.id}"><button class="detail" data-act="detail" data-id="${row.id}">
+    <div class="shot">${photo(row)}${row.shelf?`<span class="pack-label">${t('similar')}</span>`:''}</div>
+    <div class="caption"><div class="pair"><h3>${safe(nameOf(row))}</h3></div>
+      <div class="tip ${g.level}"><i aria-label="${t(g.level+(g.drink?'D':''))}" role="img"></i>${safe(hint(row,g))}</div>
+      <div class="meta">${sample}</div></div></button>${cook}${heart(row)}</article>`
+}
+function cardState(row){
+  return [pref.locale,pref.mode,pref.blocked.includes(row.id),pref.favorites.includes(row.id),row.level,row.freq,row.amount].join()
+}
+function appendCards(old=null,limit=28){
   const more=$('[data-act="more"]')
   observer.unobserve(more)
-  const part=result.slice(loaded,loaded+28)
-  $('.cards').insertAdjacentHTML('beforeend',part.map(card).join(''))
-  loaded+=part.length
+  const grid=$('.cards'), part=result.slice(loaded,loaded+limit)
+  // 保留仍然命中的卡片、已解码的图片和焦点，只给新结果做入场。
+  const wanted=new Set(part.map(r=>r.id))
+  if(old && result.length) for(const [id,el] of old) if(!wanted.has(id)) el.remove()
+  for(const row of part){
+    let el=old?.get(row.id)
+    const key=cardState(row)
+    if(!el || el.dataset.state!==key){
+      const template=document.createElement('template')
+      template.innerHTML=card(row)
+      const next=template.content.firstElementChild
+      next.dataset.state=key
+      if(el) el.replaceWith(next)
+      el=next
+    }
+    if(grid.children[loaded]!==el) grid.insertBefore(el,grid.children[loaded]||null)
+    if(old?.size && !old.has(row.id)) reveal(el,{opacity:.75,transform:'translateY(4px)'},160)
+    loaded++
+  }
+  if(old){
+    for(const img of [...grid.querySelectorAll('.shot img')].slice(0,12)){
+      if(img.getBoundingClientRect().top>=innerHeight) break
+      img.fetchPriority='high'
+      img.loading='eager'
+    }
+  }
   more.hidden=loaded>=result.length
   if(!more.hidden) observer.observe(more)
 }
+// 地址只携带公开条目 ID，搜索、筛选和个人记录留在浏览器里。
+function foodLink(id){
+  return location.origin+location.pathname+'#food='+id
+}
+function openLink(){
+  const id=location.hash.match(/^#food=([0-9a-f]{14})$/)?.[1]
+  if(!id) return
+  const row=rows.find(r=>r.id===id)
+  if(row) detail(row)
+  else {
+    history.replaceState(null,'',location.pathname)
+    announce(t('unavailable'))
+  }
+}
+window.addEventListener('popstate',()=>{
+  if(loading) return
+  if(location.hash.startsWith('#food=')) openLink()
+  else if(modal.open) close()
+})
 function close() {
   if(modal.open) modal.close()
   document.body.classList.remove('dialog-open')
 }
 function show(title,content,kind='') {
   const swap=modal.open
-  if(!swap) dialogRestore=document.activeElement
+  if(!swap) dialogRestore=lastTrigger?.isConnected?lastTrigger:document.activeElement
   modal.className=kind
   modal.innerHTML=`<div class="modal-heading"><h2 id="modalTitle">${safe(title)}</h2><button class="square" data-act="close" aria-label="${t('close')}">${icon('x')}</button></div>${content}`
   document.body.classList.add('dialog-open')
+  if(readOnly){
+    for(const button of modal.querySelectorAll('[data-act="heart"],[data-act="plan"],[data-act="block"],[data-act="step"],[data-act="restartSteps"]')) button.disabled=true
+    if(kind.includes('food-dialog')) modal.querySelector('.modal-heading').insertAdjacentHTML('afterend',`<p class="notice">${t('offline')}</p>`)
+  }
   if(!modal.open) modal.showModal()
   else modal.querySelector('[data-act="close"]').focus({preventScroll:true})
   modal.scrollTop=0
@@ -270,7 +424,14 @@ function show(title,content,kind='') {
 modal.addEventListener('close',()=>{
   if(modal.open) return
   document.body.classList.remove('dialog-open')
-  dialogRestore?.focus({preventScroll:true})
+  if(location.hash.startsWith('#food=')){
+    if(history.state?.fromList) history.back()
+    else history.replaceState(null,'',location.pathname)
+  }
+  const target=dialogRestore?.isConnected?dialogRestore:dialogRestore?.dataset.act?main.querySelector(`[data-act="${dialogRestore.dataset.act}"][data-id="${dialogRestore.dataset.id||''}"]`)||main.querySelector(`[data-act="${dialogRestore.dataset.act}"]`):null
+  target?.focus({preventScroll:true})
+  draft=null
+  if(syncPending && !working) syncRecords()
 })
 modal.addEventListener('click',e=>{
   const rect=modal.getBoundingClientRect()
@@ -314,41 +475,65 @@ function filterDialog() {
     </form>`,'filter-dialog')
   previewFilters($('#filters'))
 }
-function calculator(g,row) {
+function calculator(g,row){
   const nutrients=['sugars','sodium','caffeine','carbs','protein','fat','energy']
   const focus=row.shelf?packageGuide(row)[0]:'sugars'
+  const bases=['g','ml','serving'].map(key=>`<option value="${key}" ${key===g.unit?'selected':''}>${key==='serving'?t(key):t('per100')+' '+key}</option>`).join('')
   return `<section class="calculator" aria-label="${t('labelCalc')}">
-    <div class="pair"><h3>${t('calcTitle')}</h3><output aria-live="polite">${t('total')} —</output></div>
-    <div class="calc-fields ${row.shelf?'pack-fields':''}">
+    <div class="pair"><h3>${t('calcTitle')}</h3><output aria-live="polite">${t('total')} · ${t('unknown')}</output></div>
+    <div class="calc-fields pack-fields">
       <label>${t('nutrient')}${select('nutrient',options(nutrients,focus))}</label>
-      ${row.shelf?`<label>${t('labelBase')}<span class="number"><input type="number" id="basis" inputmode="decimal" min="0.01" max="10000" step="any" value="100"><span>${g.unit}</span></span></label>`:''}
-      <label>${row.shelf?t('perLabel'):t('per100')+' '+g.unit}<span class="number"><input type="number" inputmode="decimal" min="0" max="100000" step="any" id="per" placeholder="—"><span id="unit">${['caffeine','sodium'].includes(focus)?'mg':'g'}</span></span></label>
-      <label>${t(row.shelf?'packSize':'volume')}<span class="number"><input type="number" inputmode="decimal" min="0.01" max="10000" step="any" value="${g.portion}" id="size"><span>${g.unit}</span></span></label>
+      <label>${t('labelBase')}${select('base',bases)}</label>
+      <label hidden id="serving-size">${t('servingSize')}<span class="number"><input type="number" id="basis" inputmode="decimal" min="0.01" max="10000" step="any">${select('servingUnit',options(['g','ml'],g.unit))}</span></label>
+      <label hidden id="energy-unit">${t('energyUnit')}${select('energyUnit',options(['kcal','kJ'],'kcal'))}</label>
+      <label>${t('perLabel')}<span class="number"><input type="number" inputmode="decimal" min="0" max="100000" step="any" id="per" placeholder="${t('unknown')}"><span id="unit">${['caffeine','sodium'].includes(focus)?'mg':'g'}</span></span></label>
+      <label>${t('packSize')}<span class="number"><input type="number" inputmode="decimal" min="0.01" max="10000" step="any" value="${g.portion}" id="size"><span id="size-unit">${g.unit}</span></span></label>
     </div></section>`
 }
-function calculate() {
+function calculate(target){
   const nutrient=$('[name="nutrient"]').value
-  const unit={energy:'kcal',sodium:'mg',caffeine:'mg'}[nutrient]||'g'
+  const energy=nutrient==='energy'
+  const unit=energy?$('[name="energyUnit"]').value:['sodium','caffeine'].includes(nutrient)?'mg':'g'
+  const base=$('[name="base"]').value, serving=base==='serving'
+  const measure=serving?$('[name="servingUnit"]').value:base
+  const n=$('#per'), size=$('#size'), basis=$('#basis')
+  // 换计量基准时不猜密度，也不把上一项的碳水数值当糖。
+  if(['nutrient','base','energyUnit'].includes(target.name)) n.value=''
+  if($('#size-unit').textContent!==measure) size.value=''
+  $('#serving-size').hidden=!serving
+  $('#energy-unit').hidden=!energy
+  $('#size-unit').textContent=measure
   $('#unit').textContent=unit
-  const n=$('#per'), s=$('#size'), basis=$('#basis')
-  const valid=[n,s,basis].every(el=>!el || el.value && el.validity.valid)
-  const sum=valid?n.valueAsNumber*s.valueAsNumber/(basis?.valueAsNumber??100):null
-  $('.calculator output').textContent=t('total')+' '+(valid?(sum>0 && sum<.01?'<0.01':Number(sum.toFixed(2)))+' '+unit:'—')
+  const valid=[n,size,...(serving?[basis]:[])].every(el=>el.value && el.validity.valid)
+  const sum=n.valueAsNumber*size.valueAsNumber/(serving?basis.valueAsNumber:100)
+  const format=v=>v>0 && v<.01?'<0.01':Number(v.toFixed(2))
+  let result=t('unknown')
+  if(valid){
+    result=format(sum)+' '+unit
+    if(energy) result+=' · '+(unit==='kJ'?format(sum/4.184)+' kcal':format(sum*4.184)+' kJ')
+  }
+  $('.calculator output').textContent=t('total')+' · '+result
 }
 function detail(row) {
+  if(!row.hidden && location.hash!=='#food='+row.id){
+    if(location.hash.startsWith('#food=')) history.replaceState(history.state,'',foodLink(row.id))
+    else history.pushState({fromList:true},'',foodLink(row.id))
+  }
   const g=info(row)
-  const recipe=recipes[row.name[0]]
+  const recipe=recipes[row.id]
   const currentMonday=monday(localDay())
   const frequent=Object.entries(pref.planner).filter(([date])=>date>=currentMonday&&date<=shift(currentMonday,6)).flatMap(([,day])=>Object.values(day)).filter(m=>m.ids?.includes(row.id)).length
   const suggested=diversify(rows.filter(r=>r.id!==row.id && r.photo!==row.photo && (g.drink?drinkTypes.includes(r.cat):r.cat===row.cat) && info(r).level==='regular' && !filters.except.some(f=>r.tags.includes(f)))).slice(0,3)
   show(nameOf(row),`<div class="food-body">
     <div class="food-cover">
-      <div class="local-photo"><img src="/photos/${row.photo}.webp" alt="${t('illustration')}">${heart(row)}<small>${t('illustration')}</small></div>
+      <div class="local-photo">${photo(row,false)}${heart(row)}<small>${t('illustration')}</small></div>
       ${recipe?`<button class="open-recipe" data-act="cook" data-id="${row.id}">${icon('chef-hat')}${t('recipeLink')}<span>${recipe[0]} ${t('cookTime')}</span>${icon('chevron-right',17)}</button>`:''}
     </div>
     <div class="food-info">
       <div class="pair">${badge(g)}<span class="muted">${row.shelf?t('market')+' · '+t(row.shelf):t(row.cat)+' · '+t(row.region)}</span></div>
-      <div class="facts"><div>${t('frequency')}<b>${t(g.freq)}</b></div><div>${t('amount')}<b>${portion(g)}</b></div></div>
+      ${g.excluded?`<strong>${t('personalBlock')}</strong>`:g.triggers.length?`<strong>${t('possible')} · ${g.triggers.map(t).join('、')}</strong>`:''}
+      ${g.portion?`<div class="facts"><div>${t('sample')}<b>${t(g.freq)}</b></div><div>${t('amount')}<b>${portion(g)}</b></div></div>`:''}
+      ${row.shelf?`<small>${t('unverified')}</small>`:''}
       ${frequent?`<p class="muted">${t('summary')} ${frequent} ${t('times')}</p>`:''}
       ${row.tags.length?`<div class="tags">${row.tags.map(k=>`<span class="${g.triggers.includes(k)?'warn':''}">${t(k)}</span>`).join('')}</div>`:''}
       <div class="suggestion"><h3>${t(row.shelf?'labelRead':g.drink?'howD':'how')}</h3>
@@ -361,6 +546,7 @@ function detail(row) {
       <button data-act="block" data-id="${row.id}" class="subtle">${icon('circle-minus',18)}${t(g.excluded?'unblock':'block')}</button>
       ${g.level==='avoid'?'':`<button data-act="plan" data-id="${row.id}" class="primary">${icon('calendar-plus',18)}${t('plan')}</button>`}
     </div>`,'food-dialog')
+  if(!row.hidden) modal.querySelector('.modal-heading h2').insertAdjacentHTML('afterend',`<button class="link share" data-act="share" data-id="${row.id}">${icon('external-link',16)}${t('share')}</button>`)
 }
 function showSource() {
   show(t('source'),`<div class="reading">${reading.map(x=>`<p>${tr(x)}</p>`).join('')}<p>${t('safety')}</p>
@@ -368,10 +554,27 @@ function showSource() {
 }
 // 日历以本地日期作为键，避免 UTC 跨日。个人记录不发往管理接口。
 const mealData = (day,key) => pref.planner[day]?.[key] || {ids:[],note:'unsure'}
-function setMeal(day,key,value) {
-  pref.planner[day] ||= {}
-  pref.planner[day][key]=value
-  persist()
+async function saveMeals(day,changes,message){
+  const previous=pref.planner[day]||{}
+  await persist(next=>Object.assign(next.planner[day]??={},changes))
+  activeDay=day
+  close()
+  if(page==='calendar') calendar()
+  announce(message,async()=>{
+    // 撤销只回滚这次改过的餐次，不能抹掉后续的新安排。
+    for(const [key,value] of Object.entries(changes)){
+      if(JSON.stringify(value)!==JSON.stringify(mealData(day,key))) throw Error('recordConflict')
+    }
+    await persist(next=>{
+      const slots=next.planner[day]
+      for(const key of Object.keys(changes)){
+        if(previous[key]) slots[key]=previous[key]
+        else delete slots[key]
+      }
+    })
+    if(page==='calendar') calendar()
+    announce(t('undone'))
+  })
 }
 function selectDay(day) {
   const changed=day.slice(0,7)!==activeDay.slice(0,7)
@@ -415,7 +618,7 @@ function calendar() {
     </section>`
   }).join('')
   main.className='wrap personal planner'
-  main.innerHTML=`<div class="section-title"><h1>${t('calendar')}</h1><small>${t('personal')}</small></div>
+  main.innerHTML=`<div class="section-title"><h1>${t('calendar')}</h1><button class="subtle" data-act="shopping">${icon('basket',18)}${t('shopping')}</button></div>
     <div class="month-layout">
       <section class="month-card">
         <div class="period">
@@ -439,25 +642,24 @@ function calendar() {
 }
 function mini(row,action='detail') {
   const g=info(row)
-  return `<button data-act="${action}" data-id="${row.id}" class="mini"><img src="/photos/${row.photo}.webp" alt=""><span>${safe(nameOf(row))}<small>${row.hidden?t('hidden'):g.level==='avoid'?t('avoid'):portion(g)}</small></span></button>`
+  return `<button data-act="${action}" data-id="${row.id}" class="mini">${photo(row)}<span>${safe(nameOf(row))}<small>${row.hidden?t('hidden'):g.level==='avoid'?t('avoid'):portion(g)}</small></span></button>`
 }
 function plan(row) {
   if(!row || info(row).level==='avoid') return
   show(t('plan'),`<form class="stack" id="plan" data-id="${row.id}">${mini(row)}
     <label>${t('day')}<input type="date" name="day" required value="${activeDay}" min="1900-01-01" max="2100-12-31"></label>
-      <label>${t('meal')}${select('meal',options(meals,draft||recipes[row.name[0]]?.[1]||'lunch'))}</label>
-    <button class="primary">${t('save')}</button></form>`)
+      <label>${t('meal')}${select('meal',options(meals,draft||recipes[row.id]?.[1]||'lunch'))}</label>
+    <button class="primary">${t('save')}</button></form>`,'sheet')
 }
 function addMeal(row,key,day) {
   if(!row || info(row).level==='avoid') return
   const data=mealData(day,key)
   const dupe=data.ids.includes(row.id)
-  if(!dupe) setMeal(day,key,{...data,ids:[...data.ids,row.id]})
-  activeDay=day
-  close()
-  if(page==='calendar') calendar()
-  announce(t(dupe?'dupe':'pinned'))
+  if(dupe){close(); return announce(t('dupe'))}
+  const date=new Date(day+'T12:00').toLocaleDateString(langs[pref.locale],{...(monday(day)===monday(localDay())?{}:{month:'short',day:'numeric'}),weekday:'short'})
+  return saveMeals(day,{[key]:{...data,ids:[...data.ids,row.id]}},t('addedTo')+' '+date+' '+t(key))
 }
+let dayOptions
 function fillDay() {
   // 轮换包含主食、蛋白质和蔬菜的搭配，跳过空缺食材及自定义忌口。
   const sets = [
@@ -467,24 +669,34 @@ function fillDay() {
     ['香蕉','原味无糖酸奶','蓝莓','核桃仁']
   ]
   const allowed=r=>r && info(r).level==='regular' && !filters.except.some(f=>r.tags.includes(f))
-  let added=false
+  dayOptions={}
   meals.forEach((key,i)=>{
     if(mealData(activeDay,key).ids.length) return
-    const seed=Math.round(Date.parse(activeDay)/86400000)
-    for(let n=0;n<4;n++) {
-      const foods=sets[i][(Math.abs(seed)+n)%4].split(' ').map(byName)
-      if(!foods.every(allowed)) continue
-      setMeal(activeDay,key,{ids:foods.map(r=>r.id),note:'unsure'})
-      added=true
-      break
-    }
+    const seed=Math.abs(Math.round(Date.parse(activeDay)/86400000))
+    const options=sets[i].map((_,n)=>sets[i][(seed+n)%sets[i].length].split(' ').map(byName)).filter(group=>group.every(allowed))
+    if(options.length) dayOptions[key]=options
   })
-  calendar()
-  announce(added?t('saved'):tr('没有合适的空白餐次|No eligible empty meal slots|追加できる空き枠がありません'))
+  if(!Object.keys(dayOptions).length) return announce(tr('没有合适的空白餐次|No eligible empty meal slots|追加できる空き枠がありません'))
+  previewDay()
+}
+function previewDay(){
+  show(t('previewDay'),`<div class="stack">${Object.entries(dayOptions).map(([key,groups])=>`<section>
+    <div class="pair"><h3>${t(key)}</h3>${groups.length>1?`<button class="link" data-act="swap" data-id="${key}">${icon('refresh-cw',16)}${t('replaceMeal')}</button>`:''}</div>
+    ${groups[0].map(r=>safe(nameOf(r))).join(' · ')}</section>`).join('')}
+    <button class="primary" data-act="applyDay">${t('save')}</button></div>`,'sheet')
+}
+function shopping(){
+  const week=monday(activeDay)
+  const items=shoppingList(pref.planner,week,shift(week,6),byId)
+  const checked=pref.checked[week]||[]
+  show(t('shopping'),`<div class="stack"><b>${week} — ${shift(week,6)}</b>
+    <p class="muted">${t('shoppingNote')}</p><div class="shopping">${items.map(({key,food,item,n,unit})=>
+      `<button data-act="checkItem" data-key="${week}" data-id="${key}" aria-pressed="${checked.includes(key)}">
+        <i>${icon('check',16)}</i><span>${safe(food?nameOf(food):tr(pantry[item]))}</span><b>${n} ${unit==='piece'?t('piece'):unit==='meal'?t('times'):unit}</b></button>`).join('')||t('empty')}</div></div>`,'sheet')
 }
 function picker(key) {
   draft=key
-  show(t('addFood')+' · '+t(key),`<input class="wide" aria-label="${t('search')}" id="find" placeholder="${t('hint')}" autocomplete="off"><div class="picker"></div>`)
+  show(t('addFood')+' · '+t(key),`<input class="wide" aria-label="${t('search')}" id="find" placeholder="${t('hint')}" autocomplete="off"><div class="picker"></div>`,'sheet')
   pickResults('')
   $('#find').focus()
 }
@@ -539,7 +751,7 @@ function editRow(row) {
     ${protectedFood?'':`<label>${t('amount')} (${info(row).unit})<input type="number" name="amount" min="1" max="2000" required value="${parseInt(row.amount,10)}"></label>
     <label>${t('rating')}${select('level',options(levels,o.level,'default'))}</label>
     <label>${t('frequency')}${select('freq',options(frequencies.filter(k=>k!=='none'),o.freq,'default'))}</label>`}
-    ${recipes[row.name[0]]?`<label>${t('videoLink')}<input type="url" placeholder="https://" pattern="https://.+" maxlength="500" name="video" value="${safe(o.video)}"></label>`:''}
+    ${recipes[row.id]?`<label>${t('videoLink')}<input type="url" placeholder="https://" pattern="https://.+" maxlength="500" name="video" value="${safe(o.video)}"></label>`:''}
     <label class="checkbox"><input type="checkbox" name="hidden" ${row.hidden?'checked':''}>${t('hide')}</label>
     <div class="actions"><button type="button" data-act="recover" data-id="${row.id}" class="subtle">${t('recover')}</button><button class="primary">${t('save')}</button></div></form>`)
 }
@@ -568,23 +780,35 @@ async function restart(action) {
   }
   throw Error('restart')
 }
+let browsePosition, lastTrigger, searchTimer
 function navigate(target) {
   close()
+  clearTimeout(searchTimer)
+  if(page==='browse') browsePosition=target==='browse'?null:{top:scrollY,side:$('aside').scrollTop,count:loaded}
   page=target
-  filters=defaults()
-  savedOnly=false
+  if(target==='browse' && !browsePosition){
+    filters=defaults()
+    savedOnly=false
+  }
   recipeFilter='any'
   recipeQuery=''
   draft=null
   render()
-  window.scrollTo(0,0)
+  if(target==='browse' && browsePosition){
+    while(loaded<browsePosition.count && loaded<result.length) appendCards()
+    $('aside').scrollTop=browsePosition.side
+    window.scrollTo(0,browsePosition.top)
+  }else window.scrollTo(0,0)
 }
 function refreshResults() {
   if(!$('.controls')) return render()
+  const focused=document.activeElement
   controls()
   updateList()
+  if(focused?.dataset.act==='level') main.querySelector(`[data-act="level"][data-id="${filters.level}"]`)?.focus({preventScroll:true})
 }
 function changeQuery(value) {
+  clearTimeout(searchTimer)
   filters.q=value
   $('#query').value=value
   $('[data-act="clearQ"]').hidden=!value
@@ -594,12 +818,13 @@ function toggle(list,id) {
   const idx=list.indexOf(id)
   if(idx===-1) list.push(id)
   else list.splice(idx,1)
-  persist()
   return idx===-1
 }
 async function act(button) {
   const {act:a,id='',key}=button.dataset
   const row=byId(id)
+  lastTrigger=button
+  if((loading || loadFailed || readOnly) && a==='nav' && id!=='browse') return announce(t(readOnly?'offline':loadFailed?'failed':'loading'))
   if(a==='user'||a==='lang') {
     menu=menu===a?'':a
     header()
@@ -609,6 +834,39 @@ async function act(button) {
   if(menu){ menu=''; header() }
   switch(a) {
     case 'retry': return init()
+    case 'undo': return undoAction?.()
+    case 'backup': return backupDialog()
+    case 'export': return exportFile()
+    case 'restore':
+      if(!backupPreview) return
+      await persist(next=>Object.assign(next,backupPreview),true)
+      close()
+      render()
+      return announce(t('saved'))
+    case 'share':
+      try{
+        await navigator.clipboard.writeText(foodLink(id))
+        button.textContent=t('copied')
+      }catch{prompt(t('share'),foodLink(id))}
+      return
+    case 'shopping': return shopping()
+    case 'checkItem':
+      await persist(next=>toggle(next.checked[key]??=[],id))
+      return button.setAttribute('aria-pressed',!!pref.checked[key]?.includes(id))
+    case 'swap': {
+      const options=dayOptions[id]
+      options.push(options.shift())
+      previewDay()
+      return modal.querySelector(`[data-act="swap"][data-id="${id}"]`).focus({preventScroll:true})
+    }
+    case 'applyDay': {
+      const changes={}
+      for(const [slot,groups] of Object.entries(dayOptions)){
+        if(mealData(activeDay,slot).ids.length) throw Error('recordConflict')
+        changes[slot]={ids:groups[0].map(r=>r.id),note:'unsure'}
+      }
+      return saveMeals(activeDay,changes,t('saved'))
+    }
     case 'nav': return navigate(id)
     case 'favorites':
       savedOnly=!savedOnly
@@ -633,14 +891,13 @@ async function act(button) {
       return updateIngredients()
     }
     case 'step': {
-      pref.cooking[id] ||= []
-      toggle(pref.cooking[id],Number(key))
+      await persist(next=>toggle(next.cooking[id]??=[],Number(key)))
       updateSteps()
       return $('#steps').children[Number(key)].focus({preventScroll:true})
     }
-    case 'restartSteps': pref.cooking[id]=[]; persist(); return updateSteps()
+    case 'restartSteps': await persist(next=>next.cooking[id]=[]); return updateSteps()
     case 'home': return navigate('browse')
-    case 'language': pref.locale=Number(id); persist(); return render()
+    case 'language': if(readOnly) pref.locale=Number(id); else await persist(next=>next.locale=Number(id)); return render()
     case 'top': return window.scrollTo({top:0,behavior:reducedMotion.matches?'instant':'smooth'})
     case 'clear': filters=defaults(); return render()
     case 'clearQ': changeQuery(''); return $('#query').focus()
@@ -665,37 +922,39 @@ async function act(button) {
       close()
       return refreshResults()
     case 'removeFilter':
-      if(key==='mode'){pref.mode='general';persist()}
+      if(key==='mode') await setMode('general')
       if(key==='type') filters.type=''
       if(key==='area') filters.area=''
       if(key==='shelf') filters.shelf=''
       if(key==='except') filters.except=filters.except.filter(k=>k!==id)
       return refreshResults()
     case 'reset':
-      pref.mode='general'
-      persist()
+      await setMode('general')
       filters={...defaults(),q:filters.q,cat:filters.cat,level:filters.level}
       close()
       return page==='browse'?refreshResults():navigate('browse')
     case 'more': return appendCards()
     case 'heart': {
-      const liked=toggle(pref.favorites,id)
+      await persist(next=>toggle(next.favorites,id))
+      const liked=pref.favorites.includes(id)
       for(const el of document.querySelectorAll(`.heart[data-id="${id}"]`)){
         el.setAttribute('aria-pressed',liked)
         el.setAttribute('aria-label',t(liked?'delFav':'addFav')+' '+nameOf(row))
         el.classList.toggle('liked',liked)
         if(liked) reveal(el.firstElementChild,{transform:'scale(.6)'},230)
       }
+      const article=main.querySelector(`[data-food="${id}"]`)
+      if(article) article.dataset.state=cardState(row)
       if(page==='browse') updateCounts()
-      if(page==='browse' && savedOnly) updateList()
+      if(page==='browse' && savedOnly) updateList(true)
       if(page==='book' && recipeFilter==='favorites') updateRecipes()
       if(!modal.open) announce(t(liked?'added':'removed'))
       break
     }
     case 'block':
-      toggle(pref.blocked,id)
+      await persist(next=>toggle(next.blocked,id))
       detail(row)
-      return render()
+      return page==='browse'?updateList(true):render()
     case 'excluded': return show(t('excluded'),pref.blocked.map(byId).filter(Boolean).map(r=>mini(r)).join('')||`<p>${t('empty')}</p>`)
     case 'detail': return detail(row)
     case 'close': return close()
@@ -707,15 +966,14 @@ async function act(button) {
     case 'choose': return addMeal(row,draft,activeDay)
     case 'fill': return fillDay()
     case 'removeMeal': {
-      const current=mealData(activeDay,key)
+      const current=structuredClone(mealData(activeDay,key))
       current.ids=current.ids.filter(v=>v!==id)
       if(!current.ids.length) current.note='unsure'
-      setMeal(activeDay,key,current)
-      return calendar()
+      return saveMeals(activeDay,{[key]:current},t('saved'))
     }
     case 'event': return editEvent(id)
     case 'removeEvent':
-      if(confirm(t('confirm'))) {pref.events.splice(Number(id),1);persist();routine()}
+      if(confirm(t('confirm'))) {await persist(next=>next.events.splice(Number(id),1));routine()}
       break
     case 'login': return login()
     case 'logout': session=await api('logout',{}); indexData(); return navigate('browse')
@@ -730,6 +988,11 @@ async function act(button) {
     case 'upgrade': case 'restart': return restart(a)
   }
 }
+async function setMode(mode){
+  if(mode===pref.mode) return
+  if(readOnly) pref.mode=mode
+  else await persist(next=>next.mode=mode)
+}
 async function submit(form) {
   const values=new FormData(form)
   const data=Object.fromEntries(values)
@@ -743,9 +1006,8 @@ async function submit(form) {
     case 'filters': {
       const {next,mode}=readFilters(form)
       const same=page==='browse' && next.cat===filters.cat
-      pref.mode=mode
+      await setMode(mode)
       filters=next
-      persist()
       close()
       page='browse'
       window.scrollTo(0,0)
@@ -756,10 +1018,11 @@ async function submit(form) {
       const e=pref.events[id]
       if(!data.text.trim()) return form.elements.text.focus()
       if(e?.key && t(e.key)===data.text){data.key=e.key;delete data.text}
-      if(e) pref.events[id]=data
-      else pref.events.push(data)
-      pref.events.sort((a,b)=>a.time.localeCompare(b.time))
-      persist()
+      data.id=e?.id||Array.from(crypto.getRandomValues(new Uint32Array(4)),n=>n.toString(16)).join('-')
+      await persist(next=>{
+        if(e) next.events[id]=data
+        else next.events.push(data)
+      })
       close()
       return routine()
     }
@@ -780,11 +1043,25 @@ async function run(task,button) {
   working=true
   if(button) button.setAttribute('aria-busy','true')
   try {await task()} catch(err) {
-    if(err.status===401 && session.admin) { session.admin=false; navigate('browse'); login() }
+    if(err.message==='recordConflict'){
+      pref=readRecords()
+      close()
+      render()
+      announce(t('recordConflict'))
+    }
+    else if(['storageFail','offline'].includes(err.message)){
+      if(page==='calendar' && !modal.open) calendar()
+      warn(t(err.message))
+    }
+    else if(err.status===401 && session.admin) { session.admin=false; navigate('browse'); login() }
     else if(modal.open) modal.insertAdjacentHTML('beforeend',`<p role="alert">${t('failed')}</p>`)
     else if($('#update')) $('#update').textContent=t('failed')
     else announce(t('failed'))
-  } finally {working=false;button?.removeAttribute('aria-busy')}
+  } finally {
+    working=false
+    button?.removeAttribute('aria-busy')
+    if(syncPending && !modal.open) syncRecords()
+  }
 }
 document.addEventListener('click',e=>{
   const button=e.target.closest('[data-act]')
@@ -793,25 +1070,35 @@ document.addEventListener('click',e=>{
 })
 document.addEventListener('input',e=>{
   const target=e.target
-  if(target.id==='query' && !e.isComposing) changeQuery(target.value)
-  if(target.id==='find') pickResults(target.value)
-  if(target.id==='manage') manage(target.value)
-  if(target.id==='recipeQuery') {recipeQuery=target.value; updateRecipes()}
-  if(target.closest('.calculator')){
-    if(target.name==='nutrient') $('#per').value=''
-    calculate()
-  }
+  if(target.closest('.calculator')) return calculate(target)
+  if(!['query','find','manage','recipeQuery'].includes(target.id)) return
+  clearTimeout(searchTimer)
+  if(!e.isComposing) scheduleSearch(target)
 })
+function scheduleSearch(target){
+  clearTimeout(searchTimer)
+  searchTimer=setTimeout(()=>{
+    if(!target.isConnected) return
+    if(target.id==='query') changeQuery(target.value)
+    if(target.id==='find') pickResults(target.value)
+    if(target.id==='manage') manage(target.value)
+    if(target.id==='recipeQuery') {recipeQuery=target.value; updateRecipes()}
+  },150)
+}
 document.addEventListener('compositionend',e=>{
-  if(e.target.id==='query') changeQuery(e.target.value)
+  if(['query','find','manage','recipeQuery'].includes(e.target.id)) scheduleSearch(e.target)
 })
 document.addEventListener('change',e=>{
+  if(e.target.id==='import') return previewBackup(e.target)
   if(e.target.id==='pickMonth' && e.target.value && e.target.validity.valid) return selectDay(e.target.value+'-01')
   if(e.target.form?.id==='filters') previewFilters(e.target.form)
   if(e.target.closest('.note')){
     const key=e.target.name
-    setMeal(activeDay,key,{...mealData(activeDay,key),note:e.target.value})
-    announce(t('saved'))
+    const note=e.target.value
+    run(async()=>{
+      await persist(next=>next.planner[activeDay][key].note=note)
+      announce(t('saved'))
+    })
   }
 })
 document.addEventListener('submit',e=>{
@@ -822,6 +1109,25 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape' && menu){menu='';header()}
 })
 document.addEventListener('scroll',()=>{$('#top').hidden=scrollY<480},{passive:true})
+// 未提交的对话框保留其编辑基线，提交时检测同一条目的冲突。
+let syncPending=false
+window.addEventListener('storage',e=>{
+  if(e.key!==storageKey && e.key!==null) return
+  if(working || modal.open){syncPending=true; return}
+  syncRecords()
+})
+function syncRecords(){
+  syncPending=false
+  try{
+    const previous=pref
+    pref=readRecords()
+    if(page==='browse' && previous.locale===pref.locale){
+      if(previous.mode!==pref.mode) controls()
+      updateCounts()
+      if(!loading) updateList(true)
+    }else render()
+  }catch{warn(t('storageFail'))}
+}
 init()
 // 菜谱与百科共用条目标识和收藏。烹饪进度仅保存在此浏览器。
 function cookbook() {
@@ -836,9 +1142,9 @@ function updateRecipes() {
     `<button data-act="bookFilter" data-id="${key}" aria-pressed="${recipeFilter===key}">${key==='favorites'?icon('heart',17):''}${t(key)}</button>`).join('')
   const query=normalize(recipeQuery)
   const cards=[]
-  for(const [name,[minutes,meal,items,steps]] of Object.entries(recipes)) {
-    const row=byName(name)
-    if(!row) continue
+  for(const [id,[minutes,meal,items,steps]] of Object.entries(recipes)) {
+    const row=byId(id)
+    if(!row || row.hidden) continue
     if(recipeFilter==='quick' && minutes>15) continue
     if(recipeFilter==='favorites' && !pref.favorites.includes(row.id)) continue
     if(meals.includes(recipeFilter) && recipeFilter!==meal) continue
@@ -846,7 +1152,7 @@ function updateRecipes() {
     const complete=pref.cooking[row.id]?.length||0
     const progress=complete?`<span class="progress-label">${icon('circle-check',15)} ${complete}/${steps.length}</span>`:''
     cards.push(`<article><button class="detail" data-act="cook" data-id="${row.id}">
-      <div class="shot"><img loading="lazy" src="/photos/${row.photo}.webp" alt="">${progress}</div>
+      <div class="shot">${photo(row)}${progress}</div>
       <div class="caption"><div class="pair"><h3>${safe(nameOf(row))}</h3>${badge(info(row))}</div>
       <div class="meta">${icon('clock',16)}${minutes} ${t('cookTime')}<i></i>${t(meal)}</div></div>
       </button>${heart(row)}</article>`)
@@ -854,14 +1160,14 @@ function updateRecipes() {
   $('.recipe-cards').innerHTML=cards.join('')||`<div class="empty">${icon('chef-hat',38)}<h2>${t('noRecipe')}</h2><button class="primary" data-act="bookReset">${t('clear')}</button></div>`
 }
 function openRecipe(row) {
-  const [minutes,meal]=recipes[row.name[0]]
+  const [minutes,meal]=recipes[row.id]
   if(activeRecipe!==row.id) servingCount=1
   activeRecipe=row.id
   const g=info(row)
   const video=row.video && row.video.startsWith('https://')?`<a class="open-recipe" href="${safe(row.video)}" target="_blank" rel="noopener noreferrer">${icon('external-link',17)}${t('tutorial')}</a>`:''
   show(nameOf(row),`<div class="recipe-body">
     <div class="recipe-side">
-      <div class="local-photo"><img src="/photos/${row.photo}.webp" alt="${t('illustration')}">${heart(row)}<small>${t('illustration')}</small></div>
+      <div class="local-photo">${photo(row,false)}${heart(row)}<small>${t('illustration')}</small></div>
       <div class="pair"><div class="meta">${icon('clock',17)}${minutes} ${t('cookTime')}<i></i>${t(meal)}</div>${badge(g)}</div>
       ${video}
       <p class="muted">${t('recipeNote')}</p>
@@ -883,7 +1189,7 @@ function openRecipe(row) {
   updateSteps()
 }
 function updateIngredients() {
-  const items=recipes[byId(activeRecipe).name[0]][2]
+  const items=recipes[activeRecipe][2]
   const suffix=pref.locale===1 && servingCount===1?'serving':t('serves')
   $('#servings').textContent=servingCount+' '+suffix
   $('[data-act="portion"][data-id="-1"]').disabled=servingCount===1
@@ -893,7 +1199,7 @@ function updateIngredients() {
   ).join('')
 }
 function updateSteps() {
-  const steps=recipes[byId(activeRecipe).name[0]][3]
+  const steps=recipes[activeRecipe][3]
   const completed=pref.cooking[activeRecipe]||[]
   $('#progress').textContent=`${completed.length}/${steps.length}`
   $('#steps').innerHTML=steps.map((step,i)=>{

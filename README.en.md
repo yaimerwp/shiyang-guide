@@ -41,11 +41,11 @@
 
 - **Food guide**　Search in Chinese, English or Japanese. Browse by ingredient, regional Chinese cuisine, world cuisine or guidance level. Favorites and exclusions follow each dish.
 - **Groceries**　325 entries cover snacks, instant meals, canned foods, bottled tea, coffee and dairy. Enter the figures on your label to scale seven values, including sugar, sodium and caffeine, to your portion.
-- **Recipes and calendar**　Scale recipes for 1–8 people. Explore holiday dishes. Four colors mark breakfast, lunch, dinner and snacks. Fill gaps in a day, record how you felt and edit your routine.
+- **Recipes and calendar**　Scale recipes for 1–8 people. Explore holiday dishes. Four colors mark breakfast, lunch, dinner and snacks. Preview and swap meal suggestions, check off a weekly shopping list, record how you felt and edit your routine.
 
 ### Use and deployment
 
-[Try the demo](https://food-guide.yaimerwp.chatgpt.site/) on your phone, tablet or computer without signing in. Favorites, exclusions, preferences, cooking progress, plans and routines stay in this browser for this site. They do not sync between devices. Clearing site data removes these records.
+[Try the demo](https://food-guide.yaimerwp.chatgpt.site/) on your phone, tablet or computer without signing in. Favorites, exclusions, preferences, cooking progress, plans and routines stay in this browser for this site. They do not sync between devices. Clearing site data removes these records. Use **Backup & restore** in the profile menu to export or preview a backup.
 
 [Deploy with one Docker Compose command](docs/deployment.en.md). One container serves the front end, API and SQLite database. [Administrators](docs/admin.en.md) can adjust portions, frequencies and ratings, hide entries, add video links, check for signed updates and restart the app.
 

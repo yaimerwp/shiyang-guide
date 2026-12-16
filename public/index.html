@@ -8,11 +8,33 @@
   <title>食养指南 · 食物百科</title>
   <link rel="icon" href="/mark.svg">
   <link rel="stylesheet" href="/style.css">
+  <link rel="preload" href="/foods.json" as="fetch" crossorigin>
+  <link rel="modulepreload" href="/model.js">
+  <link rel="modulepreload" href="/i18n.js">
+  <link rel="modulepreload" href="/records.js">
+  <link rel="modulepreload" href="/guide.js">
+  <link rel="modulepreload" href="/calendar.js">
+  <link rel="modulepreload" href="/recipes.js">
   <script type="module" src="/app.js"></script>
 </head>
 <body>
-  <header></header>
-  <main id="content"><div class="skeleton" aria-busy="true"></div></main>
+  <header><div class="bar wrap"><div class="brand"><img src="/mark.svg" alt="">食养指南</div></div></header>
+  <main id="content" class="wrap library">
+    <aside aria-hidden="true"><h2>食物分类</h2><div class="rail-placeholder"></div></aside>
+    <div class="catalog" aria-busy="true">
+      <div id="search" role="search">
+        <svg class="icon" width="21" height="21" aria-hidden="true"><use href="/icons.svg#search"/></svg>
+        <input id="early-query" type="search" autocomplete="off" maxlength="100" aria-label="搜索食物" placeholder="今天要吃点什么？">
+      </div>
+      <div class="controls"><div class="initial-bar"></div></div>
+      <div class="cards" aria-hidden="true">
+        <article class="placeholder"><div class="shot"></div><div class="caption"><i></i><i></i><i></i></div></article>
+        <article class="placeholder"><div class="shot"></div><div class="caption"><i></i><i></i><i></i></div></article>
+        <article class="placeholder"><div class="shot"></div><div class="caption"><i></i><i></i><i></i></div></article>
+        <article class="placeholder"><div class="shot"></div><div class="caption"><i></i><i></i><i></i></div></article>
+      </div>
+    </div>
+  </main>
   <dialog aria-labelledby="modalTitle"></dialog>
   <div id="toast" role="status"></div>
   <button id="top" data-act="top" hidden></button>

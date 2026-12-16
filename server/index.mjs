@@ -115,7 +115,7 @@ async function route(req,res,path) {
       const change={hidden:v.hidden===true}
       // 仅保存管理员提供的 HTTPS 链接。访客点击后才前往视频站点。
       if(v.video) {
-        if(!recipes[original.name[0]] || typeof v.video!=='string' || v.video.length>500 || !URL.canParse(v.video)) return json(res,{},400)
+        if(!recipes[original.id] || typeof v.video!=='string' || v.video.length>500 || !URL.canParse(v.video)) return json(res,{},400)
         const video=new URL(v.video)
         if(video.protocol!=='https:' || video.username || video.password) return json(res,{},400)
         change.video=video.href

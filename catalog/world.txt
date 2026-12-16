@@ -1,369 +1,369 @@
-三文鱼握寿司|Salmon nigiri|サーモンの握り寿司|fish|jp|80g|raw|w01|鲑鱼寿司 鮭 sushi sake nigiri
-金枪鱼握寿司|Tuna nigiri|まぐろの握り寿司|fish|jp|80g|raw|w01|吞拿鱼寿司 鮪 maguro
-真鲷握寿司|Sea bream nigiri|鯛の握り寿司|fish|jp|80g|raw|w01|鲷鱼寿司 tai nigiri
-熟虾握寿司|Cooked shrimp nigiri|ゆでえびの握り寿司|fish|jp|80g||w01|鲜虾寿司 ebi sushi
-鳗鱼握寿司|Grilled eel nigiri|うなぎの握り寿司|fish|jp|80g|salt|w01|蒲烧鳗鱼寿司 unagi sushi
-黄瓜细卷|Cucumber maki|かっぱ巻き|grain|jp|110g||w02|河童卷 kappa maki
-金枪鱼细卷|Tuna maki|鉄火巻き|grain|jp|110g|raw|w02|铁火卷 tekka maki
-日式太卷寿司|Futomaki sushi|太巻き寿司|grain|jp|150g|salt|w02|海苔卷 寿司卷
-加州卷|California roll|カリフォルニアロール|grain|na|150g|processed salt|w02|蟹柳牛油果卷
-韩式紫菜包饭|Gimbap|キンパ|grain|kr|160g|salt|w02|김밥 kimbap 韩国饭卷
-日式盐烤鲭鱼|Salt-grilled mackerel|さばの塩焼き|fish|jp|100g|salt|w03|盐烤青花鱼 saba shioyaki
-鲑鱼西京烧|Saikyo miso salmon|鮭の西京焼き|fish|jp|100g|salt|w03|味噌三文鱼 saikyo yaki
-照烧鰤鱼|Yellowtail teriyaki|ぶりの照り焼き|fish|jp|100g|salt|w03|照烧油甘鱼 buri teriyaki
-日式蒲烧鳗鱼|Kabayaki eel|うなぎの蒲焼き|fish|jp|90g|salt oily|w03|烤鳗鱼 unagi kabayaki
-炭烤秋刀鱼|Grilled Pacific saury|さんまの塩焼き|fish|jp|100g|salt|w03|盐烧秋刀鱼 sanma
-鲜虾天妇罗|Shrimp tempura|海老の天ぷら|fish|jp|80g|fried oily|w04|炸虾天妇罗 天麸罗 ebi tempura
-蔬菜天妇罗|Vegetable tempura|野菜の天ぷら|veg|jp|90g|fried oily|w04|野菜天妇罗 yasai tempura
-日式炸虾|Ebi fry|エビフライ|fish|jp|90g|fried oily|w04|面包糠炸虾 fried shrimp
-什锦蔬菜炸饼|Kakiage fritter|野菜のかき揚げ|snack|jp|70g|fried oily|w04|杂锦天妇罗
-日式炸牡蛎|Kaki fry|カキフライ|fish|jp|80g|fried oily|w04|广岛炸生蚝 fried oysters
-日式酱油拉面|Shoyu ramen|醤油ラーメン|grain|jp|350g|salt|w05|东京拉面 日式拉面
-博多豚骨拉面|Hakata tonkotsu ramen|博多とんこつラーメン|grain|jp|350g|salt oily|w05|猪骨拉面
-札幌味噌拉面|Sapporo miso ramen|札幌味噌ラーメン|grain|jp|350g|salt oily|w05|味增拉面
-函馆盐味拉面|Hakodate shio ramen|函館塩ラーメン|grain|jp|350g|salt|w05|盐拉面
-日式辣担担面|Japanese tantanmen|担々麺|grain|jp|350g|spicy oily salt|w05|日式担担面
-清汤乌冬面|Kake udon|かけうどん|grain|jp|320g|salt|w06|乌龙面 讃岐うどん
-油豆腐乌冬面|Kitsune udon|きつねうどん|grain|jp|330g|fried salt|w06|狐乌冬 狐狸乌冬
-牛肉乌冬面|Beef udon|肉うどん|grain|jp|350g|salt|w06|niku udon
-虾天妇罗乌冬面|Tempura udon|天ぷらうどん|grain|jp|350g|fried salt|w06|天妇罗乌冬
-鸭肉荞麦汤面|Kamo nanban soba|鴨南蛮そば|grain|jp|340g|salt|w06|日式荞麦面
-日式牛丼|Gyudon beef bowl|牛丼|grain|jp|270g|salt|w07|日式肥牛饭 牛肉盖饭 牛井
-日式亲子丼|Oyakodon chicken and egg bowl|親子丼|grain|jp|270g||w07|亲子饭 鸡蛋鸡肉盖饭
-照烧鸡腿饭|Chicken teriyaki rice bowl|照り焼きチキン丼|grain|jp|270g|salt|w07|照烧鸡饭
-日式猪排饭|Katsudon pork cutlet bowl|カツ丼|grain|jp|280g|fried oily salt|w07|炸猪扒盖饭
-日式鳗鱼饭|Unadon eel bowl|うな丼|grain|jp|250g|salt oily|w07|鳗鱼丼 蒲烧鳗鱼盖饭
-日式鸡肉咖喱饭|Japanese chicken curry rice|チキンカレーライス|grain|jp|280g|oily salt|w08|日式咖喱 咖喱鸡饭
-日式牛肉咖喱饭|Japanese beef curry rice|ビーフカレーライス|grain|jp|280g|oily salt|w08|咖喱牛肉饭
-日式炸猪排咖喱饭|Katsu curry rice|カツカレー|grain|jp|300g|fried oily salt|w08|咖喱猪扒饭
-日式蔬菜咖喱饭|Japanese vegetable curry rice|野菜カレーライス|grain|jp|270g|salt|w08|野菜咖喱
-日式牛肉烩饭|Hayashi rice|ハヤシライス|grain|jp|280g|oily salt|w08|日式洋葱牛肉饭
-日式葱鸡肉串|Negima yakitori|ねぎま串|meat|jp|90g|salt|w09|烤鸡肉串 烧鸟 焼き鳥
-日式烤鸡肉丸串|Tsukune skewers|つくね串|meat|jp|90g|salt|w09|鸡肉棒 月见鸡肉丸
-日式烤鸡皮串|Grilled chicken skin skewers|鶏皮串|meat|jp|50g|oily salt|w09|鸡皮烧鸟 torikawa
-日式烤鸡胗串|Grilled gizzard skewers|砂肝串|meat|jp|80g|salt|w09|鸡胗烧鸟 sunagimo
-日式烤香菇串|Grilled shiitake skewers|しいたけ串焼き|veg|jp|80g||w09|椎茸串
-草莓大福|Strawberry daifuku|いちご大福|sweet|jp|60g|sugar|w10|草莓麻薯 ichigo daifuku
-红豆大福|Red bean daifuku|あん大福|sweet|jp|60g|sugar gas|w10|豆沙麻薯 anko mochi
-日式蕨饼|Warabi mochi|わらび餅|sweet|jp|70g|sugar|w10|黄豆粉蕨饼
-樱花饼|Sakura mochi|桜餅|sweet|jp|55g|sugar|w10|樱饼
-日式糯米糍冰淇淋|Mochi ice cream|餅アイス|sweet|jp|50g|sugar dairy|w10|雪糕麻薯 糯米糍雪糕
-韩式石锅拌饭|Dolsot bibimbap|石焼きビビンバ|grain|kr|280g|spicy salt|w11|돌솥비빔밥 韩国拌饭
-全州拌饭|Jeonju bibimbap|全州ビビンバ|grain|kr|280g|spicy salt|w11|전주비빔밥 韩式拌饭
-韩式野菜拌饭|Mountain vegetable bibimbap|山菜ビビンバ|grain|kr|260g|spicy salt|w11|산채비빔밥 sanchae bibimbap
-韩式生牛肉拌饭|Yukhoe bibimbap|ユッケビビンバ|grain|kr|270g|raw spicy salt|w11|육회비빔밥
-韩式生鱼片拌饭|Hoedeopbap sashimi rice bowl|韓国風刺身ビビンバ|grain|kr|270g|raw spicy acid|w11|회덮밥
-韩式泡菜汤|Kimchi jjigae|キムチチゲ|soup|kr|230ml|spicy salt acid gas|w12|김치찌개 泡菜锅
-韩式嫩豆腐锅|Sundubu jjigae|スンドゥブチゲ|soup|kr|230ml|spicy salt|w12|순두부찌개 韩式豆腐汤
-韩式部队锅|Budae jjigae|プデチゲ|soup|kr|260ml|spicy salt processed oily|w12|부대찌개 部队火锅 army stew
-韩式辣牛肉汤|Yukgaejang|ユッケジャン|soup|kr|250ml|spicy salt|w12|육개장 韩式牛肉汤
-韩式辣鱼汤|Maeuntang|メウンタン|soup|kr|250ml|spicy salt|w12|매운탕 韩国辣鱼锅
-韩式辣炒年糕锅|Spicy tteokbokki hot pot|即席トッポッキ鍋|grain|kr|190g|spicy salt sugar|w12|즉석떡볶이 韩式炒年糕 韩国辣年糕
-韩式烤牛肉|Beef bulgogi|プルコギ|meat|kr|120g|salt|w13|불고기 韩式烤肉
-韩式烤牛小排|Grilled beef galbi|牛カルビ焼き|meat|kr|120g|salt oily|w13|소갈비구이 韩式烤牛肋排
-韩式烤五花肉|Samgyeopsal|サムギョプサル|meat|kr|90g|oily|w13|삼겹살 韩国烤五花
-韩式辣炒猪肉|Jeyuk bokkeum|豚肉のコチュジャン炒め|meat|kr|110g|spicy salt oily|w13|제육볶음 辣炒五花肉
-春川辣炒鸡排|Chuncheon dakgalbi|春川タッカルビ|meat|kr|130g|spicy salt|w13|춘천닭갈비 韩式辣炒鸡
-韩式海鲜葱饼|Haemul pajeon|海鮮チヂミ|snack|kr|100g|oily salt|w14|해물파전 海鲜煎饼
-韩式泡菜饼|Kimchi jeon|キムチチヂミ|snack|kr|90g|spicy salt acid oily|w14|김치전 泡菜煎饼
-韩式土豆煎饼|Gamjajeon|じゃがいもチヂミ|snack|kr|90g|oily|w14|감자전
-韩式绿豆煎饼|Bindaetteok|緑豆チヂミ|snack|kr|90g|gas oily|w14|빈대떡 绿豆饼
-大阪烧|Osaka okonomiyaki|大阪風お好み焼き|grain|jp|180g|oily salt gas|w14|日式什锦煎饼 御好烧
-泰式鲜虾炒河粉|Shrimp pad Thai|海老のパッタイ|grain|sea|220g|salt oily acid|w15|ผัดไทยกุ้ง 泰式炒粉
-泰式酱油炒河粉|Pad see ew|パッシーユー|grain|sea|220g|salt oily|w15|ผัดซีอิ๊ว 泰式炒粿条
-泰式醉汉炒面|Pad kee mao|パッキーマオ|grain|sea|220g|spicy oily salt|w15|ผัดขี้เมา drunken noodles
-槟城炒粿条|Penang char kway teow|ペナン風チャークイティオ|grain|sea|220g|salt oily|w15|马来西亚炒粿条
-印尼炒面|Mie goreng|ミーゴレン|grain|sea|220g|salt oily|w15|mee goreng 印尼炒黄面
-韩式炒杂菜粉丝|Japchae|チャプチェ|grain|kr|170g|salt|w15|잡채 韩式杂菜 韩式炒粉丝
-日式酱汁炒面|Yakisoba|ソース焼きそば|grain|jp|220g|salt oily|w15|日式炒面
-越南熟牛肉河粉|Pho with cooked beef|牛肉のフォー|grain|sea|360g|salt|w16|phở bò chín 越南牛肉粉 pho bo
-越南鸡肉河粉|Chicken pho|鶏肉のフォー|grain|sea|350g|salt|w16|phở gà pho ga
-越南生牛肉河粉|Rare beef pho|半生牛肉のフォー|grain|sea|360g|raw salt|w16|phở tái
-顺化牛肉米粉|Bun bo Hue|ブンボーフエ|grain|sea|360g|spicy salt|w16|bún bò Huế 越南顺化粉
-新加坡叻沙|Singapore laksa|シンガポールラクサ|grain|sea|340g|spicy salt oily|w16|加东叻沙 Katong laksa
-泰北清迈咖喱面|Khao soi gai|カオソーイガイ|grain|sea|330g|spicy salt oily fried|w16|ข้าวซอยไก่ 清迈面
-越南素米粉汤|Vietnamese vegetarian noodle soup|ベトナム風精進米麺スープ|grain|sea|330g|salt|w16|bún nước chay 越南素粉
-泰式绿咖喱鸡|Thai green chicken curry|鶏肉のグリーンカレー|meat|sea|170g|spicy oily salt|w17|แกงเขียวหวานไก่ 青咖喱鸡
-泰式红咖喱鸭|Thai red duck curry|鴨のレッドカレー|meat|sea|170g|spicy oily salt|w17|แกงเผ็ดเป็ดย่าง
-泰式黄咖喱鸡|Thai yellow chicken curry|チキンのイエローカレー|meat|sea|170g|oily salt|w17|แกงกะหรี่ไก่
-玛莎曼牛肉咖喱|Massaman beef curry|牛肉のマッサマンカレー|meat|sea|170g|oily salt|w17|แกงมัสมั่นเนื้อ 马萨曼咖喱
-泰式椰奶鸡汤|Tom kha gai|トムカーガイ|soup|sea|220ml|acid spicy oily|w17|ต้มข่าไก่ 南姜椰汁鸡汤
-泰式冬阴功汤|Tom yum goong|トムヤムクン|soup|sea|220ml|acid spicy salt|w17|ต้มยำกุ้ง 泰式酸辣虾汤 冬荫功 tom yam kung
-柬埔寨椰香蒸鱼咖喱|Cambodian fish amok|カンボジア風魚のアモック|fish|sea|150g|oily|w17|阿莫克鱼 amok trei
-越南炸春卷|Vietnamese fried spring rolls|ベトナム風揚げ春巻き|snack|sea|80g|fried oily|w18|chả giò nem rán
-泰式炸春卷|Thai crispy spring rolls|タイ風揚げ春巻き|snack|sea|80g|fried oily|w18|ปอเปี๊ยะทอด po pia tod
-菲律宾肉春卷|Filipino lumpiang Shanghai|フィリピン風肉春巻き|snack|sea|80g|fried oily|w18|lumpia 菲律宾炸春卷
-印尼三宝垄春卷|Lumpia Semarang|スマラン風春巻き|snack|sea|85g|fried oily|w18|印尼竹笋炸春卷
-菲律宾香蕉春卷|Turon banana rolls|バナナ春巻き|sweet|sea|80g|fried oily sugar|w18|炸香蕉卷
-印尼炒饭|Nasi goreng|ナシゴレン|grain|sea|220g|salt oily|w19|印尼蛋炒饭
-泰式菠萝炒饭|Thai pineapple fried rice|タイ風パイナップル炒飯|grain|sea|220g|oily salt|w19|ข้าวผัดสับปะรด 凤梨炒饭
-泰式蟹肉炒饭|Thai crab fried rice|タイ風カニ炒飯|grain|sea|220g|salt oily|w19|ข้าวผัดปู khao pad pu
-菲律宾蒜香炒饭|Sinangag garlic rice|フィリピン風ガーリックライス|grain|sea|160g|oily|w19|菲律宾蒜蓉饭
-韩式泡菜炒饭|Kimchi fried rice|キムチチャーハン|grain|kr|210g|spicy acid salt oily|w19|김치볶음밥 kimchi bokkeumbap
-新加坡海南鸡饭|Singapore Hainanese chicken rice|シンガポールチキンライス|grain|sea|260g|oily salt|w20|海南鸡饭 海南鸡油饭
-泰式鸡油饭|Khao man gai|カオマンガイ|grain|sea|260g|oily salt|w20|ข้าวมันไก่ 泰式海南鸡
-马来西亚烧鸡饭|Malaysian roast chicken rice|マレーシア風ローストチキンライス|grain|sea|260g|salt oily|w20|nasi ayam panggang
-越南会安鸡饭|Hoi An chicken rice|ホイアンチキンライス|grain|sea|250g|salt|w20|cơm gà Hội An
-越南烤猪排碎米饭|Vietnamese broken rice with grilled pork|豚焼肉のコムタム|grain|sea|260g|salt|w20|cơm tấm sườn nướng 西贡碎米饭
-马来西亚椰浆饭|Malaysian nasi lemak|ナシレマッ|grain|sea|230g|spicy oily salt|w20|马来椰浆饭 参巴椰浆饭
-印尼鸡肉沙爹|Indonesian chicken satay|インドネシア風鶏のサテ|meat|sea|100g|salt|w21|sate ayam 沙嗲鸡肉串
-马来西亚牛肉沙爹|Malaysian beef satay|マレーシア風牛肉のサテ|meat|sea|100g|salt|w21|satay daging 沙嗲牛肉串
-泰式烤猪肉串|Moo ping|ムーピン|meat|sea|100g|salt oily|w21|หมูปิ้ง 泰国烤猪肉
-巴厘岛鱼肉串|Balinese fish satay|バリ風魚のサテ|fish|sea|100g|salt|w21|sate lilit ikan
-印尼山羊肉沙爹|Indonesian goat satay|ヤギ肉のサテ|meat|sea|100g|salt|w21|sate kambing
-印度黄油鸡|Butter chicken|バターチキンカレー|meat|sa|160g|oily dairy acid|w22|murgh makhani 印度奶油鸡
-印度咖喱鸡|Indian chicken curry|インド風チキンカレー|meat|sa|160g|spicy|w22|murgh kari
-果阿辣醋猪肉咖喱|Goan pork vindaloo|ポークビンダルー|meat|sa|160g|spicy acid|w22|印度酸辣猪肉
-克什米尔红咖喱羊肉|Rogan josh|ローガンジョシュ|meat|sa|160g|spicy oily|w22|印度红焖羊肉
-印度奶油奶酪咖喱|Paneer butter masala|パニールバターマサラ|veg|sa|150g|dairy oily acid|w22|印度奶豆腐咖喱
-英式印度烤鸡咖喱|Chicken tikka masala|チキンティッカマサラ|meat|eu|160g|oily dairy acid spicy|w22|马萨拉咖喱鸡
-尼泊尔番茄鸡肉咖喱|Nepalese kukhura ko masu|ネパール風チキンカレー|meat|sa|160g|spicy acid|w22|尼泊尔咖喱鸡
-印度黄扁豆咖喱|Dal tadka|ダールタドカ|veg|sa|140g|gas|w23|印度豆汤 塔卡达尔
-印度奶油黑豆咖喱|Dal makhani|ダールマカニ|veg|sa|140g|gas dairy oily|w23|黑扁豆咖喱
-印度鹰嘴豆咖喱|Chana masala|チャナマサラ|veg|sa|140g|gas spicy acid|w23|chole 咖喱鹰嘴豆
-旁遮普红腰豆咖喱|Rajma masala|ラジマカレー|veg|sa|140g|gas spicy|w23|印度红豆咖喱
-斯里兰卡椰香红扁豆|Sri Lankan parippu|スリランカ風豆カレー|veg|sa|140g|gas|w23|斯里兰卡豆咖喱 dhal curry
-印度烤馕|Plain naan|プレーンナン|grain|sa|85g||w24|印度烤饼 印度馕
-印度蒜香烤馕|Garlic naan|ガーリックナン|grain|sa|85g|dairy|w24|蒜香印度饼
-印度奶酪烤馕|Cheese naan|チーズナン|grain|sa|100g|dairy oily salt|w24|芝士馕
-印度全麦薄饼|Chapati|チャパティ|grain|sa|70g|gas|w24|印度罗蒂 roti
-印度土豆馅饼|Aloo paratha|アルーパラタ|grain|sa|110g|oily|w24|印度土豆煎饼
-马来西亚印度煎饼|Roti canai|ロティチャナイ|grain|sea|90g|oily|w24|印度飞饼 马来西亚甩饼
-斯里兰卡椰蓉薄饼|Sri Lankan pol roti|スリランカ風ココナッツロティ|grain|sa|85g||w24|斯里兰卡椰子饼
-海得拉巴鸡肉香饭|Hyderabadi chicken biryani|ハイデラバード風チキンビリヤニ|grain|sa|250g|spicy oily|w25|印度香饭 印度鸡肉焖饭
-勒克瑙羊肉香饭|Lucknowi mutton biryani|ラクナウ風マトンビリヤニ|grain|sa|250g|oily|w25|Awadhi biryani 印度羊肉饭
-印度蔬菜香饭|Vegetable pulao|野菜のプラオ|grain|sa|190g||w25|veg pulao 印度蔬菜抓饭
-巴基斯坦信德香饭|Sindhi biryani|シンド風ビリヤニ|grain|sa|250g|spicy oily|w25|信德焖饭
-阿富汗胡萝卜羊肉饭|Kabuli pulao|カブリパラオ|grain|sa|250g|oily|w25|Qabili palaw 喀布尔抓饭
-玛格丽特披萨|Margherita pizza|マルゲリータピザ|grain|eu|140g|dairy acid salt|w26|意大利披萨 玛格丽塔比萨 拿坡里披萨
-意式蒜香番茄披萨|Marinara pizza|マリナーラピザ|grain|eu|140g|acid salt|w26|pizza alla marinara 无奶酪比萨
-意式四种奶酪披萨|Four cheese pizza|クワトロフォルマッジ|grain|eu|140g|dairy oily salt|w26|quattro formaggi 芝士披萨
-意式辣香肠披萨|Pizza diavola|ディアボラピザ|grain|eu|140g|spicy processed salt dairy oily acid|w26|魔鬼披萨 salame piccante
-美式意大利辣肠披萨|Pepperoni pizza|ペパロニピザ|grain|na|140g|processed salt dairy oily acid|w26|美式腊肠披萨
-夏威夷披萨|Hawaiian pizza|ハワイアンピザ|grain|na|140g|processed salt dairy acid|w26|菠萝火腿比萨
-意式番茄意面|Spaghetti al pomodoro|トマトソーススパゲッティ|grain|eu|220g|acid|w27|意大利面 红酱意面 茄汁意粉
-博洛尼亚肉酱宽面|Tagliatelle al ragù|タリアテッレ・ボロネーゼ|grain|eu|230g|acid oily|w27|肉酱意面 Bolognese pasta
-意式辣番茄通心粉|Penne all'arrabbiata|ペンネアラビアータ|grain|eu|220g|spicy acid|w27|愤怒意面
-意式鳀鱼橄榄意面|Spaghetti alla puttanesca|プッタネスカ|grain|eu|220g|acid salt|w27|意式番茄橄榄面
-日式那不勒斯意面|Japanese Napolitan spaghetti|ナポリタンスパゲッティ|grain|jp|220g|acid processed salt|w27|日式番茄炒面
-美式番茄肉丸意面|Spaghetti and meatballs|ミートボールスパゲッティ|grain|na|250g|acid oily|w27|肉丸意粉
-菲律宾甜味意面|Filipino spaghetti|フィリピン風甘口スパゲッティ|grain|sea|230g|sugar processed salt dairy|w27|菲律宾香蕉酱意粉
-阿尔弗雷多宽面|Fettuccine Alfredo|フェットチーネアルフレード|grain|eu|200g|dairy oily salt|w28|白酱意面 奶油意面
-意式蛋黄咸肉意面|Spaghetti alla carbonara|カルボナーラ|grain|eu|210g|dairy oily salt processed raw|w28|卡邦尼 卡本尼 培根意面
-奶油蘑菇宽面|Creamy mushroom tagliatelle|きのこのクリームパスタ|grain|eu|210g|dairy oily|w28|奶油蘑菇意面
-日式明太子奶油意面|Mentaiko cream pasta|明太子クリームパスタ|grain|jp|200g|dairy salt oily raw|w28|明太子意粉
-意式蒜香橄榄油意面|Spaghetti aglio e olio|アーリオオーリオ|grain|eu|200g|oily|w28|蒜油意粉
-意式肉酱千层面|Lasagne alla bolognese|ミートラザニア|grain|eu|200g|dairy oily salt acid|w29|千层意面 lasagna 意大利千层面
-意式菠菜乳清奶酪千层面|Spinach ricotta lasagna|ほうれん草とリコッタのラザニア|grain|eu|200g|dairy oily|w29|素千层面
-希腊茄子肉末焗烤|Moussaka|ムサカ|meat|eu|180g|dairy oily acid|w29|穆萨卡 慕莎卡
-希腊肉酱焗通心粉|Pastitsio|パスティチオ|grain|eu|200g|dairy oily acid|w29|希腊千层面
-米兰藏红花烩饭|Risotto alla milanese|ミラノ風リゾット|grain|eu|200g|dairy oily salt|w30|意大利烩饭 意式炖饭
-意式牛肝菌烩饭|Porcini risotto|ポルチーニのリゾット|grain|eu|200g|dairy|w30|蘑菇烩饭 risotto ai funghi
-意式芦笋烩饭|Asparagus risotto|アスパラガスのリゾット|grain|eu|200g|dairy|w30|risotto agli asparagi
-意式海鲜烩饭|Seafood risotto|魚介のリゾット|grain|eu|220g|salt|w30|risotto ai frutti di mare 海鲜炖饭
-意式番茄烤面包|Tomato bruschetta|トマトのブルスケッタ|snack|eu|85g|acid|w31|bruschetta al pomodoro 番茄罗勒面包
-西班牙番茄面包|Pan con tomate|パンコントマテ|snack|eu|85g|acid|w31|pa amb tomàquet 加泰罗尼亚番茄面包
-意式番茄奶酪小吐司|Caprese crostini|カプレーゼのクロスティーニ|snack|eu|90g|acid dairy|w31|卡普里烤面包
-希腊克里特番茄面包|Cretan dakos|クレタ風ダコス|snack|eu|110g|acid dairy salt|w31|ντάκος
-法式黄油可颂|Butter croissant|バタークロワッサン|grain|eu|60g|dairy oily|w32|牛角包 羊角面包 可颂面包
-法式杏仁可颂|Almond croissant|アーモンドクロワッサン|sweet|eu|75g|dairy oily sugar|w32|croissant aux amandes
-法式巧克力酥包|Pain au chocolat|パンオショコラ|sweet|eu|70g|dairy oily sugar chocolate|w32|巧克力可颂
-意式甜牛角面包|Italian cornetto|イタリア風コルネット|sweet|eu|60g|dairy oily sugar|w32|意大利可颂
-法式草莓挞|French strawberry tart|いちごのタルト|sweet|eu|80g|sugar dairy oily|w33|tarte aux fraises 草莓塔
-法式柠檬挞|French lemon tart|タルトシトロン|sweet|eu|75g|sugar dairy acid oily|w33|tarte au citron 柠檬塔
-法式混合水果挞|Fresh fruit tart|フルーツタルト|sweet|eu|90g|sugar dairy oily|w33|tarte aux fruits 水果塔
-意式果酱挞|Crostata alla marmellata|ジャムのクロスタータ|sweet|eu|75g|sugar dairy oily|w33|意大利果酱派
-意式咖啡提拉米苏|Classic tiramisu|ティラミス|sweet|eu|80g|caffeine sugar dairy oily raw|w34|Tiramisù 提拉米酥
-抹茶提拉米苏|Matcha tiramisu|抹茶ティラミス|sweet|jp|80g|caffeine sugar dairy oily|w34|日式抹茶提拉米苏
-法式歌剧院蛋糕|Opera cake|オペラケーキ|sweet|eu|65g|sugar dairy oily caffeine chocolate|w34|gâteau opéra 欧培拉
-德国黑森林蛋糕|Black Forest gâteau|黒い森のケーキ|sweet|eu|80g|sugar dairy oily alcohol chocolate|w34|Schwarzwälder Kirschtorte 黑森林樱桃蛋糕
-布鲁塞尔华夫饼|Brussels waffle|ブリュッセルワッフル|sweet|eu|80g|sugar dairy|w35|比利时华夫饼 格子松饼
-列日珍珠糖华夫饼|Liège waffle|リエージュワッフル|sweet|eu|75g|sugar dairy oily|w35|gaufre de Liège
-美式蓝莓华夫饼|American blueberry waffles|ブルーベリーワッフル|sweet|na|90g|sugar dairy|w35|蓝莓格子饼
-荷兰焦糖薄饼|Stroopwafel|ストロープワッフル|sweet|eu|40g|sugar dairy oily|w35|荷兰糖浆华夫饼
-希腊乡村沙拉|Greek village salad|ギリシャ風サラダ|veg|eu|150g|acid dairy salt|w36|horiatiki 希腊沙拉 菲达奶酪沙拉
-意式番茄水牛奶酪沙拉|Caprese salad|カプレーゼ|veg|eu|140g|acid dairy|w36|insalata caprese 卡普里沙拉
-法式尼斯沙拉|Salade niçoise|ニース風サラダ|veg|eu|170g|acid salt|w36|Nicoise salad 吞拿鱼橄榄沙拉
-保加利亚牧羊人沙拉|Shopska salad|ショプスカサラダ|veg|eu|150g|acid dairy salt|w36|шопска салата
-凯撒沙拉|Caesar salad|シーザーサラダ|veg|la|140g|dairy salt oily|w36|墨西哥提华纳沙拉 罗马生菜沙拉
-希腊烤海鲈鱼|Greek grilled sea bass|ギリシャ風スズキのグリル|fish|eu|130g||w37|lavraki 地中海烤鲈鱼
-意式香草烤金头鲷|Italian baked sea bream|イタリア風鯛のオーブン焼き|fish|eu|130g||w37|orata al forno 地中海烤鱼
-葡式炭烤沙丁鱼|Portuguese grilled sardines|ポルトガル風イワシの炭火焼き|fish|eu|110g|salt|w37|sardinhas assadas
-西班牙盐焗鲷鱼|Spanish salt-baked bream|スペイン風鯛の塩釜焼き|fish|eu|130g|salt|w37|dorada a la sal
-西班牙海鲜饭|Seafood paella|魚介のパエリア|grain|eu|250g|salt|w38|paella de marisco 西班牙烩饭
-瓦伦西亚鸡兔肉饭|Valencian paella|バレンシア風パエリア|grain|eu|250g|salt gas|w38|paella valenciana 西班牙传统炖饭
-西班牙蔬菜锅饭|Vegetable paella|野菜のパエリア|grain|eu|220g||w38|paella de verduras 素食西班牙饭
-西班牙墨鱼汁饭|Arroz negro|イカ墨のパエリア|grain|eu|220g|salt|w38|arròs negre 西班牙黑饭
-西班牙土豆煎蛋饼|Spanish potato tortilla|スペイン風オムレツ|snack|eu|120g|oily|w39|tortilla de patatas 西班牙蛋饼
-意式菠菜烘蛋|Spinach frittata|ほうれん草のフリッタータ|snack|eu|120g|dairy|w39|frittata di spinaci 意式蛋饼
-法式洛林咸派|Quiche Lorraine|キッシュロレーヌ|snack|eu|100g|dairy oily salt processed|w39|法式培根蛋奶派
-意式西葫芦烘蛋|Zucchini frittata|ズッキーニのフリッタータ|snack|eu|120g||w39|frittata di zucchine
-勃艮第红酒炖牛肉|Beef bourguignon|牛肉の赤ワイン煮|meat|eu|170g|oily salt alcohol|w40|bœuf bourguignon 法式红酒炖牛肉
-爱尔兰炖羊肉|Irish lamb stew|アイリッシュシチュー|meat|eu|180g||w40|爱尔兰炖肉
-匈牙利红椒牛肉汤|Hungarian goulash soup|ハンガリー風グヤーシュ|soup|eu|250ml|salt|w40|gulyás 古拉什 红烩牛肉
-比利时啤酒炖牛肉|Flemish beef stew|牛肉のビール煮|meat|eu|170g|alcohol salt|w40|carbonnade flamande
-法式香草烤鸡|French herb roast chicken|フランス風ハーブローストチキン|meat|eu|130g||w41|poulet rôti
-葡式辣烤鸡|Piri-piri chicken|ポルトガル風ピリピリチキン|meat|eu|130g|spicy salt acid|w41|frango assado 葡萄牙烤鸡
-希腊柠檬土豆烤鸡|Greek lemon chicken with potatoes|ギリシャ風レモンチキンとポテト|meat|eu|180g|acid|w41|kotopoulo lemonato
-秘鲁炭烤鸡|Peruvian rotisserie chicken|ペルー風ローストチキン|meat|la|130g|salt|w41|pollo a la brasa
-佛罗伦萨丁骨牛排|Florentine T-bone steak|フィレンツェ風骨付きステーキ|meat|eu|150g|raw oily|w42|bistecca alla fiorentina 意式牛排
-法式黑胡椒牛排|Steak au poivre|牛ステーキの黒胡椒ソース|meat|eu|140g|dairy oily spicy|w42|法式胡椒牛扒
-美式肋眼牛排|American ribeye steak|アメリカンリブアイステーキ|meat|na|140g|oily|w42|肉眼牛排
-阿根廷西冷牛排|Argentine strip steak|アルゼンチン風サーロインステーキ|meat|la|140g|oily|w42|bife de chorizo 沙朗牛排
-德式烤香肠|German bratwurst|ドイツ風焼きソーセージ|meat|eu|90g|processed salt oily|w43|德国烤肠
-慕尼黑白香肠|Bavarian white sausage|ミュンヘンの白ソーセージ|meat|eu|90g|processed salt oily|w43|Weißwurst 德国白肠
-柏林咖喱香肠|Berlin currywurst|ベルリン風カリーヴルスト|snack|eu|100g|processed salt oily acid|w43|德国咖喱肠
-波兰烟熏香肠|Polish smoked sausage|ポーランド風燻製ソーセージ|meat|eu|80g|processed salt oily|w43|kiełbasa 波兰红肠
-维也纳炸牛排|Wiener schnitzel|ウィンナーシュニッツェル|meat|eu|120g|fried oily|w44|奥地利炸小牛排
-德式炸猪排|German pork schnitzel|ドイツ風豚カツ|meat|eu|120g|fried oily|w44|Schweineschnitzel
-日式炸猪排|Tonkatsu|とんかつ|meat|jp|115g|fried oily|w44|吉列猪扒 豚カツ
-阿根廷炸牛排|Argentine milanesa|アルゼンチン風牛カツ|meat|la|120g|fried oily|w44|米兰式炸牛肉
-澳式芝士鸡排|Chicken parmigiana|チキンパルミジャーナ|meat|oc|150g|fried oily dairy acid salt|w44|chicken parma 澳大利亚帕尔马鸡排
-英式炸鱼薯条|British fish and chips|フィッシュアンドチップス|fish|eu|180g|fried oily salt|w45|炸鳕鱼配薯条 英国炸鱼
-荷兰炸鱼块|Dutch kibbeling|オランダ風白身魚フライ|fish|eu|100g|fried oily salt|w45|荷兰炸鳕鱼
-新西兰炸鱼薯条|New Zealand fish and chips|ニュージーランド風フィッシュアンドチップス|fish|oc|180g|fried oily salt|w45|kiwi fish and chips
-丹麦炸鲽鱼排|Danish breaded plaice|デンマーク風カレイのフライ|fish|eu|110g|fried oily|w45|paneret rødspætte
-波兰土豆奶酪饺子|Potato and cheese pierogi|ポーランド風ポテトチーズ餃子|grain|eu|165g|dairy|w46|pierogi ruskie 波兰水饺
-乌克兰土豆饺子|Potato varenyky|じゃがいものヴァレーニキ|grain|eu|165g||w46|вареники 乌克兰水饺
-俄式肉馅饺子|Russian pelmeni|ペリメニ|grain|eu|170g||w46|пельмени 俄罗斯水饺
-意式菠菜乳酪饺子|Spinach ricotta ravioli|ほうれん草とリコッタのラビオリ|grain|eu|160g|dairy|w46|意大利饺子 意式云吞
-乌克兰红菜汤|Ukrainian borscht|ウクライナ風ボルシチ|soup|eu|230ml|gas acid|w47|борщ 罗宋汤 甜菜根汤
-波兰清红菜汤|Polish clear beet soup|ポーランド風赤ビーツのスープ|soup|eu|220ml|acid|w47|barszcz czerwony
-西班牙番茄冷汤|Andalusian gazpacho|ガスパチョ|soup|eu|200ml|acid|w47|安达卢西亚冷汤
-意式蔬菜汤|Minestrone|ミネストローネ|soup|eu|230ml|gas acid|w47|意大利杂菜汤 罗勒番茄蔬菜汤
-丹麦冷熏三文鱼开放三明治|Danish cold-smoked salmon smørrebrød|デンマーク風スモークサーモンのオープンサンド|grain|eu|120g|raw salt processed|w48|丹麦开放式三明治 smorrebrod
-瑞典腌鲑鱼黑麦面包|Gravlax on rye|グラブラックスのライ麦パン添え|grain|eu|120g|raw salt|w48|北欧腌三文鱼 gravad lax
-纽约熏鲑鱼贝果|New York lox bagel|サーモンとクリームチーズのベーグル|grain|na|145g|dairy raw salt|w48|奶油奶酪三文鱼贝果
-瑞典鲜虾吐司|Toast Skagen|トースト・スカーゲン|snack|eu|100g|oily salt|w48|北欧开放式虾仁三明治
-美式苹果派|American apple pie|アメリカンアップルパイ|sweet|na|85g|sugar oily dairy|w49|苹果馅饼
-奥地利苹果卷|Apple strudel|アップルシュトゥルーデル|sweet|eu|80g|sugar dairy|w49|Apfelstrudel 维也纳苹果卷
-法式焦糖翻转苹果挞|Tarte Tatin|タルトタタン|sweet|eu|80g|sugar dairy oily|w49|反烤苹果派
-荷兰苹果派|Dutch apple pie|オランダ風アップルパイ|sweet|eu|85g|sugar dairy oily|w49|appeltaart
-法式焦糖布丁|Crème caramel|クレームカラメル|sweet|eu|90g|sugar dairy|w50|焦糖鸡蛋布丁 flan
-法式焦糖烤布蕾|Crème brûlée|クレームブリュレ|sweet|eu|80g|sugar dairy oily|w50|焦糖炖蛋 法式烤布蕾
-意大利奶冻|Panna cotta|パンナコッタ|sweet|eu|85g|sugar dairy oily|w50|意式奶冻
-西班牙加泰罗尼亚奶黄|Crema catalana|クレマカタラーナ|sweet|eu|85g|sugar dairy|w50|西班牙焦糖布丁
-巴西炼乳布丁|Brazilian condensed milk pudding|ブラジル風練乳プリン|sweet|la|85g|sugar dairy|w50|pudim de leite condensado
-美式牛肉汉堡|American beef hamburger|ビーフハンバーガー|grain|na|180g|oily salt|w51|美式汉堡包 汉堡 牛肉堡
-美式芝士汉堡|Cheeseburger|チーズバーガー|grain|na|195g|oily salt dairy|w51|起司汉堡 芝士牛肉堡
-培根双层牛肉堡|Double bacon cheeseburger|ベーコンダブルチーズバーガー|grain|na|240g|oily salt processed dairy|w51|双层芝士汉堡
-美式香辣鸡腿堡|Spicy fried chicken sandwich|スパイシーフライドチキンバーガー|grain|na|180g|fried oily salt spicy|w51|香辣鸡腿汉堡 炸鸡堡
-美式黑豆素汉堡|Black bean burger|黒豆のベジバーガー|grain|na|180g|gas salt|w51|素食汉堡
-日式照烧汉堡|Teriyaki burger|てりやきバーガー|grain|jp|180g|oily salt|w51|照烧牛肉堡
-美式总汇三明治|Club sandwich|クラブハウスサンド|grain|na|180g|salt processed oily|w52|公司三文治 俱乐部三明治
-培根生菜番茄三明治|BLT sandwich|BLTサンド|grain|na|150g|processed salt acid oily|w52|Bacon lettuce tomato
-美式烤奶酪三明治|Grilled cheese sandwich|グリルドチーズサンド|grain|na|130g|dairy oily salt|w52|芝士吐司
-美式鲁本三明治|Reuben sandwich|ルーベンサンド|grain|na|175g|dairy processed salt acid gas|w52|腌牛肉酸菜三明治
-古巴烤三明治|Cuban sandwich|キューバサンド|grain|na|175g|processed dairy salt|w52|Cubano 古巴三明治
-孟菲斯烤猪肋排|Memphis dry-rub ribs|メンフィス風ポークリブ|meat|na|140g|oily salt|w53|美式烤肋排
-堪萨斯城甜酱烤肋排|Kansas City barbecue ribs|カンザスシティ風バーベキューリブ|meat|na|140g|oily salt sugar|w53|美式烧烤肋骨 BBQ ribs
-得州烟熏牛胸肉|Texas smoked brisket|テキサス風スモークブリスケット|meat|na|125g|oily salt processed|w53|德州烤牛胸肉 BBQ
-加拿大枫糖烤排骨|Canadian maple-glazed ribs|メープルシロップのスペアリブ|meat|na|140g|oily salt sugar|w53|枫糖肋排
-美式南方炸鸡|Southern fried chicken|アメリカ南部風フライドチキン|meat|na|120g|fried oily salt|w54|美式炸鸡 肯塔基风味炸鸡
-纳什维尔辣炸鸡|Nashville hot chicken|ナッシュビルホットチキン|meat|na|120g|fried oily salt spicy|w54|美式辣炸鸡
-美式水牛城辣鸡翅|Buffalo wings|バッファローウィング|meat|na|100g|fried spicy oily salt acid|w54|布法罗鸡翅 水牛城鸡翅
-韩式甜辣炸鸡|Korean yangnyeom chicken|ヤンニョムチキン|meat|kr|110g|fried spicy oily salt sugar|w54|양념치킨 韩式炸鸡
-日式唐扬鸡块|Chicken karaage|鶏の唐揚げ|meat|jp|100g|fried oily salt|w54|唐揚鸡 日式炸鸡
-美式炸鸡块|Chicken nuggets|チキンナゲット|snack|na|85g|fried oily salt processed|w54|美式鸡块
-美式鸡米花|Popcorn chicken|ポップコーンチキン|snack|na|80g|fried oily salt|w54|爆米花鸡块
-美式枫糖松饼|American pancakes with maple syrup|メープルシロップのパンケーキ|sweet|na|100g|sugar dairy|w55|美式煎饼 班戟
-蓝莓厚松饼|Blueberry pancakes|ブルーベリーパンケーキ|sweet|na|100g|sugar dairy|w55|蓝莓热香饼
-日式舒芙蕾松饼|Japanese soufflé pancakes|スフレパンケーキ|sweet|jp|100g|sugar dairy|w55|厚松饼 舒芙蕾
-澳式乳清奶酪松饼|Australian ricotta hotcakes|リコッタパンケーキ|sweet|oc|100g|sugar dairy|w55|澳洲瑞可塔松饼
-新西兰小煎饼|New Zealand pikelets|ニュージーランド風パイクレット|sweet|oc|70g|sugar dairy|w55|迷你松饼
-美式芝士通心粉|Mac and cheese|マカロニチーズ|grain|na|170g|dairy oily salt|w56|奶酪通心面 macaroni and cheese
-龙虾芝士通心粉|Lobster mac and cheese|ロブスターのマカロニチーズ|grain|na|180g|dairy oily salt|w56|龙虾焗通粉
-加拿大肉汁奶酪薯条|Canadian poutine|プーティン|snack|na|145g|fried oily salt dairy|w56|魁北克肉汁薯条 普丁
-瑞士高山奶酪通心粉|Swiss alpine macaroni|スイス風山小屋のマカロニ|grain|eu|180g|dairy oily salt|w56|Älplermagronen
-日式奶油焗通心粉|Japanese macaroni gratin|マカロニグラタン|grain|jp|180g|dairy oily salt|w56|白汁焗通粉
-美式糖霜甜甜圈|Glazed doughnut|グレーズドドーナツ|sweet|na|65g|fried oily sugar|w57|甜甜圈 唐纳滋 donut
-巧克力甜甜圈|Chocolate doughnut|チョコレートドーナツ|sweet|na|65g|fried oily sugar chocolate|w57|巧克力多拿滋
-波士顿奶油甜甜圈|Boston cream doughnut|ボストンクリームドーナツ|sweet|na|75g|fried oily sugar chocolate dairy|w57|卡仕达夹心甜甜圈
-夏威夷炸面包|Hawaiian malasada|ハワイ風マラサダ|sweet|na|70g|fried oily sugar|w57|夏威夷无孔甜甜圈
-纽约芝士蛋糕|New York cheesecake|ニューヨークチーズケーキ|sweet|na|80g|dairy sugar oily|w58|纽约重乳酪蛋糕 奶酪蛋糕
-巴斯克焦香芝士蛋糕|Basque burnt cheesecake|バスクチーズケーキ|sweet|eu|80g|dairy sugar oily|w58|巴斯克蛋糕 焦香乳酪蛋糕
-日式轻乳酪蛋糕|Japanese cotton cheesecake|スフレチーズケーキ|sweet|jp|75g|dairy sugar|w58|日式轻芝士蛋糕
-波兰乳酪蛋糕|Polish sernik|ポーランド風チーズケーキ|sweet|eu|80g|dairy sugar oily|w58|波兰芝士蛋糕
-墨西哥牧羊人猪肉塔可|Tacos al pastor|タコス・アル・パストール|grain|la|150g|spicy salt acid|w59|猪肉塔可 墨西哥卷饼 taco
-墨西哥烤牛肉塔可|Carne asada tacos|牛焼肉のタコス|grain|la|150g|salt|w59|牛肉塔可 塔克饼
-墨西哥慢炖猪肉塔可|Carnitas tacos|カルニータスのタコス|grain|la|150g|oily salt|w59|手撕猪肉塔可
-下加州炸鱼塔可|Baja fish tacos|バハ風フィッシュタコス|grain|la|160g|fried oily acid|w59|墨西哥鱼肉塔可 tacos de pescado
-墨西哥炖牛肉蘸汤塔可|Birria tacos|ビリアタコス|grain|la|160g|spicy salt oily|w59|红汤牛肉塔可
-墨西哥牛肉卷饼|Beef burrito|牛肉のブリトー|grain|la|210g|oily salt|w60|布里托 墨西哥牛肉卷
-墨西哥鸡肉卷饼|Chicken burrito|鶏肉のブリトー|grain|la|210g|salt|w60|墨西哥鸡肉卷
-墨西哥豆泥奶酪卷饼|Bean and cheese burrito|豆とチーズのブリトー|grain|la|190g|gas dairy salt|w60|素食布里托
-美式早餐卷饼|Breakfast burrito|朝食ブリトー|grain|na|180g|processed dairy salt|w60|美式鸡蛋培根卷饼
-美墨炸卷饼|Chimichanga|チミチャンガ|grain|na|180g|fried oily salt|w60|油炸布里托
-阿根廷牛肉馅饼|Argentine beef empanada|アルゼンチン風牛肉のエンパナーダ|snack|la|95g|oily|w61|empanada de carne 阿根廷烤饺
-智利牛肉橄榄馅饼|Chilean empanada de pino|チリ風牛肉とオリーブのパイ|snack|la|105g|oily salt|w61|智利肉馅饺
-哥伦比亚炸玉米馅饼|Colombian corn empanada|コロンビア風揚げエンパナーダ|snack|la|90g|fried oily|w61|empanada colombiana
-玻利维亚汤汁肉馅饼|Bolivian salteña|ボリビア風サルテーニャ|snack|la|100g|oily|w61|玻利维亚烤饺
-牙买加咖喱牛肉饼|Jamaican beef patty|ジャマイカ風ビーフパティ|snack|la|100g|spicy oily salt|w61|加勒比肉馅酥饼
-秘鲁酸橘汁腌鱼|Peruvian fish ceviche|ペルー風魚のセビーチェ|fish|la|110g|raw acid spicy|w62|ceviche de pescado 酸橘汁腌鱼生
-秘鲁酸辣生鱼薄片|Peruvian tiradito|ペルー風ティラディート|fish|la|100g|raw acid spicy|w62|秘鲁生鱼片
-墨西哥酸辣生虾|Mexican aguachile|メキシコ風アグアチレ|fish|la|100g|raw acid spicy|w62|辣椒青柠腌虾
-厄瓜多尔酸橙熟虾沙拉|Ecuadorian cooked shrimp ceviche|エクアドル風ゆでえびのセビーチェ|fish|la|120g|acid|w62|ceviche de camarón
-斐济椰奶酸橙腌鱼|Fijian kokoda|フィジー風ココンダ|fish|oc|110g|raw acid|w62|斐济生鱼沙拉
-大溪地椰汁生鱼|Tahitian poisson cru|タヒチ風ポワソンクリュ|fish|oc|110g|raw acid|w62|ia ota 塔希提椰奶生鱼
-哥斯达黎加黑豆饭|Costa Rican gallo pinto|コスタリカ風ガヨピント|grain|la|180g|gas|w63|中美洲豆饭
-古巴黑豆饭|Cuban moros y cristianos|キューバ風黒豆ご飯|grain|la|180g|gas|w63|古巴黑豆米饭
-巴西黑豆炖肉配饭|Feijoada with rice|フェイジョアーダとご飯|grain|la|240g|gas salt oily processed|w63|巴西国菜 黑豆炖肉
-波多黎各木豆饭|Arroz con gandules|プエルトリコ風キマメご飯|grain|la|180g|gas|w63|波多黎各豆饭
-牙买加椰香红豆饭|Jamaican rice and peas|ジャマイカ風ライスアンドピーズ|grain|la|180g|gas|w63|加勒比椰奶豆饭
-巴西烤牛臀盖肉|Brazilian picanha|ピッカーニャのシュラスコ|meat|la|130g|salt oily|w64|巴西烤肉 churrasco
-阿根廷炭烤牛肋排|Argentine asado de tira|アルゼンチン風牛リブの炭火焼き|meat|la|130g|salt oily|w64|阿根廷烤肉
-秘鲁烤牛心串|Peruvian anticuchos|ペルー風牛ハツの串焼き|meat|la|100g|spicy acid|w64|anticuchos de corazón
-巴西烤鸡心串|Brazilian chicken heart skewers|ブラジル風鶏ハツの串焼き|meat|la|90g|salt|w64|coração de frango
-西班牙吉事果|Spanish churros|スペイン風チュロス|sweet|eu|65g|fried oily sugar|w65|西班牙油条 吉拿棒
-墨西哥肉桂吉事果|Mexican cinnamon churros|メキシコ風シナモンチュロス|sweet|la|65g|fried oily sugar|w65|肉桂糖油条
-阿根廷焦糖奶酱吉事果|Dulce de leche churros|ドゥルセデレチェ入りチュロス|sweet|la|75g|fried oily sugar dairy|w65|牛奶糖夹心吉拿棒
-西班牙巧克力蘸吉事果|Churros con chocolate|ホットチョコレートとチュロス|sweet|eu|85g|fried oily sugar chocolate dairy|w65|巧克力吉拿棒
-黎凡特鹰嘴豆泥|Hummus|フムス|veg|me|65g|gas acid|w66|حمص hummus bi tahini 鹰嘴豆酱
-黎巴嫩烤茄泥|Lebanese baba ghanoush|ババガヌーシュ|veg|me|75g|acid|w66|بابا غنوج 中东茄子泥
-土耳其酸奶蘸酱|Haydari yogurt dip|トルコ風ヨーグルトディップ|snack|me|55g|dairy mint|w66|haydarı 土耳其蒜香酸奶酱
-希腊黄豌豆泥|Greek fava split pea purée|ギリシャ風黄えんどう豆のペースト|veg|eu|80g|gas|w66|φάβα 黄色豌豆泥
-埃及炖蚕豆|Egyptian ful medames|エジプト風そら豆煮込み|veg|af|120g|gas|w66|فول مدمس 富尔豆
-中东炸鹰嘴豆丸|Chickpea falafel|ひよこ豆のファラフェル|snack|me|80g|fried oily gas|w67|فلافل 法拉费 豆丸子
-埃及炸蚕豆丸|Egyptian taameya|エジプト風そら豆のコロッケ|snack|af|80g|fried oily gas|w67|طعمية 埃及法拉费
-黎巴嫩炸碎麦肉丸|Fried kibbeh|キッベの揚げ団子|snack|me|90g|fried oily|w67|كبة مقلية 中东橄榄形肉丸
-西非炸豇豆丸|West African akara|西アフリカ風揚げ豆団子|snack|af|80g|fried oily gas|w67|akara koose 尼日利亚豆饼
-巴西炸黑眼豆饼|Brazilian acarajé|ブラジル風アカラジェ|snack|la|90g|fried oily gas|w67|巴伊亚豆饼
-中东鸡肉沙威玛|Chicken shawarma wrap|チキンシャワルマ|grain|me|185g|salt oily|w68|شاورما دجاج 沙瓦玛 阿拉伯烤鸡肉卷
-土耳其旋转烤肉卷|Döner kebab wrap|ドネルケバブのラップサンド|grain|me|190g|salt oily|w68|döner dürüm 土耳其烤肉卷 doner
-土耳其阿达纳辣肉卷|Adana kebab wrap|アダナケバブのラップサンド|grain|me|190g|salt oily spicy|w68|Adana dürüm
-希腊皮塔烤肉卷|Greek gyros pita|ギリシャ風ギロピタ|grain|eu|190g|salt oily dairy|w68|γύρος 希腊烤肉夹饼
-中东炸豆丸皮塔饼|Falafel pita|ファラフェルピタサンド|grain|me|175g|fried oily gas|w68|鹰嘴豆丸子口袋饼
-黎巴嫩欧芹碎麦沙拉|Tabbouleh|タブレ|veg|me|120g|acid mint|w69|تبولة 塔布勒沙拉
-黎凡特脆饼蔬菜沙拉|Fattoush|ファットゥーシュ|veg|me|130g|acid mint|w69|فتوش 阿拉伯面包沙拉
-伊朗设拉子沙拉|Shirazi salad|シーラーズサラダ|veg|me|130g|acid mint|w69|سالاد شیرازی 黄瓜番茄沙拉
-土耳其细麦沙拉|Kısır|クスル|veg|me|130g|acid spicy|w69|kisir 土耳其碎麦沙拉
-摩洛哥番茄黄瓜沙拉|Moroccan tomato cucumber salad|モロッコ風トマトときゅうりのサラダ|veg|af|130g|acid|w69|salade marocaine
-土耳其开心果蜜酥|Pistachio baklava|ピスタチオのバクラヴァ|sweet|me|40g|sugar oily dairy|w70|fıstıklı baklava 巴克拉瓦 果仁蜜饼
-希腊核桃蜜酥|Greek walnut baklava|ギリシャ風くるみのバクラヴァ|sweet|eu|45g|sugar oily dairy|w70|μπακλαβάς 希腊千层酥
-黎凡特奶酪糖丝饼|Cheese knafeh|チーズのクナーファ|sweet|me|65g|sugar oily dairy|w70|كنافة 库纳法 kunafa
-埃及糖浆粗麦糕|Egyptian basbousa|エジプト風バスブーサ|sweet|af|55g|sugar oily dairy|w70|بسبوسة 粗粒小麦蛋糕
-摩洛哥咸柠檬鸡塔吉锅|Moroccan preserved lemon chicken tagine|モロッコ風塩レモンチキンタジン|meat|af|175g|salt acid|w71|塔吉锅 tajine poulet citron
-摩洛哥西梅羊肉塔吉锅|Lamb and prune tagine|ラム肉とプルーンのタジン|meat|af|175g|oily|w71|摩洛哥炖羊肉
-摩洛哥蔬菜塔吉锅|Moroccan vegetable tagine|野菜のタジン|veg|af|175g||w71|塔吉炖菜
-塞内加尔柠檬洋葱鸡|Senegalese chicken yassa|セネガル風チキンヤッサ|meat|af|160g|acid|w71|poulet yassa
-西非花生炖鸡|West African chicken maafe|西アフリカ風鶏肉のピーナッツ煮|meat|af|175g|oily|w71|mafé 花生酱炖鸡
-南非铸铁锅炖肉|South African potjiekos|南アフリカ風肉の煮込み|meat|af|180g||w71|南非三脚锅炖菜
-摩洛哥七蔬库斯库斯|Moroccan seven-vegetable couscous|モロッコ風七種の野菜のクスクス|grain|af|220g|gas|w72|古斯古斯 北非小米
-突尼斯鱼肉库斯库斯|Tunisian fish couscous|チュニジア風魚のクスクス|grain|af|235g|spicy acid|w72|couscous au poisson
-阿尔及利亚羊肉库斯库斯|Algerian lamb couscous|アルジェリア風羊肉のクスクス|grain|af|240g|gas|w72|北非羊肉粗麦饭
-黎巴嫩鸡肉珍珠库斯库斯|Lebanese chicken moghrabieh|レバノン風鶏肉のモグラビエ|grain|me|225g|gas|w72|مغربية 鹰嘴豆鸡肉珍珠面
-尼日利亚番茄香饭|Nigerian jollof rice|ナイジェリア風ジョロフライス|grain|af|210g|spicy acid|w73|西非乔洛夫饭
-加纳番茄香饭|Ghanaian jollof rice|ガーナ風ジョロフライス|grain|af|210g|spicy acid|w73|加纳乔洛夫饭
-塞内加尔鱼饭|Senegalese ceebu jën|セネガル風チェブジェン|grain|af|245g|acid salt|w73|thiéboudienne 塞内加尔番茄鱼饭
-肯尼亚斯瓦希里牛肉香饭|Kenyan beef pilau|ケニア風牛肉のピラウ|grain|af|230g||w73|东非香料抓饭
-埃及豆米通心粉|Egyptian koshari|エジプト風コシャリ|grain|af|230g|gas acid fried|w73|كشري 埃及杂烩饭
-加纳豆米饭|Ghanaian waakye|ガーナ風豆ご飯|grain|af|190g|gas|w73|加纳豇豆饭
-索马里香料米饭|Somali bariis iskukaris|ソマリア風スパイスライス|grain|af|215g||w73|索马里抓饭
-澳大利亚牛肉派|Australian meat pie|オーストラリア風ミートパイ|snack|oc|145g|oily salt|w74|澳洲肉派 澳洲牛肉馅饼
-新西兰牛肉芝士派|New Zealand steak and cheese pie|ニュージーランド風ステーキチーズパイ|snack|oc|145g|oily salt dairy|w74|新西兰奶酪肉派
-新西兰培根鸡蛋派|New Zealand bacon and egg pie|ベーコンエッグパイ|snack|oc|125g|processed oily salt|w74|新西兰咸蛋派
-澳式香肠卷|Australian sausage roll|オーストラリア風ソーセージロール|snack|oc|100g|oily salt processed|w74|澳洲酥皮肉卷
-澳式浆果蛋白霜蛋糕|Berry pavlova|ベリーのパブロバ|sweet|oc|80g|sugar dairy|w75|帕夫洛娃 巴甫洛娃
-新西兰奇异果蛋白霜蛋糕|Kiwi pavlova|キウイのパブロバ|sweet|oc|80g|sugar dairy acid|w75|猕猴桃帕芙洛娃
-澳式百香果蛋白霜蛋糕|Passion fruit pavlova|パッションフルーツのパブロバ|sweet|oc|80g|sugar dairy acid|w75|热带水果帕夫洛娃
-英式伊顿草莓奶油蛋白霜|Eton mess|イートンメス|sweet|eu|85g|sugar dairy|w75|伊顿麦斯
+c3d09e203f0251|三文鱼握寿司|Salmon nigiri|サーモンの握り寿司|fish|jp|80g|raw|w01|鲑鱼寿司 鮭 sushi sake nigiri
+9d5eba4640cd77|金枪鱼握寿司|Tuna nigiri|まぐろの握り寿司|fish|jp|80g|raw|w01|吞拿鱼寿司 鮪 maguro
+fe22ce0ba10f53|真鲷握寿司|Sea bream nigiri|鯛の握り寿司|fish|jp|80g|raw|w01|鲷鱼寿司 tai nigiri
+715159b87fc99f|熟虾握寿司|Cooked shrimp nigiri|ゆでえびの握り寿司|fish|jp|80g||w01|鲜虾寿司 ebi sushi
+c7e12968974e42|鳗鱼握寿司|Grilled eel nigiri|うなぎの握り寿司|fish|jp|80g|salt|w01|蒲烧鳗鱼寿司 unagi sushi
+18be68c5576f76|黄瓜细卷|Cucumber maki|かっぱ巻き|grain|jp|110g||w02|河童卷 kappa maki
+61ef8e68c1230b|金枪鱼细卷|Tuna maki|鉄火巻き|grain|jp|110g|raw|w02|铁火卷 tekka maki
+7d265b9224d74a|日式太卷寿司|Futomaki sushi|太巻き寿司|grain|jp|150g|salt|w02|海苔卷 寿司卷
+f0734ca702d76b|加州卷|California roll|カリフォルニアロール|grain|na|150g|processed salt|w02|蟹柳牛油果卷
+a01d9c8f2239fc|韩式紫菜包饭|Gimbap|キンパ|grain|kr|160g|salt|w02|김밥 kimbap 韩国饭卷
+c46d4317ef2d82|日式盐烤鲭鱼|Salt-grilled mackerel|さばの塩焼き|fish|jp|100g|salt|w03|盐烤青花鱼 saba shioyaki
+b39be150eca52f|鲑鱼西京烧|Saikyo miso salmon|鮭の西京焼き|fish|jp|100g|salt|w03|味噌三文鱼 saikyo yaki
+0c2b749ed60e2d|照烧鰤鱼|Yellowtail teriyaki|ぶりの照り焼き|fish|jp|100g|salt|w03|照烧油甘鱼 buri teriyaki
+c62fb61f137355|日式蒲烧鳗鱼|Kabayaki eel|うなぎの蒲焼き|fish|jp|90g|salt oily|w03|烤鳗鱼 unagi kabayaki
+fcf437a04bbf0f|炭烤秋刀鱼|Grilled Pacific saury|さんまの塩焼き|fish|jp|100g|salt|w03|盐烧秋刀鱼 sanma
+22bf0c61588bd4|鲜虾天妇罗|Shrimp tempura|海老の天ぷら|fish|jp|80g|fried oily|w04|炸虾天妇罗 天麸罗 ebi tempura
+51e3d52f9ad58a|蔬菜天妇罗|Vegetable tempura|野菜の天ぷら|veg|jp|90g|fried oily|w04|野菜天妇罗 yasai tempura
+d9c7df3a4a4f6e|日式炸虾|Ebi fry|エビフライ|fish|jp|90g|fried oily|w04|面包糠炸虾 fried shrimp
+3e3b7984a2e2e6|什锦蔬菜炸饼|Kakiage fritter|野菜のかき揚げ|snack|jp|70g|fried oily|w04|杂锦天妇罗
+9a3ce141e2f093|日式炸牡蛎|Kaki fry|カキフライ|fish|jp|80g|fried oily|w04|广岛炸生蚝 fried oysters
+5e2864882c9e8e|日式酱油拉面|Shoyu ramen|醤油ラーメン|grain|jp|350g|salt|w05|东京拉面 日式拉面
+a78bcf88006d58|博多豚骨拉面|Hakata tonkotsu ramen|博多とんこつラーメン|grain|jp|350g|salt oily|w05|猪骨拉面
+0959f4d2462210|札幌味噌拉面|Sapporo miso ramen|札幌味噌ラーメン|grain|jp|350g|salt oily|w05|味增拉面
+f13acf12d2e990|函馆盐味拉面|Hakodate shio ramen|函館塩ラーメン|grain|jp|350g|salt|w05|盐拉面
+ad811ea502077d|日式辣担担面|Japanese tantanmen|担々麺|grain|jp|350g|spicy oily salt|w05|日式担担面
+88fb98e8f25d6e|清汤乌冬面|Kake udon|かけうどん|grain|jp|320g|salt|w06|乌龙面 讃岐うどん
+9b71bede1c31d6|油豆腐乌冬面|Kitsune udon|きつねうどん|grain|jp|330g|fried salt|w06|狐乌冬 狐狸乌冬
+0d6286cc5af66d|牛肉乌冬面|Beef udon|肉うどん|grain|jp|350g|salt|w06|niku udon
+54b665e0245989|虾天妇罗乌冬面|Tempura udon|天ぷらうどん|grain|jp|350g|fried salt|w06|天妇罗乌冬
+4a040f1b99c088|鸭肉荞麦汤面|Kamo nanban soba|鴨南蛮そば|grain|jp|340g|salt|w06|日式荞麦面
+ee77d838edaddc|日式牛丼|Gyudon beef bowl|牛丼|grain|jp|270g|salt|w07|日式肥牛饭 牛肉盖饭 牛井
+dcfbdb8b93c3c9|日式亲子丼|Oyakodon chicken and egg bowl|親子丼|grain|jp|270g||w07|亲子饭 鸡蛋鸡肉盖饭
+734073089d5bd6|照烧鸡腿饭|Chicken teriyaki rice bowl|照り焼きチキン丼|grain|jp|270g|salt|w07|照烧鸡饭
+b6f5a17e88826a|日式猪排饭|Katsudon pork cutlet bowl|カツ丼|grain|jp|280g|fried oily salt|w07|炸猪扒盖饭
+37961e4dd4520d|日式鳗鱼饭|Unadon eel bowl|うな丼|grain|jp|250g|salt oily|w07|鳗鱼丼 蒲烧鳗鱼盖饭
+3d7a2acd90c828|日式鸡肉咖喱饭|Japanese chicken curry rice|チキンカレーライス|grain|jp|280g|oily salt|w08|日式咖喱 咖喱鸡饭
+b60a5660a5081b|日式牛肉咖喱饭|Japanese beef curry rice|ビーフカレーライス|grain|jp|280g|oily salt|w08|咖喱牛肉饭
+a692adc934d972|日式炸猪排咖喱饭|Katsu curry rice|カツカレー|grain|jp|300g|fried oily salt|w08|咖喱猪扒饭
+2eeeb8055a35a0|日式蔬菜咖喱饭|Japanese vegetable curry rice|野菜カレーライス|grain|jp|270g|salt|w08|野菜咖喱
+803553ca3d16e8|日式牛肉烩饭|Hayashi rice|ハヤシライス|grain|jp|280g|oily salt|w08|日式洋葱牛肉饭
+fd4fb30fcadbbd|日式葱鸡肉串|Negima yakitori|ねぎま串|meat|jp|90g|salt|w09|烤鸡肉串 烧鸟 焼き鳥
+950d4d126a40f2|日式烤鸡肉丸串|Tsukune skewers|つくね串|meat|jp|90g|salt|w09|鸡肉棒 月见鸡肉丸
+f0af8a0b45a5a6|日式烤鸡皮串|Grilled chicken skin skewers|鶏皮串|meat|jp|50g|oily salt|w09|鸡皮烧鸟 torikawa
+9a4da6631fdcd6|日式烤鸡胗串|Grilled gizzard skewers|砂肝串|meat|jp|80g|salt|w09|鸡胗烧鸟 sunagimo
+9a9aa0edbc517c|日式烤香菇串|Grilled shiitake skewers|しいたけ串焼き|veg|jp|80g||w09|椎茸串
+b8b1f8f9ce66b1|草莓大福|Strawberry daifuku|いちご大福|sweet|jp|60g|sugar|w10|草莓麻薯 ichigo daifuku
+dd33fc1822dab2|红豆大福|Red bean daifuku|あん大福|sweet|jp|60g|sugar gas|w10|豆沙麻薯 anko mochi
+c8544ffaf92017|日式蕨饼|Warabi mochi|わらび餅|sweet|jp|70g|sugar|w10|黄豆粉蕨饼
+bed811e32a7851|樱花饼|Sakura mochi|桜餅|sweet|jp|55g|sugar|w10|樱饼
+6dfbf489b4e1e4|日式糯米糍冰淇淋|Mochi ice cream|餅アイス|sweet|jp|50g|sugar dairy|w10|雪糕麻薯 糯米糍雪糕
+8e9d0d6bb8e4b4|韩式石锅拌饭|Dolsot bibimbap|石焼きビビンバ|grain|kr|280g|spicy salt|w11|돌솥비빔밥 韩国拌饭
+6d26884f0dbc60|全州拌饭|Jeonju bibimbap|全州ビビンバ|grain|kr|280g|spicy salt|w11|전주비빔밥 韩式拌饭
+4494c16aeef43c|韩式野菜拌饭|Mountain vegetable bibimbap|山菜ビビンバ|grain|kr|260g|spicy salt|w11|산채비빔밥 sanchae bibimbap
+4790aeb72a46d4|韩式生牛肉拌饭|Yukhoe bibimbap|ユッケビビンバ|grain|kr|270g|raw spicy salt|w11|육회비빔밥
+bd23be327198ad|韩式生鱼片拌饭|Hoedeopbap sashimi rice bowl|韓国風刺身ビビンバ|grain|kr|270g|raw spicy acid|w11|회덮밥
+29f056c24899fa|韩式泡菜汤|Kimchi jjigae|キムチチゲ|soup|kr|230ml|spicy salt acid gas|w12|김치찌개 泡菜锅
+f4400218f62b56|韩式嫩豆腐锅|Sundubu jjigae|スンドゥブチゲ|soup|kr|230ml|spicy salt|w12|순두부찌개 韩式豆腐汤
+434f83faa5e6d4|韩式部队锅|Budae jjigae|プデチゲ|soup|kr|260ml|spicy salt processed oily|w12|부대찌개 部队火锅 army stew
+ba0d1c6aa6a017|韩式辣牛肉汤|Yukgaejang|ユッケジャン|soup|kr|250ml|spicy salt|w12|육개장 韩式牛肉汤
+99d0bcd26169af|韩式辣鱼汤|Maeuntang|メウンタン|soup|kr|250ml|spicy salt|w12|매운탕 韩国辣鱼锅
+27a4eb11c0d53f|韩式辣炒年糕锅|Spicy tteokbokki hot pot|即席トッポッキ鍋|grain|kr|190g|spicy salt sugar|w12|즉석떡볶이 韩式炒年糕 韩国辣年糕
+483aad7e86995e|韩式烤牛肉|Beef bulgogi|プルコギ|meat|kr|120g|salt|w13|불고기 韩式烤肉
+0c264f7ef2e47d|韩式烤牛小排|Grilled beef galbi|牛カルビ焼き|meat|kr|120g|salt oily|w13|소갈비구이 韩式烤牛肋排
+8c9ffcad9f53e4|韩式烤五花肉|Samgyeopsal|サムギョプサル|meat|kr|90g|oily|w13|삼겹살 韩国烤五花
+00ca2f57c3aef6|韩式辣炒猪肉|Jeyuk bokkeum|豚肉のコチュジャン炒め|meat|kr|110g|spicy salt oily|w13|제육볶음 辣炒五花肉
+a1be50903ceea9|春川辣炒鸡排|Chuncheon dakgalbi|春川タッカルビ|meat|kr|130g|spicy salt|w13|춘천닭갈비 韩式辣炒鸡
+0b03a50146d800|韩式海鲜葱饼|Haemul pajeon|海鮮チヂミ|snack|kr|100g|oily salt|w14|해물파전 海鲜煎饼
+be5d51a11a1d4a|韩式泡菜饼|Kimchi jeon|キムチチヂミ|snack|kr|90g|spicy salt acid oily|w14|김치전 泡菜煎饼
+a54932fe0b1eda|韩式土豆煎饼|Gamjajeon|じゃがいもチヂミ|snack|kr|90g|oily|w14|감자전
+1401e7bb349c53|韩式绿豆煎饼|Bindaetteok|緑豆チヂミ|snack|kr|90g|gas oily|w14|빈대떡 绿豆饼
+b5b5467f4e67c3|大阪烧|Osaka okonomiyaki|大阪風お好み焼き|grain|jp|180g|oily salt gas|w14|日式什锦煎饼 御好烧
+cec4315262f37e|泰式鲜虾炒河粉|Shrimp pad Thai|海老のパッタイ|grain|sea|220g|salt oily acid|w15|ผัดไทยกุ้ง 泰式炒粉
+fe5fbafc910040|泰式酱油炒河粉|Pad see ew|パッシーユー|grain|sea|220g|salt oily|w15|ผัดซีอิ๊ว 泰式炒粿条
+618c95d6a75905|泰式醉汉炒面|Pad kee mao|パッキーマオ|grain|sea|220g|spicy oily salt|w15|ผัดขี้เมา drunken noodles
+173af6c2f8cd33|槟城炒粿条|Penang char kway teow|ペナン風チャークイティオ|grain|sea|220g|salt oily|w15|马来西亚炒粿条
+eee5ffabcbdfc6|印尼炒面|Mie goreng|ミーゴレン|grain|sea|220g|salt oily|w15|mee goreng 印尼炒黄面
+1ae707133aa42a|韩式炒杂菜粉丝|Japchae|チャプチェ|grain|kr|170g|salt|w15|잡채 韩式杂菜 韩式炒粉丝
+5faf85da80d60e|日式酱汁炒面|Yakisoba|ソース焼きそば|grain|jp|220g|salt oily|w15|日式炒面
+82542b0c564f95|越南熟牛肉河粉|Pho with cooked beef|牛肉のフォー|grain|sea|360g|salt|w16|phở bò chín 越南牛肉粉 pho bo
+f3e14e38395ee5|越南鸡肉河粉|Chicken pho|鶏肉のフォー|grain|sea|350g|salt|w16|phở gà pho ga
+df6d66e85803e9|越南生牛肉河粉|Rare beef pho|半生牛肉のフォー|grain|sea|360g|raw salt|w16|phở tái
+abf85ab95b213b|顺化牛肉米粉|Bun bo Hue|ブンボーフエ|grain|sea|360g|spicy salt|w16|bún bò Huế 越南顺化粉
+e861f7bd687a9b|新加坡叻沙|Singapore laksa|シンガポールラクサ|grain|sea|340g|spicy salt oily|w16|加东叻沙 Katong laksa
+8c48a86f2c56d6|泰北清迈咖喱面|Khao soi gai|カオソーイガイ|grain|sea|330g|spicy salt oily fried|w16|ข้าวซอยไก่ 清迈面
+82034043ee7d5e|越南素米粉汤|Vietnamese vegetarian noodle soup|ベトナム風精進米麺スープ|grain|sea|330g|salt|w16|bún nước chay 越南素粉
+1fada6b841e4ba|泰式绿咖喱鸡|Thai green chicken curry|鶏肉のグリーンカレー|meat|sea|170g|spicy oily salt|w17|แกงเขียวหวานไก่ 青咖喱鸡
+edcf13b8b24811|泰式红咖喱鸭|Thai red duck curry|鴨のレッドカレー|meat|sea|170g|spicy oily salt|w17|แกงเผ็ดเป็ดย่าง
+0813e569ede592|泰式黄咖喱鸡|Thai yellow chicken curry|チキンのイエローカレー|meat|sea|170g|oily salt|w17|แกงกะหรี่ไก่
+9428817f6b4952|玛莎曼牛肉咖喱|Massaman beef curry|牛肉のマッサマンカレー|meat|sea|170g|oily salt|w17|แกงมัสมั่นเนื้อ 马萨曼咖喱
+a768b63b6ef045|泰式椰奶鸡汤|Tom kha gai|トムカーガイ|soup|sea|220ml|acid spicy oily|w17|ต้มข่าไก่ 南姜椰汁鸡汤
+8df7e6e2b2d143|泰式冬阴功汤|Tom yum goong|トムヤムクン|soup|sea|220ml|acid spicy salt|w17|ต้มยำกุ้ง 泰式酸辣虾汤 冬荫功 tom yam kung
+c133fff35e7f48|柬埔寨椰香蒸鱼咖喱|Cambodian fish amok|カンボジア風魚のアモック|fish|sea|150g|oily|w17|阿莫克鱼 amok trei
+ef76d9e17be0ce|越南炸春卷|Vietnamese fried spring rolls|ベトナム風揚げ春巻き|snack|sea|80g|fried oily|w18|chả giò nem rán
+252409128fe1cc|泰式炸春卷|Thai crispy spring rolls|タイ風揚げ春巻き|snack|sea|80g|fried oily|w18|ปอเปี๊ยะทอด po pia tod
+271a230b44b14e|菲律宾肉春卷|Filipino lumpiang Shanghai|フィリピン風肉春巻き|snack|sea|80g|fried oily|w18|lumpia 菲律宾炸春卷
+797a5732b23c39|印尼三宝垄春卷|Lumpia Semarang|スマラン風春巻き|snack|sea|85g|fried oily|w18|印尼竹笋炸春卷
+c59b4e3e0d34ca|菲律宾香蕉春卷|Turon banana rolls|バナナ春巻き|sweet|sea|80g|fried oily sugar|w18|炸香蕉卷
+947bb0b81bbbde|印尼炒饭|Nasi goreng|ナシゴレン|grain|sea|220g|salt oily|w19|印尼蛋炒饭
+a3762d8d0a1729|泰式菠萝炒饭|Thai pineapple fried rice|タイ風パイナップル炒飯|grain|sea|220g|oily salt|w19|ข้าวผัดสับปะรด 凤梨炒饭
+3ad916aa796057|泰式蟹肉炒饭|Thai crab fried rice|タイ風カニ炒飯|grain|sea|220g|salt oily|w19|ข้าวผัดปู khao pad pu
+754504a7b4fefd|菲律宾蒜香炒饭|Sinangag garlic rice|フィリピン風ガーリックライス|grain|sea|160g|oily|w19|菲律宾蒜蓉饭
+70243af77c1504|韩式泡菜炒饭|Kimchi fried rice|キムチチャーハン|grain|kr|210g|spicy acid salt oily|w19|김치볶음밥 kimchi bokkeumbap
+a7df361b6726d3|新加坡海南鸡饭|Singapore Hainanese chicken rice|シンガポールチキンライス|grain|sea|260g|oily salt|w20|海南鸡饭 海南鸡油饭
+f209054bf47a42|泰式鸡油饭|Khao man gai|カオマンガイ|grain|sea|260g|oily salt|w20|ข้าวมันไก่ 泰式海南鸡
+bcb6bc6f2f1c36|马来西亚烧鸡饭|Malaysian roast chicken rice|マレーシア風ローストチキンライス|grain|sea|260g|salt oily|w20|nasi ayam panggang
+85de3bfa125b69|越南会安鸡饭|Hoi An chicken rice|ホイアンチキンライス|grain|sea|250g|salt|w20|cơm gà Hội An
+a0225d1a87c23a|越南烤猪排碎米饭|Vietnamese broken rice with grilled pork|豚焼肉のコムタム|grain|sea|260g|salt|w20|cơm tấm sườn nướng 西贡碎米饭
+90fe03bc8f5e03|马来西亚椰浆饭|Malaysian nasi lemak|ナシレマッ|grain|sea|230g|spicy oily salt|w20|马来椰浆饭 参巴椰浆饭
+33be20946b90b8|印尼鸡肉沙爹|Indonesian chicken satay|インドネシア風鶏のサテ|meat|sea|100g|salt|w21|sate ayam 沙嗲鸡肉串
+d912d6c238da45|马来西亚牛肉沙爹|Malaysian beef satay|マレーシア風牛肉のサテ|meat|sea|100g|salt|w21|satay daging 沙嗲牛肉串
+c3dd8f5781d1c5|泰式烤猪肉串|Moo ping|ムーピン|meat|sea|100g|salt oily|w21|หมูปิ้ง 泰国烤猪肉
+6a47ed057d9fcf|巴厘岛鱼肉串|Balinese fish satay|バリ風魚のサテ|fish|sea|100g|salt|w21|sate lilit ikan
+e9e4ce19ea3ef0|印尼山羊肉沙爹|Indonesian goat satay|ヤギ肉のサテ|meat|sea|100g|salt|w21|sate kambing
+a654d032577794|印度黄油鸡|Butter chicken|バターチキンカレー|meat|sa|160g|oily dairy acid|w22|murgh makhani 印度奶油鸡
+b779430c12e12c|印度咖喱鸡|Indian chicken curry|インド風チキンカレー|meat|sa|160g|spicy|w22|murgh kari
+e3da19fba25a9b|果阿辣醋猪肉咖喱|Goan pork vindaloo|ポークビンダルー|meat|sa|160g|spicy acid|w22|印度酸辣猪肉
+70a5e1d25b56ad|克什米尔红咖喱羊肉|Rogan josh|ローガンジョシュ|meat|sa|160g|spicy oily|w22|印度红焖羊肉
+793b39df430533|印度奶油奶酪咖喱|Paneer butter masala|パニールバターマサラ|veg|sa|150g|dairy oily acid|w22|印度奶豆腐咖喱
+864a0fae5a2a71|英式印度烤鸡咖喱|Chicken tikka masala|チキンティッカマサラ|meat|eu|160g|oily dairy acid spicy|w22|马萨拉咖喱鸡
+1758d3c2691575|尼泊尔番茄鸡肉咖喱|Nepalese kukhura ko masu|ネパール風チキンカレー|meat|sa|160g|spicy acid|w22|尼泊尔咖喱鸡
+93cf3e5cf15e4e|印度黄扁豆咖喱|Dal tadka|ダールタドカ|veg|sa|140g|gas|w23|印度豆汤 塔卡达尔
+0101e2c09ab843|印度奶油黑豆咖喱|Dal makhani|ダールマカニ|veg|sa|140g|gas dairy oily|w23|黑扁豆咖喱
+85b7fb6f3a0600|印度鹰嘴豆咖喱|Chana masala|チャナマサラ|veg|sa|140g|gas spicy acid|w23|chole 咖喱鹰嘴豆
+4706ff02df3fdf|旁遮普红腰豆咖喱|Rajma masala|ラジマカレー|veg|sa|140g|gas spicy|w23|印度红豆咖喱
+9aa5a9ed8ee364|斯里兰卡椰香红扁豆|Sri Lankan parippu|スリランカ風豆カレー|veg|sa|140g|gas|w23|斯里兰卡豆咖喱 dhal curry
+31884ad12863d5|印度烤馕|Plain naan|プレーンナン|grain|sa|85g||w24|印度烤饼 印度馕
+e0d69b5b6afb78|印度蒜香烤馕|Garlic naan|ガーリックナン|grain|sa|85g|dairy|w24|蒜香印度饼
+4963fcd1cd984f|印度奶酪烤馕|Cheese naan|チーズナン|grain|sa|100g|dairy oily salt|w24|芝士馕
+8e633cb8adbc76|印度全麦薄饼|Chapati|チャパティ|grain|sa|70g|gas|w24|印度罗蒂 roti
+a304b7ac86b215|印度土豆馅饼|Aloo paratha|アルーパラタ|grain|sa|110g|oily|w24|印度土豆煎饼
+5d3f1f97272acb|马来西亚印度煎饼|Roti canai|ロティチャナイ|grain|sea|90g|oily|w24|印度飞饼 马来西亚甩饼
+d2279c78950d5a|斯里兰卡椰蓉薄饼|Sri Lankan pol roti|スリランカ風ココナッツロティ|grain|sa|85g||w24|斯里兰卡椰子饼
+574c51dd7ffe67|海得拉巴鸡肉香饭|Hyderabadi chicken biryani|ハイデラバード風チキンビリヤニ|grain|sa|250g|spicy oily|w25|印度香饭 印度鸡肉焖饭
+9082a97e3d981f|勒克瑙羊肉香饭|Lucknowi mutton biryani|ラクナウ風マトンビリヤニ|grain|sa|250g|oily|w25|Awadhi biryani 印度羊肉饭
+b21d99da2f3883|印度蔬菜香饭|Vegetable pulao|野菜のプラオ|grain|sa|190g||w25|veg pulao 印度蔬菜抓饭
+67e4db96c60512|巴基斯坦信德香饭|Sindhi biryani|シンド風ビリヤニ|grain|sa|250g|spicy oily|w25|信德焖饭
+f61490dd42f8d6|阿富汗胡萝卜羊肉饭|Kabuli pulao|カブリパラオ|grain|sa|250g|oily|w25|Qabili palaw 喀布尔抓饭
+01184dc5c26b42|玛格丽特披萨|Margherita pizza|マルゲリータピザ|grain|eu|140g|dairy acid salt|w26|意大利披萨 玛格丽塔比萨 拿坡里披萨
+ad907bf71c0c8f|意式蒜香番茄披萨|Marinara pizza|マリナーラピザ|grain|eu|140g|acid salt|w26|pizza alla marinara 无奶酪比萨
+c911d9e7308a02|意式四种奶酪披萨|Four cheese pizza|クワトロフォルマッジ|grain|eu|140g|dairy oily salt|w26|quattro formaggi 芝士披萨
+53731990a3c3fd|意式辣香肠披萨|Pizza diavola|ディアボラピザ|grain|eu|140g|spicy processed salt dairy oily acid|w26|魔鬼披萨 salame piccante
+ff3e8fe1947e06|美式意大利辣肠披萨|Pepperoni pizza|ペパロニピザ|grain|na|140g|processed salt dairy oily acid|w26|美式腊肠披萨
+68f441ee5b47c0|夏威夷披萨|Hawaiian pizza|ハワイアンピザ|grain|na|140g|processed salt dairy acid|w26|菠萝火腿比萨
+c1f61b628b4a75|意式番茄意面|Spaghetti al pomodoro|トマトソーススパゲッティ|grain|eu|220g|acid|w27|意大利面 红酱意面 茄汁意粉
+359104510ed1ac|博洛尼亚肉酱宽面|Tagliatelle al ragù|タリアテッレ・ボロネーゼ|grain|eu|230g|acid oily|w27|肉酱意面 Bolognese pasta
+98de004c10bd2f|意式辣番茄通心粉|Penne all'arrabbiata|ペンネアラビアータ|grain|eu|220g|spicy acid|w27|愤怒意面
+0183fdc13151f4|意式鳀鱼橄榄意面|Spaghetti alla puttanesca|プッタネスカ|grain|eu|220g|acid salt|w27|意式番茄橄榄面
+521519e3ebff9b|日式那不勒斯意面|Japanese Napolitan spaghetti|ナポリタンスパゲッティ|grain|jp|220g|acid processed salt|w27|日式番茄炒面
+01f3e67f96c090|美式番茄肉丸意面|Spaghetti and meatballs|ミートボールスパゲッティ|grain|na|250g|acid oily|w27|肉丸意粉
+e9d5c9d0acbbe3|菲律宾甜味意面|Filipino spaghetti|フィリピン風甘口スパゲッティ|grain|sea|230g|sugar processed salt dairy|w27|菲律宾香蕉酱意粉
+d1781c7f3dbbd0|阿尔弗雷多宽面|Fettuccine Alfredo|フェットチーネアルフレード|grain|eu|200g|dairy oily salt|w28|白酱意面 奶油意面
+5c1c1123bfab6d|意式蛋黄咸肉意面|Spaghetti alla carbonara|カルボナーラ|grain|eu|210g|dairy oily salt processed raw|w28|卡邦尼 卡本尼 培根意面
+e44f9182e01831|奶油蘑菇宽面|Creamy mushroom tagliatelle|きのこのクリームパスタ|grain|eu|210g|dairy oily|w28|奶油蘑菇意面
+532ed54562e6d4|日式明太子奶油意面|Mentaiko cream pasta|明太子クリームパスタ|grain|jp|200g|dairy salt oily raw|w28|明太子意粉
+5f81f444bdcf2a|意式蒜香橄榄油意面|Spaghetti aglio e olio|アーリオオーリオ|grain|eu|200g|oily|w28|蒜油意粉
+75d42486a16771|意式肉酱千层面|Lasagne alla bolognese|ミートラザニア|grain|eu|200g|dairy oily salt acid|w29|千层意面 lasagna 意大利千层面
+b12ed1cb1bd2fa|意式菠菜乳清奶酪千层面|Spinach ricotta lasagna|ほうれん草とリコッタのラザニア|grain|eu|200g|dairy oily|w29|素千层面
+36dc84f51d441e|希腊茄子肉末焗烤|Moussaka|ムサカ|meat|eu|180g|dairy oily acid|w29|穆萨卡 慕莎卡
+a13d38b28b0a05|希腊肉酱焗通心粉|Pastitsio|パスティチオ|grain|eu|200g|dairy oily acid|w29|希腊千层面
+a34d8fae3c6f48|米兰藏红花烩饭|Risotto alla milanese|ミラノ風リゾット|grain|eu|200g|dairy oily salt|w30|意大利烩饭 意式炖饭
+bbdbfc87404c72|意式牛肝菌烩饭|Porcini risotto|ポルチーニのリゾット|grain|eu|200g|dairy|w30|蘑菇烩饭 risotto ai funghi
+c60e1a3f4363a4|意式芦笋烩饭|Asparagus risotto|アスパラガスのリゾット|grain|eu|200g|dairy|w30|risotto agli asparagi
+153b8c2f54d9c2|意式海鲜烩饭|Seafood risotto|魚介のリゾット|grain|eu|220g|salt|w30|risotto ai frutti di mare 海鲜炖饭
+62638df6280b71|意式番茄烤面包|Tomato bruschetta|トマトのブルスケッタ|snack|eu|85g|acid|w31|bruschetta al pomodoro 番茄罗勒面包
+5c6397e61a653a|西班牙番茄面包|Pan con tomate|パンコントマテ|snack|eu|85g|acid|w31|pa amb tomàquet 加泰罗尼亚番茄面包
+88fab126256848|意式番茄奶酪小吐司|Caprese crostini|カプレーゼのクロスティーニ|snack|eu|90g|acid dairy|w31|卡普里烤面包
+e7d6a66e9de198|希腊克里特番茄面包|Cretan dakos|クレタ風ダコス|snack|eu|110g|acid dairy salt|w31|ντάκος
+23fc4bbad9cfed|法式黄油可颂|Butter croissant|バタークロワッサン|grain|eu|60g|dairy oily|w32|牛角包 羊角面包 可颂面包
+998bfba270c0bd|法式杏仁可颂|Almond croissant|アーモンドクロワッサン|sweet|eu|75g|dairy oily sugar|w32|croissant aux amandes
+10882c5ed67430|法式巧克力酥包|Pain au chocolat|パンオショコラ|sweet|eu|70g|dairy oily sugar chocolate|w32|巧克力可颂
+133f229ebd2031|意式甜牛角面包|Italian cornetto|イタリア風コルネット|sweet|eu|60g|dairy oily sugar|w32|意大利可颂
+952dfebdcf7685|法式草莓挞|French strawberry tart|いちごのタルト|sweet|eu|80g|sugar dairy oily|w33|tarte aux fraises 草莓塔
+693571cf1fa4b7|法式柠檬挞|French lemon tart|タルトシトロン|sweet|eu|75g|sugar dairy acid oily|w33|tarte au citron 柠檬塔
+8baeb45f365726|法式混合水果挞|Fresh fruit tart|フルーツタルト|sweet|eu|90g|sugar dairy oily|w33|tarte aux fruits 水果塔
+79f20ff2a87ed8|意式果酱挞|Crostata alla marmellata|ジャムのクロスタータ|sweet|eu|75g|sugar dairy oily|w33|意大利果酱派
+21e9abeecded16|意式咖啡提拉米苏|Classic tiramisu|ティラミス|sweet|eu|80g|caffeine sugar dairy oily raw|w34|Tiramisù 提拉米酥
+fdc154edfc8a5d|抹茶提拉米苏|Matcha tiramisu|抹茶ティラミス|sweet|jp|80g|caffeine sugar dairy oily|w34|日式抹茶提拉米苏
+05686157c86d0b|法式歌剧院蛋糕|Opera cake|オペラケーキ|sweet|eu|65g|sugar dairy oily caffeine chocolate|w34|gâteau opéra 欧培拉
+98ceafbc904f69|德国黑森林蛋糕|Black Forest gâteau|黒い森のケーキ|sweet|eu|80g|sugar dairy oily alcohol chocolate|w34|Schwarzwälder Kirschtorte 黑森林樱桃蛋糕
+479d343d4ee8cc|布鲁塞尔华夫饼|Brussels waffle|ブリュッセルワッフル|sweet|eu|80g|sugar dairy|w35|比利时华夫饼 格子松饼
+1f4d1c9c05bd62|列日珍珠糖华夫饼|Liège waffle|リエージュワッフル|sweet|eu|75g|sugar dairy oily|w35|gaufre de Liège
+238db9039fc38e|美式蓝莓华夫饼|American blueberry waffles|ブルーベリーワッフル|sweet|na|90g|sugar dairy|w35|蓝莓格子饼
+cab5547b7b422e|荷兰焦糖薄饼|Stroopwafel|ストロープワッフル|sweet|eu|40g|sugar dairy oily|w35|荷兰糖浆华夫饼
+91fd0d6fed1169|希腊乡村沙拉|Greek village salad|ギリシャ風サラダ|veg|eu|150g|acid dairy salt|w36|horiatiki 希腊沙拉 菲达奶酪沙拉
+6d311e3ad4e058|意式番茄水牛奶酪沙拉|Caprese salad|カプレーゼ|veg|eu|140g|acid dairy|w36|insalata caprese 卡普里沙拉
+c046fabe17a711|法式尼斯沙拉|Salade niçoise|ニース風サラダ|veg|eu|170g|acid salt|w36|Nicoise salad 吞拿鱼橄榄沙拉
+e4d559bf96a91e|保加利亚牧羊人沙拉|Shopska salad|ショプスカサラダ|veg|eu|150g|acid dairy salt|w36|шопска салата
+2fcfff80e1b665|凯撒沙拉|Caesar salad|シーザーサラダ|veg|la|140g|dairy salt oily|w36|墨西哥提华纳沙拉 罗马生菜沙拉
+5a3ec6b91c036b|希腊烤海鲈鱼|Greek grilled sea bass|ギリシャ風スズキのグリル|fish|eu|130g||w37|lavraki 地中海烤鲈鱼
+3bd2693a8df5bc|意式香草烤金头鲷|Italian baked sea bream|イタリア風鯛のオーブン焼き|fish|eu|130g||w37|orata al forno 地中海烤鱼
+a4ba6f2a21ff50|葡式炭烤沙丁鱼|Portuguese grilled sardines|ポルトガル風イワシの炭火焼き|fish|eu|110g|salt|w37|sardinhas assadas
+770c95f606436d|西班牙盐焗鲷鱼|Spanish salt-baked bream|スペイン風鯛の塩釜焼き|fish|eu|130g|salt|w37|dorada a la sal
+6488a4871619c9|西班牙海鲜饭|Seafood paella|魚介のパエリア|grain|eu|250g|salt|w38|paella de marisco 西班牙烩饭
+8ca0b81c9a88bb|瓦伦西亚鸡兔肉饭|Valencian paella|バレンシア風パエリア|grain|eu|250g|salt gas|w38|paella valenciana 西班牙传统炖饭
+05125ec8cbb9ee|西班牙蔬菜锅饭|Vegetable paella|野菜のパエリア|grain|eu|220g||w38|paella de verduras 素食西班牙饭
+df6317429f2135|西班牙墨鱼汁饭|Arroz negro|イカ墨のパエリア|grain|eu|220g|salt|w38|arròs negre 西班牙黑饭
+ed347f6ef67df9|西班牙土豆煎蛋饼|Spanish potato tortilla|スペイン風オムレツ|snack|eu|120g|oily|w39|tortilla de patatas 西班牙蛋饼
+259757c5a1ed3b|意式菠菜烘蛋|Spinach frittata|ほうれん草のフリッタータ|snack|eu|120g|dairy|w39|frittata di spinaci 意式蛋饼
+34399ff9d6cd71|法式洛林咸派|Quiche Lorraine|キッシュロレーヌ|snack|eu|100g|dairy oily salt processed|w39|法式培根蛋奶派
+412fba49944a93|意式西葫芦烘蛋|Zucchini frittata|ズッキーニのフリッタータ|snack|eu|120g||w39|frittata di zucchine
+3bbfca72490332|勃艮第红酒炖牛肉|Beef bourguignon|牛肉の赤ワイン煮|meat|eu|170g|oily salt alcohol|w40|bœuf bourguignon 法式红酒炖牛肉
+29e05bd3fd9bc2|爱尔兰炖羊肉|Irish lamb stew|アイリッシュシチュー|meat|eu|180g||w40|爱尔兰炖肉
+69ec4b2e0badb8|匈牙利红椒牛肉汤|Hungarian goulash soup|ハンガリー風グヤーシュ|soup|eu|250ml|salt|w40|gulyás 古拉什 红烩牛肉
+9bb57132ab6002|比利时啤酒炖牛肉|Flemish beef stew|牛肉のビール煮|meat|eu|170g|alcohol salt|w40|carbonnade flamande
+becca8f3167bc3|法式香草烤鸡|French herb roast chicken|フランス風ハーブローストチキン|meat|eu|130g||w41|poulet rôti
+1239e01fdd4d56|葡式辣烤鸡|Piri-piri chicken|ポルトガル風ピリピリチキン|meat|eu|130g|spicy salt acid|w41|frango assado 葡萄牙烤鸡
+8bfcf6774cf170|希腊柠檬土豆烤鸡|Greek lemon chicken with potatoes|ギリシャ風レモンチキンとポテト|meat|eu|180g|acid|w41|kotopoulo lemonato
+6a6926cf191060|秘鲁炭烤鸡|Peruvian rotisserie chicken|ペルー風ローストチキン|meat|la|130g|salt|w41|pollo a la brasa
+1ffc9ebcf70c0f|佛罗伦萨丁骨牛排|Florentine T-bone steak|フィレンツェ風骨付きステーキ|meat|eu|150g|raw oily|w42|bistecca alla fiorentina 意式牛排
+4d4ce9aa9ff1d2|法式黑胡椒牛排|Steak au poivre|牛ステーキの黒胡椒ソース|meat|eu|140g|dairy oily spicy|w42|法式胡椒牛扒
+7524de5ee02901|美式肋眼牛排|American ribeye steak|アメリカンリブアイステーキ|meat|na|140g|oily|w42|肉眼牛排
+678ba8f68c7910|阿根廷西冷牛排|Argentine strip steak|アルゼンチン風サーロインステーキ|meat|la|140g|oily|w42|bife de chorizo 沙朗牛排
+6cf3225e10f287|德式烤香肠|German bratwurst|ドイツ風焼きソーセージ|meat|eu|90g|processed salt oily|w43|德国烤肠
+db2da4afc378da|慕尼黑白香肠|Bavarian white sausage|ミュンヘンの白ソーセージ|meat|eu|90g|processed salt oily|w43|Weißwurst 德国白肠
+24006c61582e4d|柏林咖喱香肠|Berlin currywurst|ベルリン風カリーヴルスト|snack|eu|100g|processed salt oily acid|w43|德国咖喱肠
+a955c5c0ee0d16|波兰烟熏香肠|Polish smoked sausage|ポーランド風燻製ソーセージ|meat|eu|80g|processed salt oily|w43|kiełbasa 波兰红肠
+271559bf76bea6|维也纳炸牛排|Wiener schnitzel|ウィンナーシュニッツェル|meat|eu|120g|fried oily|w44|奥地利炸小牛排
+e9f1884ce140e8|德式炸猪排|German pork schnitzel|ドイツ風豚カツ|meat|eu|120g|fried oily|w44|Schweineschnitzel
+2e347c86732a48|日式炸猪排|Tonkatsu|とんかつ|meat|jp|115g|fried oily|w44|吉列猪扒 豚カツ
+3dbbadead427c9|阿根廷炸牛排|Argentine milanesa|アルゼンチン風牛カツ|meat|la|120g|fried oily|w44|米兰式炸牛肉
+c07e4f6931ddeb|澳式芝士鸡排|Chicken parmigiana|チキンパルミジャーナ|meat|oc|150g|fried oily dairy acid salt|w44|chicken parma 澳大利亚帕尔马鸡排
+b92014767d03e7|英式炸鱼薯条|British fish and chips|フィッシュアンドチップス|fish|eu|180g|fried oily salt|w45|炸鳕鱼配薯条 英国炸鱼
+c6f6be4b031b0e|荷兰炸鱼块|Dutch kibbeling|オランダ風白身魚フライ|fish|eu|100g|fried oily salt|w45|荷兰炸鳕鱼
+ef76026bb87f56|新西兰炸鱼薯条|New Zealand fish and chips|ニュージーランド風フィッシュアンドチップス|fish|oc|180g|fried oily salt|w45|kiwi fish and chips
+bbe80d47201177|丹麦炸鲽鱼排|Danish breaded plaice|デンマーク風カレイのフライ|fish|eu|110g|fried oily|w45|paneret rødspætte
+021e9853a73b07|波兰土豆奶酪饺子|Potato and cheese pierogi|ポーランド風ポテトチーズ餃子|grain|eu|165g|dairy|w46|pierogi ruskie 波兰水饺
+d8b8d4efbbe427|乌克兰土豆饺子|Potato varenyky|じゃがいものヴァレーニキ|grain|eu|165g||w46|вареники 乌克兰水饺
+b6f9c74d6a808e|俄式肉馅饺子|Russian pelmeni|ペリメニ|grain|eu|170g||w46|пельмени 俄罗斯水饺
+6ae58789aeffcc|意式菠菜乳酪饺子|Spinach ricotta ravioli|ほうれん草とリコッタのラビオリ|grain|eu|160g|dairy|w46|意大利饺子 意式云吞
+d2294f16876502|乌克兰红菜汤|Ukrainian borscht|ウクライナ風ボルシチ|soup|eu|230ml|gas acid|w47|борщ 罗宋汤 甜菜根汤
+e673472ff18ad8|波兰清红菜汤|Polish clear beet soup|ポーランド風赤ビーツのスープ|soup|eu|220ml|acid|w47|barszcz czerwony
+7c0e516710d84e|西班牙番茄冷汤|Andalusian gazpacho|ガスパチョ|soup|eu|200ml|acid|w47|安达卢西亚冷汤
+7654f52892f617|意式蔬菜汤|Minestrone|ミネストローネ|soup|eu|230ml|gas acid|w47|意大利杂菜汤 罗勒番茄蔬菜汤
+f8fe5a23b75c03|丹麦冷熏三文鱼开放三明治|Danish cold-smoked salmon smørrebrød|デンマーク風スモークサーモンのオープンサンド|grain|eu|120g|raw salt processed|w48|丹麦开放式三明治 smorrebrod
+9ec39d35cce5f8|瑞典腌鲑鱼黑麦面包|Gravlax on rye|グラブラックスのライ麦パン添え|grain|eu|120g|raw salt|w48|北欧腌三文鱼 gravad lax
+0241479ebfe003|纽约熏鲑鱼贝果|New York lox bagel|サーモンとクリームチーズのベーグル|grain|na|145g|dairy raw salt|w48|奶油奶酪三文鱼贝果
+3e1f13be06fd92|瑞典鲜虾吐司|Toast Skagen|トースト・スカーゲン|snack|eu|100g|oily salt|w48|北欧开放式虾仁三明治
+ce7a649490518d|美式苹果派|American apple pie|アメリカンアップルパイ|sweet|na|85g|sugar oily dairy|w49|苹果馅饼
+596a0c844c0210|奥地利苹果卷|Apple strudel|アップルシュトゥルーデル|sweet|eu|80g|sugar dairy|w49|Apfelstrudel 维也纳苹果卷
+bbe399799b7bbf|法式焦糖翻转苹果挞|Tarte Tatin|タルトタタン|sweet|eu|80g|sugar dairy oily|w49|反烤苹果派
+60e5dda65b87ac|荷兰苹果派|Dutch apple pie|オランダ風アップルパイ|sweet|eu|85g|sugar dairy oily|w49|appeltaart
+1cd5e30036ccf0|法式焦糖布丁|Crème caramel|クレームカラメル|sweet|eu|90g|sugar dairy|w50|焦糖鸡蛋布丁 flan
+482199b7ac021d|法式焦糖烤布蕾|Crème brûlée|クレームブリュレ|sweet|eu|80g|sugar dairy oily|w50|焦糖炖蛋 法式烤布蕾
+23b83a8604a430|意大利奶冻|Panna cotta|パンナコッタ|sweet|eu|85g|sugar dairy oily|w50|意式奶冻
+3a22a00659d01c|西班牙加泰罗尼亚奶黄|Crema catalana|クレマカタラーナ|sweet|eu|85g|sugar dairy|w50|西班牙焦糖布丁
+7fbf0d5ff01fe8|巴西炼乳布丁|Brazilian condensed milk pudding|ブラジル風練乳プリン|sweet|la|85g|sugar dairy|w50|pudim de leite condensado
+f35e58fdfa2647|美式牛肉汉堡|American beef hamburger|ビーフハンバーガー|grain|na|180g|oily salt|w51|美式汉堡包 汉堡 牛肉堡
+5023ee8fc23a51|美式芝士汉堡|Cheeseburger|チーズバーガー|grain|na|195g|oily salt dairy|w51|起司汉堡 芝士牛肉堡
+50c850132b3b01|培根双层牛肉堡|Double bacon cheeseburger|ベーコンダブルチーズバーガー|grain|na|240g|oily salt processed dairy|w51|双层芝士汉堡
+83b224a392cad8|美式香辣鸡腿堡|Spicy fried chicken sandwich|スパイシーフライドチキンバーガー|grain|na|180g|fried oily salt spicy|w51|香辣鸡腿汉堡 炸鸡堡
+f724beadc33900|美式黑豆素汉堡|Black bean burger|黒豆のベジバーガー|grain|na|180g|gas salt|w51|素食汉堡
+5c98448f2da505|日式照烧汉堡|Teriyaki burger|てりやきバーガー|grain|jp|180g|oily salt|w51|照烧牛肉堡
+160f9864db5247|美式总汇三明治|Club sandwich|クラブハウスサンド|grain|na|180g|salt processed oily|w52|公司三文治 俱乐部三明治
+69cf0392071558|培根生菜番茄三明治|BLT sandwich|BLTサンド|grain|na|150g|processed salt acid oily|w52|Bacon lettuce tomato
+93635913d56815|美式烤奶酪三明治|Grilled cheese sandwich|グリルドチーズサンド|grain|na|130g|dairy oily salt|w52|芝士吐司
+60080fd90f04e6|美式鲁本三明治|Reuben sandwich|ルーベンサンド|grain|na|175g|dairy processed salt acid gas|w52|腌牛肉酸菜三明治
+7dfe15aa89d083|古巴烤三明治|Cuban sandwich|キューバサンド|grain|na|175g|processed dairy salt|w52|Cubano 古巴三明治
+f6af583fd874dd|孟菲斯烤猪肋排|Memphis dry-rub ribs|メンフィス風ポークリブ|meat|na|140g|oily salt|w53|美式烤肋排
+0c0f5dcaeea627|堪萨斯城甜酱烤肋排|Kansas City barbecue ribs|カンザスシティ風バーベキューリブ|meat|na|140g|oily salt sugar|w53|美式烧烤肋骨 BBQ ribs
+61cbf2e2317fef|得州烟熏牛胸肉|Texas smoked brisket|テキサス風スモークブリスケット|meat|na|125g|oily salt processed|w53|德州烤牛胸肉 BBQ
+c68975a2b77e41|加拿大枫糖烤排骨|Canadian maple-glazed ribs|メープルシロップのスペアリブ|meat|na|140g|oily salt sugar|w53|枫糖肋排
+83a5368b2cc3f4|美式南方炸鸡|Southern fried chicken|アメリカ南部風フライドチキン|meat|na|120g|fried oily salt|w54|美式炸鸡 肯塔基风味炸鸡
+134a5ca38a3e04|纳什维尔辣炸鸡|Nashville hot chicken|ナッシュビルホットチキン|meat|na|120g|fried oily salt spicy|w54|美式辣炸鸡
+d4b57d73182d6a|美式水牛城辣鸡翅|Buffalo wings|バッファローウィング|meat|na|100g|fried spicy oily salt acid|w54|布法罗鸡翅 水牛城鸡翅
+e2d3587adcfe3d|韩式甜辣炸鸡|Korean yangnyeom chicken|ヤンニョムチキン|meat|kr|110g|fried spicy oily salt sugar|w54|양념치킨 韩式炸鸡
+4ab497938db5e5|日式唐扬鸡块|Chicken karaage|鶏の唐揚げ|meat|jp|100g|fried oily salt|w54|唐揚鸡 日式炸鸡
+77cb4697f4cb99|美式炸鸡块|Chicken nuggets|チキンナゲット|snack|na|85g|fried oily salt processed|w54|美式鸡块
+eef0111700acd9|美式鸡米花|Popcorn chicken|ポップコーンチキン|snack|na|80g|fried oily salt|w54|爆米花鸡块
+9ba5d3136c9694|美式枫糖松饼|American pancakes with maple syrup|メープルシロップのパンケーキ|sweet|na|100g|sugar dairy|w55|美式煎饼 班戟
+712f2e382ad479|蓝莓厚松饼|Blueberry pancakes|ブルーベリーパンケーキ|sweet|na|100g|sugar dairy|w55|蓝莓热香饼
+4febdd3edd11b0|日式舒芙蕾松饼|Japanese soufflé pancakes|スフレパンケーキ|sweet|jp|100g|sugar dairy|w55|厚松饼 舒芙蕾
+595c8993100082|澳式乳清奶酪松饼|Australian ricotta hotcakes|リコッタパンケーキ|sweet|oc|100g|sugar dairy|w55|澳洲瑞可塔松饼
+9e10782fd45923|新西兰小煎饼|New Zealand pikelets|ニュージーランド風パイクレット|sweet|oc|70g|sugar dairy|w55|迷你松饼
+a434c226d92efb|美式芝士通心粉|Mac and cheese|マカロニチーズ|grain|na|170g|dairy oily salt|w56|奶酪通心面 macaroni and cheese
+e70df7276e1b75|龙虾芝士通心粉|Lobster mac and cheese|ロブスターのマカロニチーズ|grain|na|180g|dairy oily salt|w56|龙虾焗通粉
+cb1abf55bd9d61|加拿大肉汁奶酪薯条|Canadian poutine|プーティン|snack|na|145g|fried oily salt dairy|w56|魁北克肉汁薯条 普丁
+9d49e23ab70abc|瑞士高山奶酪通心粉|Swiss alpine macaroni|スイス風山小屋のマカロニ|grain|eu|180g|dairy oily salt|w56|Älplermagronen
+f6a7b2928c99e5|日式奶油焗通心粉|Japanese macaroni gratin|マカロニグラタン|grain|jp|180g|dairy oily salt|w56|白汁焗通粉
+0fc546db1fb7c3|美式糖霜甜甜圈|Glazed doughnut|グレーズドドーナツ|sweet|na|65g|fried oily sugar|w57|甜甜圈 唐纳滋 donut
+e4f05250747e1a|巧克力甜甜圈|Chocolate doughnut|チョコレートドーナツ|sweet|na|65g|fried oily sugar chocolate|w57|巧克力多拿滋
+dfe32191ab2cb0|波士顿奶油甜甜圈|Boston cream doughnut|ボストンクリームドーナツ|sweet|na|75g|fried oily sugar chocolate dairy|w57|卡仕达夹心甜甜圈
+b77b3b0c6e9878|夏威夷炸面包|Hawaiian malasada|ハワイ風マラサダ|sweet|na|70g|fried oily sugar|w57|夏威夷无孔甜甜圈
+6706f0d42cdc9d|纽约芝士蛋糕|New York cheesecake|ニューヨークチーズケーキ|sweet|na|80g|dairy sugar oily|w58|纽约重乳酪蛋糕 奶酪蛋糕
+b4852e62fd4827|巴斯克焦香芝士蛋糕|Basque burnt cheesecake|バスクチーズケーキ|sweet|eu|80g|dairy sugar oily|w58|巴斯克蛋糕 焦香乳酪蛋糕
+8befb302ae18a2|日式轻乳酪蛋糕|Japanese cotton cheesecake|スフレチーズケーキ|sweet|jp|75g|dairy sugar|w58|日式轻芝士蛋糕
+dab7daab6cde9b|波兰乳酪蛋糕|Polish sernik|ポーランド風チーズケーキ|sweet|eu|80g|dairy sugar oily|w58|波兰芝士蛋糕
+a2482783ff4fd9|墨西哥牧羊人猪肉塔可|Tacos al pastor|タコス・アル・パストール|grain|la|150g|spicy salt acid|w59|猪肉塔可 墨西哥卷饼 taco
+88e38474f13abd|墨西哥烤牛肉塔可|Carne asada tacos|牛焼肉のタコス|grain|la|150g|salt|w59|牛肉塔可 塔克饼
+2864e212e232b4|墨西哥慢炖猪肉塔可|Carnitas tacos|カルニータスのタコス|grain|la|150g|oily salt|w59|手撕猪肉塔可
+299384d4ec399d|下加州炸鱼塔可|Baja fish tacos|バハ風フィッシュタコス|grain|la|160g|fried oily acid|w59|墨西哥鱼肉塔可 tacos de pescado
+cb5258dbd0f8a5|墨西哥炖牛肉蘸汤塔可|Birria tacos|ビリアタコス|grain|la|160g|spicy salt oily|w59|红汤牛肉塔可
+0bfdbda3f4aa9a|墨西哥牛肉卷饼|Beef burrito|牛肉のブリトー|grain|la|210g|oily salt|w60|布里托 墨西哥牛肉卷
+5f6ae5550d6f93|墨西哥鸡肉卷饼|Chicken burrito|鶏肉のブリトー|grain|la|210g|salt|w60|墨西哥鸡肉卷
+93691adda780f3|墨西哥豆泥奶酪卷饼|Bean and cheese burrito|豆とチーズのブリトー|grain|la|190g|gas dairy salt|w60|素食布里托
+460431d14c3764|美式早餐卷饼|Breakfast burrito|朝食ブリトー|grain|na|180g|processed dairy salt|w60|美式鸡蛋培根卷饼
+aa59b168e76149|美墨炸卷饼|Chimichanga|チミチャンガ|grain|na|180g|fried oily salt|w60|油炸布里托
+abe36c0e7e6bc3|阿根廷牛肉馅饼|Argentine beef empanada|アルゼンチン風牛肉のエンパナーダ|snack|la|95g|oily|w61|empanada de carne 阿根廷烤饺
+c5be1497fd63e7|智利牛肉橄榄馅饼|Chilean empanada de pino|チリ風牛肉とオリーブのパイ|snack|la|105g|oily salt|w61|智利肉馅饺
+8bed6bd459ddb7|哥伦比亚炸玉米馅饼|Colombian corn empanada|コロンビア風揚げエンパナーダ|snack|la|90g|fried oily|w61|empanada colombiana
+0b00a1c5d6aec7|玻利维亚汤汁肉馅饼|Bolivian salteña|ボリビア風サルテーニャ|snack|la|100g|oily|w61|玻利维亚烤饺
+467bafcace16fb|牙买加咖喱牛肉饼|Jamaican beef patty|ジャマイカ風ビーフパティ|snack|la|100g|spicy oily salt|w61|加勒比肉馅酥饼
+170be0160c1441|秘鲁酸橘汁腌鱼|Peruvian fish ceviche|ペルー風魚のセビーチェ|fish|la|110g|raw acid spicy|w62|ceviche de pescado 酸橘汁腌鱼生
+ca139bb79b4bc4|秘鲁酸辣生鱼薄片|Peruvian tiradito|ペルー風ティラディート|fish|la|100g|raw acid spicy|w62|秘鲁生鱼片
+12b008d1b4c5c2|墨西哥酸辣生虾|Mexican aguachile|メキシコ風アグアチレ|fish|la|100g|raw acid spicy|w62|辣椒青柠腌虾
+76323b9885fc26|厄瓜多尔酸橙熟虾沙拉|Ecuadorian cooked shrimp ceviche|エクアドル風ゆでえびのセビーチェ|fish|la|120g|acid|w62|ceviche de camarón
+caca2e66fcbd78|斐济椰奶酸橙腌鱼|Fijian kokoda|フィジー風ココンダ|fish|oc|110g|raw acid|w62|斐济生鱼沙拉
+b34430fcc7667a|大溪地椰汁生鱼|Tahitian poisson cru|タヒチ風ポワソンクリュ|fish|oc|110g|raw acid|w62|ia ota 塔希提椰奶生鱼
+01d8f8aa397008|哥斯达黎加黑豆饭|Costa Rican gallo pinto|コスタリカ風ガヨピント|grain|la|180g|gas|w63|中美洲豆饭
+8167acea9ddd96|古巴黑豆饭|Cuban moros y cristianos|キューバ風黒豆ご飯|grain|la|180g|gas|w63|古巴黑豆米饭
+80d69817c264a5|巴西黑豆炖肉配饭|Feijoada with rice|フェイジョアーダとご飯|grain|la|240g|gas salt oily processed|w63|巴西国菜 黑豆炖肉
+fd36956574032f|波多黎各木豆饭|Arroz con gandules|プエルトリコ風キマメご飯|grain|la|180g|gas|w63|波多黎各豆饭
+6eb8aaa96afd79|牙买加椰香红豆饭|Jamaican rice and peas|ジャマイカ風ライスアンドピーズ|grain|la|180g|gas|w63|加勒比椰奶豆饭
+bf67d39e6b225a|巴西烤牛臀盖肉|Brazilian picanha|ピッカーニャのシュラスコ|meat|la|130g|salt oily|w64|巴西烤肉 churrasco
+46e2629c340c4a|阿根廷炭烤牛肋排|Argentine asado de tira|アルゼンチン風牛リブの炭火焼き|meat|la|130g|salt oily|w64|阿根廷烤肉
+f136514bc241cf|秘鲁烤牛心串|Peruvian anticuchos|ペルー風牛ハツの串焼き|meat|la|100g|spicy acid|w64|anticuchos de corazón
+acd7c2ece5b376|巴西烤鸡心串|Brazilian chicken heart skewers|ブラジル風鶏ハツの串焼き|meat|la|90g|salt|w64|coração de frango
+37b8eb6226d2d3|西班牙吉事果|Spanish churros|スペイン風チュロス|sweet|eu|65g|fried oily sugar|w65|西班牙油条 吉拿棒
+15bb0bd6491d1a|墨西哥肉桂吉事果|Mexican cinnamon churros|メキシコ風シナモンチュロス|sweet|la|65g|fried oily sugar|w65|肉桂糖油条
+bfd761681fbf0d|阿根廷焦糖奶酱吉事果|Dulce de leche churros|ドゥルセデレチェ入りチュロス|sweet|la|75g|fried oily sugar dairy|w65|牛奶糖夹心吉拿棒
+86e6788646144e|西班牙巧克力蘸吉事果|Churros con chocolate|ホットチョコレートとチュロス|sweet|eu|85g|fried oily sugar chocolate dairy|w65|巧克力吉拿棒
+5167c310e53051|黎凡特鹰嘴豆泥|Hummus|フムス|veg|me|65g|gas acid|w66|حمص hummus bi tahini 鹰嘴豆酱
+95060e712506df|黎巴嫩烤茄泥|Lebanese baba ghanoush|ババガヌーシュ|veg|me|75g|acid|w66|بابا غنوج 中东茄子泥
+cbc27236402b5f|土耳其酸奶蘸酱|Haydari yogurt dip|トルコ風ヨーグルトディップ|snack|me|55g|dairy mint|w66|haydarı 土耳其蒜香酸奶酱
+9b4300b3ffc6e3|希腊黄豌豆泥|Greek fava split pea purée|ギリシャ風黄えんどう豆のペースト|veg|eu|80g|gas|w66|φάβα 黄色豌豆泥
+0b0a0da370cb65|埃及炖蚕豆|Egyptian ful medames|エジプト風そら豆煮込み|veg|af|120g|gas|w66|فول مدمس 富尔豆
+f856d9949dc858|中东炸鹰嘴豆丸|Chickpea falafel|ひよこ豆のファラフェル|snack|me|80g|fried oily gas|w67|فلافل 法拉费 豆丸子
+78c529e8daf3c7|埃及炸蚕豆丸|Egyptian taameya|エジプト風そら豆のコロッケ|snack|af|80g|fried oily gas|w67|طعمية 埃及法拉费
+74393b41513a36|黎巴嫩炸碎麦肉丸|Fried kibbeh|キッベの揚げ団子|snack|me|90g|fried oily|w67|كبة مقلية 中东橄榄形肉丸
+62ee20ca0491d9|西非炸豇豆丸|West African akara|西アフリカ風揚げ豆団子|snack|af|80g|fried oily gas|w67|akara koose 尼日利亚豆饼
+861dfecc359c27|巴西炸黑眼豆饼|Brazilian acarajé|ブラジル風アカラジェ|snack|la|90g|fried oily gas|w67|巴伊亚豆饼
+0552110eee4940|中东鸡肉沙威玛|Chicken shawarma wrap|チキンシャワルマ|grain|me|185g|salt oily|w68|شاورما دجاج 沙瓦玛 阿拉伯烤鸡肉卷
+cb7819cb7b4d31|土耳其旋转烤肉卷|Döner kebab wrap|ドネルケバブのラップサンド|grain|me|190g|salt oily|w68|döner dürüm 土耳其烤肉卷 doner
+dce8941fa98aa1|土耳其阿达纳辣肉卷|Adana kebab wrap|アダナケバブのラップサンド|grain|me|190g|salt oily spicy|w68|Adana dürüm
+ab21bf123920d8|希腊皮塔烤肉卷|Greek gyros pita|ギリシャ風ギロピタ|grain|eu|190g|salt oily dairy|w68|γύρος 希腊烤肉夹饼
+931db06b603284|中东炸豆丸皮塔饼|Falafel pita|ファラフェルピタサンド|grain|me|175g|fried oily gas|w68|鹰嘴豆丸子口袋饼
+ed39c803e181ed|黎巴嫩欧芹碎麦沙拉|Tabbouleh|タブレ|veg|me|120g|acid mint|w69|تبولة 塔布勒沙拉
+a3571d4c49fb53|黎凡特脆饼蔬菜沙拉|Fattoush|ファットゥーシュ|veg|me|130g|acid mint|w69|فتوش 阿拉伯面包沙拉
+982eddd5b9dcf6|伊朗设拉子沙拉|Shirazi salad|シーラーズサラダ|veg|me|130g|acid mint|w69|سالاد شیرازی 黄瓜番茄沙拉
+e6da62f5fcdb9d|土耳其细麦沙拉|Kısır|クスル|veg|me|130g|acid spicy|w69|kisir 土耳其碎麦沙拉
+4e98e1c992ce44|摩洛哥番茄黄瓜沙拉|Moroccan tomato cucumber salad|モロッコ風トマトときゅうりのサラダ|veg|af|130g|acid|w69|salade marocaine
+582f2ad90c4bb2|土耳其开心果蜜酥|Pistachio baklava|ピスタチオのバクラヴァ|sweet|me|40g|sugar oily dairy|w70|fıstıklı baklava 巴克拉瓦 果仁蜜饼
+d975adaa15bbab|希腊核桃蜜酥|Greek walnut baklava|ギリシャ風くるみのバクラヴァ|sweet|eu|45g|sugar oily dairy|w70|μπακλαβάς 希腊千层酥
+b2bea6bc9e4ff8|黎凡特奶酪糖丝饼|Cheese knafeh|チーズのクナーファ|sweet|me|65g|sugar oily dairy|w70|كنافة 库纳法 kunafa
+f11f28d7ed4b11|埃及糖浆粗麦糕|Egyptian basbousa|エジプト風バスブーサ|sweet|af|55g|sugar oily dairy|w70|بسبوسة 粗粒小麦蛋糕
+9f097707456039|摩洛哥咸柠檬鸡塔吉锅|Moroccan preserved lemon chicken tagine|モロッコ風塩レモンチキンタジン|meat|af|175g|salt acid|w71|塔吉锅 tajine poulet citron
+27f0b9cfcd14c4|摩洛哥西梅羊肉塔吉锅|Lamb and prune tagine|ラム肉とプルーンのタジン|meat|af|175g|oily|w71|摩洛哥炖羊肉
+2ebe25139bc950|摩洛哥蔬菜塔吉锅|Moroccan vegetable tagine|野菜のタジン|veg|af|175g||w71|塔吉炖菜
+45463482b1f23b|塞内加尔柠檬洋葱鸡|Senegalese chicken yassa|セネガル風チキンヤッサ|meat|af|160g|acid|w71|poulet yassa
+0a1e4d34d204ea|西非花生炖鸡|West African chicken maafe|西アフリカ風鶏肉のピーナッツ煮|meat|af|175g|oily|w71|mafé 花生酱炖鸡
+051446111a8167|南非铸铁锅炖肉|South African potjiekos|南アフリカ風肉の煮込み|meat|af|180g||w71|南非三脚锅炖菜
+8afc204b4e267b|摩洛哥七蔬库斯库斯|Moroccan seven-vegetable couscous|モロッコ風七種の野菜のクスクス|grain|af|220g|gas|w72|古斯古斯 北非小米
+a6de1fd3a561a7|突尼斯鱼肉库斯库斯|Tunisian fish couscous|チュニジア風魚のクスクス|grain|af|235g|spicy acid|w72|couscous au poisson
+910f7fc6a52e2f|阿尔及利亚羊肉库斯库斯|Algerian lamb couscous|アルジェリア風羊肉のクスクス|grain|af|240g|gas|w72|北非羊肉粗麦饭
+ac7f8a2293a204|黎巴嫩鸡肉珍珠库斯库斯|Lebanese chicken moghrabieh|レバノン風鶏肉のモグラビエ|grain|me|225g|gas|w72|مغربية 鹰嘴豆鸡肉珍珠面
+50d0ae84d77622|尼日利亚番茄香饭|Nigerian jollof rice|ナイジェリア風ジョロフライス|grain|af|210g|spicy acid|w73|西非乔洛夫饭
+89a5d5bff3affc|加纳番茄香饭|Ghanaian jollof rice|ガーナ風ジョロフライス|grain|af|210g|spicy acid|w73|加纳乔洛夫饭
+4f325c13210d5a|塞内加尔鱼饭|Senegalese ceebu jën|セネガル風チェブジェン|grain|af|245g|acid salt|w73|thiéboudienne 塞内加尔番茄鱼饭
+ced2f07f72facd|肯尼亚斯瓦希里牛肉香饭|Kenyan beef pilau|ケニア風牛肉のピラウ|grain|af|230g||w73|东非香料抓饭
+24658fb310ef7a|埃及豆米通心粉|Egyptian koshari|エジプト風コシャリ|grain|af|230g|gas acid fried|w73|كشري 埃及杂烩饭
+9f3ab144adfbca|加纳豆米饭|Ghanaian waakye|ガーナ風豆ご飯|grain|af|190g|gas|w73|加纳豇豆饭
+8ce9d69a6005e2|索马里香料米饭|Somali bariis iskukaris|ソマリア風スパイスライス|grain|af|215g||w73|索马里抓饭
+45f938ed8d6263|澳大利亚牛肉派|Australian meat pie|オーストラリア風ミートパイ|snack|oc|145g|oily salt|w74|澳洲肉派 澳洲牛肉馅饼
+2e82f04a9ea4b7|新西兰牛肉芝士派|New Zealand steak and cheese pie|ニュージーランド風ステーキチーズパイ|snack|oc|145g|oily salt dairy|w74|新西兰奶酪肉派
+0b155a08c348c6|新西兰培根鸡蛋派|New Zealand bacon and egg pie|ベーコンエッグパイ|snack|oc|125g|processed oily salt|w74|新西兰咸蛋派
+b33639cea4aa78|澳式香肠卷|Australian sausage roll|オーストラリア風ソーセージロール|snack|oc|100g|oily salt processed|w74|澳洲酥皮肉卷
+2d46d8c0b14bdf|澳式浆果蛋白霜蛋糕|Berry pavlova|ベリーのパブロバ|sweet|oc|80g|sugar dairy|w75|帕夫洛娃 巴甫洛娃
+aed90296a74e4c|新西兰奇异果蛋白霜蛋糕|Kiwi pavlova|キウイのパブロバ|sweet|oc|80g|sugar dairy acid|w75|猕猴桃帕芙洛娃
+46d689e112778e|澳式百香果蛋白霜蛋糕|Passion fruit pavlova|パッションフルーツのパブロバ|sweet|oc|80g|sugar dairy acid|w75|热带水果帕夫洛娃
+239e2b6f5b03e2|英式伊顿草莓奶油蛋白霜|Eton mess|イートンメス|sweet|eu|85g|sugar dairy|w75|伊顿麦斯

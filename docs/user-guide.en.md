@@ -9,8 +9,8 @@
 ## Check a drink at the store
 
 1. Search “Nescafé latte” or choose **Groceries → All categories → Store coffee**. Match the variety and read **What to check**.
-2. Use your own label. For example, a hypothetical drink lists 5 g of sugar per 100 ml. Select **Sugar**, enter a label basis of 100, a label value of 5 and an amount of 250 ml. The calculated total is **12.5 g**.
-3. If the label gives amounts per 30 g serving, use 30 as the basis and enter your portion in grams too. Check g versus mg. Leave sugar blank when only carbs are listed. Formulations vary by market, size and date.
+2. Use your own label. For example, a hypothetical drink lists 5 g of sugar per 100 ml. Select **Sugar**, choose Per 100 ml, a label value of 5 and an amount of 250 ml. The calculated total is **12.5 g**.
+3. If the label gives amounts per 30 g serving, select Per serving and enter 30 g and enter your portion in grams too. Check g versus mg. Leave sugar blank when only carbs are listed. Formulations vary by market, size and date.
 
 ## Find a meal
 
@@ -24,6 +24,14 @@
 Try “Pork rib soup”. Tap **Recipe** on the card or **View recipe** in the details. Choose 1–8 servings, check off each step and watch a tutorial where available. Under **Recipes**, filter by ingredient, meal, favorites or **15 min or less**.
 
 Choose **Plan meal** from the recipe or entry. The **Meal planner** marks breakfast, lunch, dinner and snacks with colored dots. Select a holiday for a dish idea. **Fill empty meals** keeps existing plans for that day. Log how you felt after eating. Edit your schedule in **My routine**. Holiday markers are calendar dates. Check local notices for days off.
+
+Use **Copy link** in a food entry to share just the food ID. For energy, select kJ or kcal to see both units. Re-enter the amount when changing between mass and volume.
+
+Preview empty meals and swap individual suggestions before saving. **Undo** reverses the latest addition. The **Weekly shopping list** totals one serving per recipe per meal from Monday to Sunday. Changing servings in the recipe view does not affect the list. Other foods show meal counts. Checkmarks are saved by week.
+
+## Backup & restore
+
+Open the profile menu to export a JSON file. Keep the file private. On another device, choose the file and review the counts. Restoring replaces the current records, so export those first. Refresh older tabs after upgrading.
 
 Preferences, exclusions, favorites, progress, plans and personal notes stay in this browser for this site. Data does not sync across devices, domains or ports. Clearing site data removes it.
 

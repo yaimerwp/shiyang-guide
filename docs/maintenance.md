@@ -15,15 +15,15 @@ npm start
 
 ## 数据和图片
 
-`catalog/` 下的 UTF-8 文本每行一条，前九个字段使用竖线分隔。
+`catalog/` 下的 UTF-8 文本每行一条，前十个字段使用竖线分隔。
 
 ```text
-中文名|English|日本語|分类|地区|份量|特征|图片编号|检索别名
+固定ID|中文名|English|日本語|分类|地区|份量|特征|图片编号|检索别名
 ```
 
-分类、地区、标签与频率在 [model.js](../public/model.js) 定义。常见配方只标注已知特征，空字段不代表无过敏原。份量使用整数克或毫升。图片位于 `public/photos/`，编号与文件名一致。中文名的散列作为条目标识符，修改中文名需要同时考虑已有收藏、日历和管理配置的迁移。
+分类、地区、标签与频率在 [model.js](../public/model.js) 定义。常见配方只标注已知特征，空字段不代表无过敏原。份量使用整数克或毫升。图片位于 `public/photos/`，编号与文件名一致。1.3 起首列固定为 14 位小写十六进制 ID，已保留所有旧编号。新增食物可用 `node -p "require('node:crypto').randomBytes(7).toString('hex')"` 生成，改名或移动条目时保留原 ID。改中文名后同步检查首页推荐、搜索别名、节日推荐和自动填餐中的名称引用。
 
-商超条目在 [market.txt](../catalog/market.txt)，第十列使用 `shelves` 中的货架分类。建议份量与等级按同类配方估计。标签值由访客从实物抄录，默认不填。换算按「标签标注含量 × 实际食用量 ÷ 标签基准量」，分子与分母使用同一种重量或体积单位。商品示例可参考[雀巢](https://www.nestle.com.cn/media/pressreleases/20210304-nestle-launches-new-ready-to-drink-product-sakura-souffle-smoovlatte-in-china)、[农夫山泉](https://www.nongfuspring.com/mobile/goods/detail-all.html?id=1&pid=2)、[雪碧](https://www.coca-cola.com/cn/zh/brands/sprite)、[芬达](https://www.coca-cola.com/cn/zh/brands/fanta)和[亿滋](https://www.mondelezinternational.com/china/)。产品名供检索，不代表与品牌存在合作关系，实际配方和在售情况请向厂商确认。
+商超条目在 [market.txt](../catalog/market.txt)，第十一列使用 `shelves` 中的货架分类。建议份量与等级按同类配方估计。标签值由访客从实物抄录，默认不填。换算按「标签标注含量 × 实际食用量 ÷ 标签基准量」，分子与分母使用同一种重量或体积单位。商品示例可参考[雀巢](https://www.nestle.com.cn/media/pressreleases/20210304-nestle-launches-new-ready-to-drink-product-sakura-souffle-smoovlatte-in-china)、[农夫山泉](https://www.nongfuspring.com/mobile/goods/detail-all.html?id=1&pid=2)、[雪碧](https://www.coca-cola.com/cn/zh/brands/sprite)、[芬达](https://www.coca-cola.com/cn/zh/brands/fanta)和[亿滋](https://www.mondelezinternational.com/china/)。产品名供检索，不代表与品牌存在合作关系，实际配方和在售情况请向厂商确认。
 
 目前有 100 种基础食物、639 道中华餐饮、369 道世界料理、322 条常规饮品和 325 条商超记录。商超记录含 158 条饮品。总数为 1,755，其中饮品 480 条。分类数允许交叉。350 张同类示意图及封面详见[生成提示词](image-prompts.md)。线性图标沿用 [Lucide 许可](../public/LUCIDE-LICENSE.txt)。
 
@@ -37,9 +37,21 @@ npm start
 
 ## 菜谱与教学视频
 
-[recipes.js](../public/recipes.js) 以百科的中文名关联食谱。每道菜依次填写预计分钟数、餐次、单人份食材用量和三语步骤。原材料名称保存在 `pantry` 中，公制单位与按个计数的食材分别显示。调整步骤顺序时要考虑已有勾选进度。
+[recipes.js](../public/recipes.js) 以百科的固定 ID 关联食谱，行首注释保留菜名方便检索。每道菜依次填写预计分钟数、餐次、单人份食材用量和三语步骤。原材料名称保存在 `pantry` 中，公制单位与按个计数的食材分别显示。调整步骤顺序时要考虑已有勾选进度。
 
 在自托管版的「食物管理」中搜索已有菜谱的菜名，点铅笔图标，填写「教学视频链接」并保存。仅接受不带账号密码的 HTTPS 网址。访客打开菜谱后可点击「观看教学视频」，由新标签页打开原视频。留空或清空链接会隐藏按钮。默认不附视频，网站不托管视频文件，管理端保存的链接仅在当前部署生效。具体操作见[后台管理](admin.md)。
+
+## 本地存档与浏览器验收
+
+[records.js](../public/records.js) 沿用 `shiyang-v1`，以读取时的快照为基线，对每个收藏、忌口、步骤、日期餐次、作息 ID 和购物勾选分别合并。保存时在 Web Locks 锁内读最新值，整批以一次本地写入提交。缺少 Web Locks 时使用 IndexedDB 同一对象仓库的读写事务排队。同一餐次或作息的冲突会中止本次提交。旧版页面仍使用旧逻辑，升级后请刷新所有标签页。自托管端状态接口失败时显示只读基础目录，重试会重新检查后台配置。
+
+浏览器验收可另装 Playwright。先启动待测站点，再运行以下命令，将 URL 替换成静态版或自托管版地址。测试使用隔离的浏览器上下文。
+
+```sh
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+node scripts/browser-check.mjs http://127.0.0.1:8787/
+```
 
 ## 应用更新
 

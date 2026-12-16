@@ -1,325 +1,325 @@
-乐事原味薯片|Lay’s Classic chips|レイズ クラシック|snack|world|25g|salt fried processed|p01|乐事薯片 lays 百事 原味薯片|crisps
-乐事黄瓜味薯片|Lay’s Cucumber chips|レイズ きゅうり味|snack|world|25g|salt fried processed|p01|乐事薯片 黄瓜味|crisps
-乐事番茄味薯片|Lay’s Tomato chips|レイズ トマト味|snack|world|25g|salt fried processed|p01|乐事薯片 番茄味|crisps
-品客原味薯片|Pringles Original|プリングルズ オリジナル|snack|world|25g|salt fried processed|p01|品客薯片 罐装薯片|crisps
-品客酸奶油洋葱味薯片|Pringles Sour Cream & Onion|プリングルズ サワークリーム＆オニオン|snack|world|25g|salt fried processed dairy sugar|p01|品客薯片 酸奶油|crisps
-可比克原味薯片|Copico Original chips|コピコ ポテトチップス|snack|world|25g|salt fried processed|p01|可比克薯片|crisps
-卡乐比薄盐薯片|Calbee Lightly Salted chips|カルビー ポテトチップス うすしお味|snack|world|25g|salt fried processed|p01|卡乐比薯片|crisps
-波浪厚切薯片|Ridged potato chips|厚切りポテトチップス|snack|world|25g|salt fried processed|p01|波浪薯片 厚切 乐事大波浪|crisps
-袋装蔬菜脆片（油炸）|Fried vegetable chips|揚げ野菜チップス|snack|world|25g|salt fried processed|p01|蔬果干 果蔬脆片 香菇脆 秋葵脆|crisps
-薯条三兄弟|Jaga Pokkuru potato sticks|じゃがポックル|snack|world|25g|salt fried processed|p02|卡乐比 北海道 袋装薯条|crisps
-卡乐比薯条杯|Calbee Jagarico|じゃがりこ|snack|world|25g|salt fried processed|p02|薯条杯 卡乐比薯条|crisps
-上好佳鲜虾条|Oishi prawn crackers|オーイシ えびスナック|snack|world|25g|salt fried processed|p02|虾条 膨化食品|crisps
-卡乐比虾条|Calbee shrimp chips|かっぱえびせん|snack|world|25g|salt fried processed|p02|虾条|crisps
-奇多芝士玉米棒|Cheetos Crunchy cheese snacks|チートス チーズ味|snack|world|25g|salt fried processed dairy|p02|奇多 玉米棒 膨化食品|crisps
-咪咪虾条|Mimi prawn snacks|ミミ えびスナック|snack|world|25g|salt fried processed|p02|咪咪虾味条|crisps
-好多鱼饼干|Orion Marine Boy crackers|お魚型スナック|snack|world|25g|salt fried processed|p02|好丽友好多鱼 膨化饼干|crisps
-多力多滋芝士玉米片|Doritos Nacho Cheese|ドリトス ナチョチーズ味|snack|world|25g|salt fried processed dairy|p03|多力多滋 玉米片|crisps
-原味玉米脆片|Salted tortilla chips|塩味トルティーヤチップス|snack|world|25g|salt fried processed|p03|墨西哥玉米片 corn chips|crisps
-锅巴（袋装）|Bagged crispy rice crusts|袋入りおこげ|snack|world|25g|salt fried processed|p03|小米锅巴 大米锅巴|crisps
-蟹黄味蚕豆|Crab roe flavored broad beans|カニみそ風味のそら豆|snack|world|25g|salt fried processed|p03|甘源 蚕豆 酥豆|crisps
-袋装咸味爆米花|Bagged salted popcorn|塩味ポップコーン|snack|world|25g|salt oily|p04|影院 微波爆米花|crisps
-焦糖爆米花|Caramel popcorn|キャラメルポップコーン|snack|world|25g|sugar oily|p04|袋装爆米花 电影院爆米花|crisps
-奶油爆米花|Sweet butter popcorn|バターポップコーン|snack|world|25g|sugar oily|p04|微波爆米花|crisps
-旺旺雪饼|Want Want frosted rice crackers|ワンワン 雪餅|snack|world|25g|salt sugar processed|p05|旺旺雪米饼|crisps
-旺旺仙贝|Want Want senbei|ワンワン せんべい|snack|world|25g|salt sugar processed|p05|旺旺大礼包|crisps
-米老头米棒|Milaotou puffed rice bars|ミーラオトウ おこし|snack|world|25g|salt sugar processed|p05|米老头米通|crisps
-夹心米果|Filled puffed rice rolls|クリーム入り米菓|snack|world|25g|salt sugar processed|p05|糙米卷 米饼 能量棒|crisps
-奥利奥原味夹心饼干|Oreo Original|オレオ バニラクリーム|snack|world|25g|sugar oily chocolate|p06|奥利奥饼干 奥利奥原味 oreo cookies|biscuits
-奥利奥双层夹心饼干|Oreo Double Stuf|オレオ ダブルクリーム|snack|world|25g|sugar oily chocolate|p06|奥利奥饼干 双层夹心|biscuits
-奥利奥巧克力味饼干|Oreo Chocolate Creme|オレオ チョコクリーム|snack|world|25g|sugar oily chocolate|p06|奥利奥饼干|biscuits
-趣多多巧克力曲奇|Chips Ahoy! cookies|チップスアホイ チョコチップクッキー|snack|world|25g|sugar oily chocolate|p06|趣多多饼干 亿滋|biscuits
-格力高百奇巧克力棒|Pocky Chocolate|ポッキー チョコレート|snack|world|25g|sugar oily chocolate|p07|百奇饼干棒 格力高 pocky|biscuits
-格力高百醇巧克力味|Pejoy Chocolate|ペジョイ チョコレート|snack|world|25g|sugar oily chocolate|p07|百醇饼干棒|biscuits
-明治欣欣杯巧克力味|Meiji Yan Yan Chocolate|明治 ヤンヤンつけボー|snack|world|25g|sugar oily chocolate|p07|蘸酱饼干 巧克力棒|biscuits
-太平梳打饼干|Pacific soda crackers|パシフィック ソーダクラッカー|snack|world|25g|salt oily processed|p08|太平苏打饼干 太平饼干|biscuits
-乐之咸饼干|Ritz Original crackers|リッツ クラッカー|snack|world|25g|salt oily processed|p08|乐之饼干 丽滋|biscuits
-金鱼切达芝士饼干|Goldfish Cheddar crackers|ゴールドフィッシュ チェダー|snack|world|25g|salt oily processed dairy|p08|金鱼饼干|biscuits
-闲趣原味饼干|TUC Original crackers|タック オリジナル|snack|world|25g|salt oily processed|p08|咸味饼干|biscuits
-无蔗糖苏打饼干|No-sucrose soda crackers|ショ糖不使用クラッカー|snack|world|25g|salt oily processed|p08|无糖饼干 代糖饼干|biscuits
-麦维他原味消化饼|McVitie’s Original Digestives|マクビティ ダイジェスティブ|snack|world|25g|sugar oily|c74|麦维他饼干 麦维他消化饼|biscuits
-谷优消化饼干|Gullón digestive biscuits|グリョン ダイジェスティブ|snack|world|25g|sugar oily|c74|谷优饼干|biscuits
-丹麦蓝罐曲奇|Kjeldsens butter cookies|ケルセン バタークッキー|snack|world|25g|sugar oily|c74|蓝罐饼干 丹麦曲奇|biscuits
-皇冠丹麦曲奇|Danisa butter cookies|ダニサ バタークッキー|snack|world|25g|sugar oily|c74|皇冠曲奇 丹麦曲奇|biscuits
-莲花焦糖饼干|Lotus Biscoff|ロータス ビスコフ|snack|world|25g|sugar oily|c74|比利时焦糖饼 咖啡饼干|biscuits
-动物造型饼干|Animal biscuits|どうぶつビスケット|snack|world|25g|sugar oily|c74|动物饼干|biscuits
-雀巢奇巧巧克力威化|Nestlé KitKat|キットカット|snack|world|25g|sugar oily chocolate|p09|奇巧饼干 kit kat|biscuits
-雀巢脆脆鲨|Nestlé Shark wafer|ネスレ シャークウエハース|snack|world|25g|sugar oily chocolate|p09|脆脆鲨威化饼干|biscuits
-莱家榛子威化|Loacker Napolitaner|ローカー ナポリターナ|snack|world|25g|sugar oily chocolate|p09|莱家威化饼干|biscuits
-健达缤纷乐|Kinder Bueno|キンダー ブエノ|snack|world|25g|sugar oily chocolate|p09|费列罗 威化棒|biscuits
-哈瑞宝金熊软糖|Haribo Goldbears|ハリボー ゴールドベア|snack|world|15g|sugar|p11|小熊软糖 gummy|candy
-悠哈果汁软糖|UHA fruit gummies|UHA 果汁グミ|snack|world|15g|sugar|p11|悠哈软糖 味觉糖|candy
-明治果汁软糖|Meiji fruit gummies|明治 果汁グミ|snack|world|15g|sugar|p11|明治软糖|candy
-酸砂软糖|Sour gummy candy|サワーグミ|snack|world|15g|sugar|p11|酸糖 酸条|candy
-果冻杯（含糖）|Sweetened jelly cup|加糖カップゼリー|snack|world|15g|sugar|p11|喜之郎果冻 蒟蒻 果冻布丁|candy
-山楂卷（加糖）|Sweetened hawthorn rolls|サンザシロール|snack|world|15g|sugar|p11|果丹皮 山楂片|candy
-德芙丝滑牛奶巧克力|Dove Milk Chocolate|ダヴ ミルクチョコ|snack|world|15g|sugar oily chocolate dairy|p12|德芙巧克力|candy
-德芙香浓黑巧克力|Dove Dark Chocolate|ダヴ ダークチョコ|snack|world|15g|sugar oily chocolate|p12|德芙巧克力 黑巧|candy
-好时牛奶巧克力|Hershey’s Milk Chocolate|ハーシー ミルクチョコ|snack|world|15g|sugar oily chocolate dairy|p12|好时巧克力|candy
-士力架花生巧克力棒|Snickers Original|スニッカーズ|snack|world|15g|sugar oily chocolate|p12|士力架 能量棒|candy
-费列罗榛果巧克力|Ferrero Rocher|フェレロ ロシェ|snack|world|15g|sugar oily chocolate|p12|金莎 费列罗巧克力|candy
-瑞士莲软心牛奶巧克力|Lindt Lindor Milk|リンツ リンドール ミルク|snack|world|15g|sugar oily chocolate dairy|p12|瑞士莲巧克力|candy
-明治牛奶巧克力|Meiji Milk Chocolate|明治 ミルクチョコレート|snack|world|15g|sugar oily chocolate dairy|p12|明治巧克力|candy
-M&M’s 牛奶巧克力豆|M&M’s Milk Chocolate|M&M’s ミルクチョコ|snack|world|15g|sugar oily chocolate dairy|p12|m豆 巧克力豆|candy
-高可可黑巧克力（85%）|85% dark chocolate|カカオ85%チョコ|snack|world|15g|sugar oily chocolate|p12|高纯度黑巧 85黑巧|candy
-大白兔奶糖|White Rabbit creamy candy|大白兎ミルクキャンディ|snack|world|10g|sugar dairy|p13|奶糖 兔子糖|candy
-阿尔卑斯牛奶糖|Alpenliebe milk candy|アルペンリーベ ミルクキャンディ|snack|world|10g|sugar dairy|p13|棒棒糖|candy
-徐福记酥心糖|Hsu Fu Chi peanut candy|シュー・フー・チー ピーナッツ菓子|snack|world|10g|sugar|p13|花生酥糖|candy
-曼妥思水果糖|Mentos Fruit|メントス フルーツ|snack|world|10g|sugar|p13|果味糖|candy
-不二家棒棒糖|Fujiya lollipop|不二家 ポップキャンディ|snack|world|10g|sugar|p13|水果棒棒糖|candy
-木糖醇薄荷口香糖|Xylitol mint gum|キシリトールミントガム|snack|world|5g|mint gas|p13|益达 绿箭 无糖口香糖 糖醇|candy
-无糖薄荷糖（糖醇）|Sugar-free mint drops with polyols|糖アルコール入りミントタブレット|snack|world|5g|mint gas|p13|薄荷糖 曼妥思 润喉糖|candy
-每日坚果（原味）|Plain daily nut mix|素焼きミックスナッツ|snack|world|20g||p14|沃隆 三只松鼠 每日坚果|fruitNut
-混合坚果果干包|Mixed nuts & dried fruit pack|ナッツとドライフルーツの小袋|snack|world|20g||p14|每日坚果 佳沃 百草味 良品铺子|fruitNut
-原味开心果仁|Unsalted pistachio kernels|無塩ピスタチオ|snack|world|20g||p14|开心果|fruitNut
-原味夏威夷果仁|Plain macadamia nuts|無塩マカダミアナッツ|snack|world|20g||p14|澳洲坚果|fruitNut
-原味碧根果仁|Plain pecans|素焼きピーカンナッツ|snack|world|20g||p14|美国山核桃 碧根果|fruitNut
-盐焗腰果|Salt-roasted cashews|塩味カシューナッツ|snack|world|20g|salt|p14|咸味坚果|fruitNut
-盐焗开心果|Salted pistachios|塩味ピスタチオ|snack|world|20g|salt|p14|咸味坚果|fruitNut
-奶油味夏威夷果|Cream-flavored macadamias|クリーム風味マカダミア|snack|world|20g|salt sugar|p14|三只松鼠|fruitNut
-酒鬼花生|Salted fried peanuts|揚げピーナッツ|snack|world|20g|salt fried|b97|黄飞红 麻辣花生 油炸花生|fruitNut
-洽洽香瓜子|ChaCha roasted sunflower seeds|チャチャ ひまわりの種|snack|world|15g|salt|b98|恰恰瓜子 葵花籽|fruitNut
-五香南瓜子|Spiced pumpkin seeds|五香かぼちゃの種|snack|world|15g|salt|b98|咸瓜子|fruitNut
-芒果干（加糖）|Sweetened dried mango|加糖ドライマンゴー|snack|world|20g|sugar|p15|果干 蜜饯 百草味 菲律宾芒果干|fruitNut
-蔓越莓干（加糖）|Sweetened dried cranberries|加糖ドライクランベリー|snack|world|20g|sugar|p15|果干|fruitNut
-糖渍菠萝干|Candied pineapple|パイナップルの砂糖漬け|snack|world|20g|sugar|p15|蜜饯 凤梨干|fruitNut
-话梅（加糖）|Sweet preserved plums|甘い干し梅|snack|world|20g|sugar salt acid|p15|蜜饯 溜溜梅|fruitNut
-冻干草莓（无添加糖）|Unsweetened freeze-dried strawberries|無加糖フリーズドライいちご|snack|world|15g||b32|草莓干|fruitNut
-无添加糖混合果干|Unsweetened mixed dried fruit|砂糖不使用ドライフルーツ|snack|world|20g||b49|果干 葡萄干|fruitNut
-波力海苔|Boli seasoned seaweed|ボーリー 味付けのり|snack|world|5g|salt|p16|紫菜|savory
-美好时光海苔|Meihaoshiguang seaweed|メイハオシーグアン 味付けのり|snack|world|5g|salt|p16|喜之郎 海苔片|savory
-韩国调味海苔|Korean seasoned laver|韓国味付けのり|snack|world|5g|salt|p16|即食紫菜|savory
-夹心芝麻海苔|Sesame seaweed crisps|ごまサンドのり|snack|world|5g|salt|p16|夹心海苔|savory
-卫龙大面筋|Weilong spicy gluten sticks|衛龍 大面筋|snack|world|20g|salt spicy oily processed|p17|卫龙辣条 辣条|savory
-卫龙小面筋|Weilong mini gluten sticks|衛龍 小面筋|snack|world|20g|salt spicy oily processed|p17|卫龙辣条 辣条|savory
-卫龙魔芋爽（香辣味）|Weilong spicy konjac strips|衛龍 ピリ辛こんにゃく|snack|world|20g|salt spicy oily processed|p17|魔芋爽 素毛肚 卫龙辣条|savory
-麻辣豆干（袋装）|Packed spicy dried tofu|袋入り麻辣豆腐干|snack|world|20g|salt spicy oily processed|p17|豆腐干 休闲豆干|savory
-香辣鱼仔|Spicy dried fish snacks|ピリ辛小魚|snack|world|20g|salt spicy oily processed|p17|劲仔小鱼 鱼干|savory
-麻辣鸭脖（袋装）|Packed spicy duck neck|袋入り麻辣鴨ネック|snack|world|20g|salt spicy oily processed|p17|绝味 周黑鸭 鸭货|savory
-泡椒鸡爪（袋装）|Packed pickled chili chicken feet|袋入り鶏足の唐辛子漬け|snack|world|20g|salt spicy oily processed|p17|有友泡椒凤爪|savory
-五香牛肉干|Five-spice beef jerky|五香牛肉ジャーキー|snack|world|25g|salt processed|p18|肉干|savory
-牛肉粒（袋装）|Diced beef jerky|ひとくちビーフジャーキー|snack|world|25g|salt processed|p18|牛肉干 牛肉粒|savory
-蜜汁猪肉脯|Honey glazed pork jerky|はちみつポークジャーキー|snack|world|25g|salt processed sugar|p18|靖江猪肉脯|savory
-香辣鱿鱼丝（袋装）|Spicy squid strips|ピリ辛さきいか|snack|world|25g|salt spicy processed|p18|海味零食|savory
-猪肉松（袋装）|Packaged pork floss|袋入り肉でんぶ|snack|world|25g|salt processed|p18|猪肉松|savory
-卤味豆腐干|Braised tofu snack|味付け豆腐干|snack|world|25g|salt processed|p18|豆干 五香豆干|savory
-达利园蛋黄派|Daliyuan custard pie|ダリユエン カスタードケーキ|snack|world|35g|sugar oily|p19|蛋黄派|bakery
-好丽友巧克力派|Orion Choco Pie|オリオン チョコパイ|snack|world|35g|sugar oily chocolate|p19|好丽友派|bakery
-好丽友蛋黄派|Orion Custas|オリオン カスタードパイ|snack|world|35g|sugar oily|p19|好丽友派|bakery
-盼盼法式小面包|Panpan mini bread|パンパン ミニパン|snack|world|35g|sugar oily|p19|小面包|bakery
-港式蒸蛋糕（袋装）|Packaged steamed sponge cake|袋入り蒸しカステラ|snack|world|35g|sugar oily|p19|蒸蛋糕|bakery
-瑞士卷（独立装）|Wrapped Swiss roll|個包装ロールケーキ|snack|world|35g|sugar oily|p19|达利园 瑞士卷|bakery
-铜锣烧（袋装）|Packaged dorayaki|袋入りどら焼き|snack|world|35g|sugar oily|p19|红豆饼|bakery
-肉松小贝（盒装）|Boxed pork floss cakes|肉でんぶケーキ|snack|world|35g|sugar oily|p19|肉松蛋糕|bakery
-梦龙香草味冰淇淋|Magnum Classic|マグナム クラシック|snack|world|40g|sugar oily dairy|p20|梦龙雪糕|bakery
-可爱多巧克力甜筒|Cornetto Chocolate|コルネット チョコ|snack|world|40g|sugar oily dairy chocolate|p20|和路雪 甜筒|bakery
-哈根达斯香草冰淇淋|Häagen-Dazs Vanilla|ハーゲンダッツ バニラ|snack|world|40g|sugar oily dairy|p20|哈根达斯雪糕|bakery
-伊利巧乐兹经典巧脆棒|Yili Chocliz ice cream bar|伊利 チョコアイスバー|snack|world|40g|sugar oily dairy|p20|巧乐兹雪糕 巧乐兹|bakery
-明治巧克力雪糕|Meiji chocolate ice bar|明治 チョコアイスバー|snack|world|40g|sugar oily dairy chocolate|p20|明治冰淇淋|bakery
-蔓越莓谷物棒|Cranberry cereal bar|クランベリーシリアルバー|snack|world|30g|sugar|p10|燕麦棒 杂粮棒 能量棒|breakfastBox
-家乐氏谷物棒|Kellogg’s cereal bar|ケロッグ シリアルバー|snack|world|30g|sugar|p10|早餐棒|breakfastBox
-坚果蜂蜜棒|Honey nut bar|ハニーナッツバー|snack|world|30g|sugar|p10|能量棒|breakfastBox
-代餐蛋白棒（含糖）|Sweetened protein bar|加糖プロテインバー|snack|world|30g|sugar|p10|健身棒 代餐棒|breakfastBox
-卡乐比水果麦片|Calbee Frugra|カルビー フルグラ|grain|world|35g|sugar|p22|卡乐比麦片 水果燕麦 granola|breakfastBox
-家乐氏玉米片|Kellogg’s Corn Flakes|ケロッグ コーンフレーク|grain|world|35g|sugar|p22|玉米片 早餐谷物|breakfastBox
-家乐氏可可球|Kellogg’s Coco Pops|ケロッグ ココくんのチョコワ|grain|world|35g|sugar|p22|巧克力麦片|breakfastBox
-雀巢可可脆|Nestlé Koko Krunch|ネスレ ココクランチ|grain|world|35g|sugar|p22|雀巢麦片 早餐谷物|breakfastBox
-桂格即食水果燕麦片|Quaker fruit oatmeal|クエーカー フルーツオートミール|grain|world|35g|sugar|p22|桂格燕麦|breakfastBox
-烘烤蜂蜜燕麦脆|Honey oat granola|はちみつグラノーラ|grain|world|35g|sugar|p22|麦片 燕麦脆|breakfastBox
-桂格原味即食燕麦片|Quaker instant plain oats|クエーカー インスタントオーツ|grain|world|35g||b04|桂格燕麦 无糖麦片|breakfastBox
-西麦原味燕麦片|Seamild plain oats|シーマイルド オーツ|grain|world|35g||b04|西麦燕麦|breakfastBox
-全麦切片面包（袋装）|Packaged wholemeal slices|袋入り全粒粉食パン|grain|world|50g|salt|b13|全麦吐司|breakfastBox
-桃李醇熟吐司|Toly sandwich bread|桃李 食パン|grain|world|50g|salt sugar|b14|桃李面包|breakfastBox
-北海道牛奶吐司（袋装）|Packaged Hokkaido milk bread|北海道ミルク食パン|grain|world|50g|salt sugar dairy|b14|奶香吐司|breakfastBox
-康师傅红烧牛肉面|Master Kong braised beef noodles|康師傅 紅焼牛肉麺|grain|world|65g|salt fried processed|p21|康师傅方便面 桶面 泡面 红烧牛肉|instant
-康师傅鲜虾鱼板面|Master Kong shrimp noodles|康師傅 海老かまぼこ麺|grain|world|65g|salt fried processed|p21|方便面 桶面 泡面|instant
-日清合味道海鲜风味|Nissin Cup Noodles Seafood|カップヌードル シーフード|grain|world|65g|salt fried processed|p21|日清杯面 合味道方便面 泡面|instant
-日清出前一丁麻油味|Nissin Demae Ramen sesame|出前一丁 ごまラー油|grain|world|65g|salt fried processed|p21|方便面 泡面|instant
-干脆面（袋装）|Dry crunchy instant noodles|そのまま食べるスナック麺|grain|world|65g|salt fried processed|p21|小浣熊 干吃面 方便面|instant
-康师傅香辣牛肉面|Master Kong spicy beef noodles|康師傅 ピリ辛牛肉麺|grain|world|65g|salt fried spicy processed|p21|康师傅方便面 桶面 泡面|instant
-统一老坛酸菜牛肉面|Uni-President pickled mustard beef noodles|統一 高菜牛肉麺|grain|world|65g|salt fried spicy processed|p21|方便面 泡面 统一方便面|instant
-农心辛拉面|Nongshim Shin Ramyun|農心 辛ラーメン|grain|world|65g|salt fried spicy processed|p21|方便面 韩国泡面|instant
-三养火鸡面|Samyang Buldak noodles|三養 ブルダック炒め麺|grain|world|65g|salt fried spicy processed|p21|方便面 韩国泡面 火鸡拌面|instant
-白象香辣牛肉面|Baixiang spicy beef noodles|白象 ピリ辛牛肉麺|grain|world|65g|salt fried spicy processed|p21|白象方便面 泡面|instant
-柳州螺蛳粉（袋装）|Packaged Liuzhou river snail noodles|袋入りタニシビーフン|grain|world|80g|salt spicy processed|c25|好欢螺 螺霸王 螺狮粉|instant
-桶装酸辣粉|Instant hot and sour glass noodles|カップ酸辣春雨|grain|world|80g|salt spicy processed|c25|嗨吃家 方便粉|instant
-红油面皮（即食装）|Instant chili oil noodles|即席ラー油麺|grain|world|80g|salt spicy processed|c25|阿宽红油面皮 拌面|instant
-盒装即热米饭|Microwave rice pack|パックご飯|grain|world|150g||b08|方便米饭 即食米饭 速食米饭|instant
-自热煲仔饭|Self-heating clay pot rice|加熱式土鍋ご飯|grain|world|150g|salt processed|c05|自嗨锅 自热米饭|instant
-便利店金枪鱼饭团|Convenience store tuna rice ball|コンビニ ツナおにぎり|grain|world|100g|salt|c68|全家 罗森 711 饭团|instant
-火腿鸡蛋三明治（盒装）|Packaged ham & egg sandwich|ハム卵サンド|grain|world|100g|salt processed|w52|全家 罗森 便利店三明治|instant
-三全猪肉白菜水饺（熟）|Sanquan pork dumplings, cooked|三全 豚肉水餃子（加熱済み）|grain|world|150g|salt|p24|三全水饺 速冻水饺|instant
-思念三鲜水饺（熟）|Synear mixed dumplings, cooked|思念 三鮮水餃子（加熱済み）|grain|world|150g|salt|p24|思念水饺 速冻饺子|instant
-速冻馄饨（熟）|Frozen wontons, cooked|冷凍ワンタン（加熱済み）|grain|world|150g|salt|p24|速冻云吞|instant
-双汇王中王火腿肠|Shuanghui King sausage|双匯 ハムソーセージ|meat|world|30g|salt processed|p23|双汇火腿肠 泡面搭档|cans
-金锣火腿肠|Jinluo ham sausage|金鑼 ハムソーセージ|meat|world|30g|salt processed|p23|火腿肠|cans
-即食玉米肠|Ready-to-eat corn sausage|コーン入りソーセージ|meat|world|30g|salt processed|p23|玉米热狗肠|cans
-午餐肉罐头|Canned luncheon meat|ランチョンミート缶|meat|world|30g|salt processed|p23|梅林午餐肉 SPAM 世棒|cans
-即食鸡肉肠|Ready-to-eat chicken sausage|鶏肉ソーセージ|meat|world|30g|salt processed|p23|低脂鸡肉肠|cans
-即食原味鸡胸肉|Ready-to-eat chicken breast|プレーンのサラダチキン|meat|world|80g|salt processed|b78|健身鸡胸肉 真空鸡胸肉|cans
-卤蛋（真空装）|Vacuum packed soy egg|真空パック味付け卵|meat|world|45g|salt|b76|便利店卤蛋|cans
-水浸金枪鱼罐头|Canned tuna in brine|ツナ水煮缶|fish|world|60g|salt|p25|吞拿鱼罐头|cans
-油浸金枪鱼罐头|Canned tuna in oil|ツナ油漬け缶|fish|world|60g|salt|p25|吞拿鱼罐头|cans
-豆豉鲮鱼罐头|Canned dace with black beans|トウチ魚缶詰|fish|world|60g|salt|p25|甘竹 鲮鱼罐头|cans
-番茄沙丁鱼罐头|Canned sardines in tomato sauce|いわしトマト煮缶|fish|world|60g|salt|p25|茄汁鱼罐头|cans
-糖水黄桃罐头|Canned peaches in syrup|黄桃のシロップ漬け|fruit|world|80g|sugar|b42|黄桃罐头 水果罐头|cans
-乌江榨菜|Wujiang pickled mustard tuber|烏江 ザーサイ|veg|world|15g|salt processed|c33|榨菜 涪陵榨菜|cans
-老干妈风味豆豉|Lao Gan Ma black bean chili oil|老干媽 豆豉ラー油|veg|world|10g|salt oily spicy|c31|辣椒酱 油辣子|cans
-雀巢咖啡丝滑拿铁|Nescafé Smoovlatte|ネスカフェ シルキーラテ|coffee|world|150ml|caffeine dairy sugar|p26|雀巢拿铁 雀巢咖啡拿铁 雀巢丝滑拿铁 丝滑拿铁咖啡 雀巢即饮咖啡 瓶装咖啡 拿铁咖啡 nestle latte nescafe latte|shopCoffee
-雀巢咖啡樱花舒芙蕾拿铁|Nescafé Sakura Soufflé Latte|ネスカフェ 桜スフレラテ|coffee|world|150ml|caffeine dairy sugar|p26|雀巢拿铁 雀巢咖啡拿铁 拿铁咖啡|shopCoffee
-星巴克星冰乐咖啡味（瓶装）|Starbucks Frappuccino Coffee bottle|スターバックス 瓶入りフラペチーノ コーヒー|coffee|world|150ml|caffeine dairy sugar|p26|星巴克瓶装咖啡 星冰乐|shopCoffee
-贝纳颂经典拿铁|Bernachon Classic Latte|ベナソン クラシックラテ|coffee|world|150ml|caffeine dairy sugar|p26|贝纳颂咖啡 拿铁咖啡|shopCoffee
-三得利 BOSS 咖啡欧蕾|Suntory BOSS Café au Lait|ボス カフェオレ|coffee|world|150ml|caffeine dairy sugar|p26|三得利咖啡 波士咖啡|shopCoffee
-乔雅醇香拿铁|Georgia Latte|ジョージア ラテ|coffee|world|150ml|caffeine dairy sugar|p26|乔雅咖啡 GEORGIA 拿铁咖啡|shopCoffee
-瓶装咖啡牛奶（含糖）|Bottled sweet coffee milk|瓶入り加糖コーヒー牛乳|coffee|world|150ml|caffeine dairy sugar|p26|咖啡饮料 饮品|shopCoffee
-星巴克星冰乐香草味（瓶装）|Starbucks Vanilla Frappuccino bottle|スターバックス 瓶入りバニラフラペチーノ|coffee|world|150ml|caffeine dairy sugar|p28|星巴克瓶装咖啡 香草星冰乐|shopCoffee
-星巴克星冰乐摩卡味（瓶装）|Starbucks Mocha Frappuccino bottle|スターバックス 瓶入りモカフラペチーノ|coffee|world|150ml|caffeine dairy sugar|p28|星巴克瓶装咖啡 摩卡星冰乐|shopCoffee
-瓶装焦糖玛奇朵|Bottled caramel macchiato|ボトル入りキャラメルマキアート|coffee|world|150ml|caffeine dairy sugar|p28|即饮咖啡 焦糖拿铁|shopCoffee
-罐装卡布奇诺（含糖）|Canned sweet cappuccino|缶入り加糖カプチーノ|coffee|world|150ml|caffeine dairy sugar|p28|即饮咖啡|shopCoffee
-雀巢咖啡即饮美式（无糖）|Nescafé unsweetened Americano|ネスカフェ 無糖アメリカーノ|coffee|world|150ml|caffeine|p27|雀巢美式 雀巢黑咖啡 罐装咖啡|shopCoffee
-三得利 BOSS 无糖黑咖啡|Suntory BOSS Black|ボス 無糖ブラック|coffee|world|150ml|caffeine|p27|三得利咖啡 波士黑咖啡 罐装咖啡|shopCoffee
-UCC 无糖黑咖啡|UCC Black Non-Sugar|UCC ブラック無糖|coffee|world|150ml|caffeine|p27|悠诗诗咖啡 罐装咖啡|shopCoffee
-伊藤园 Tully’s 无糖咖啡|Tully’s Barista’s Black|タリーズ バリスタズブラック|coffee|world|150ml|caffeine|p27|伊藤园咖啡 罐装咖啡|shopCoffee
-朝日 WONDA 黑咖啡|Asahi WONDA Black|アサヒ ワンダ ブラック|coffee|world|150ml|caffeine|p27|朝日咖啡 罐装咖啡|shopCoffee
-罐装冷萃咖啡（无糖）|Canned unsweetened cold brew|無糖コールドブリュー缶|coffee|world|150ml|caffeine|p27|冷泡咖啡 黑咖啡|shopCoffee
-雀巢咖啡 1+2 原味|Nescafé 1+2 Original|ネスカフェ 1+2 オリジナル|coffee|world|150ml|caffeine sugar|p29|雀巢咖啡三合一 速溶咖啡 雀巢1+2 雀巢速溶|shopCoffee
-雀巢咖啡 1+2 特浓|Nescafé 1+2 Extra Strong|ネスカフェ 1+2 濃いめ|coffee|world|150ml|caffeine sugar|p29|雀巢咖啡三合一 雀巢速溶|shopCoffee
-麦斯威尔三合一原味|Maxwell House 3 in 1|マックスウェル 3イン1|coffee|world|150ml|caffeine sugar|p29|麦斯威尔咖啡 速溶咖啡|shopCoffee
-旧街场原味白咖啡|OldTown White Coffee Classic|オールドタウン ホワイトコーヒー|coffee|world|150ml|caffeine sugar|p29|速溶咖啡 马来西亚|shopCoffee
-越南 G7 三合一咖啡|G7 3 in 1 coffee|G7 3イン1 コーヒー|coffee|world|150ml|caffeine sugar|p29|中原咖啡 速溶咖啡|shopCoffee
-雀巢金牌速溶黑咖啡|Nescafé Gold instant black coffee|ネスカフェ ゴールドブレンド|coffee|world|150ml|caffeine|p29|雀巢黑咖啡 雀巢速溶咖啡|shopCoffee
-UCC 117 速溶咖啡|UCC The Blend 117|UCC ザ・ブレンド117|coffee|world|150ml|caffeine|p29|黑咖啡粉|shopCoffee
-冻干黑咖啡（冲调后）|Reconstituted freeze-dried coffee|フリーズドライコーヒー（抽出後）|coffee|world|150ml|caffeine|p29|三顿半 永璞 速溶咖啡|shopCoffee
-东方树叶茉莉花茶|Oriental Leaf jasmine tea|東方樹葉 ジャスミン茶|tea|world|200ml|caffeine|p30|农夫山泉东方树叶 无糖茶 茉莉花茶|shopTea
-东方树叶绿茶|Oriental Leaf green tea|東方樹葉 緑茶|tea|world|200ml|caffeine|p30|农夫山泉 无糖茶|shopTea
-东方树叶青柑普洱|Oriental Leaf citrus pu’er|東方樹葉 青柑プーアル茶|tea|world|200ml|caffeine|p30|农夫山泉 无糖茶 青桔普洱|shopTea
-三得利茉莉花茶（无糖）|Suntory unsweetened jasmine tea|サントリー ジャスミン茶|tea|world|200ml|caffeine|p30|无糖茶|shopTea
-伊藤园浓味绿茶|Ito En Oi Ocha Bold|お〜いお茶 濃い茶|tea|world|200ml|caffeine|p30|伊藤园绿茶 无糖茶|shopTea
-伊藤园绿茶（无糖）|Ito En Oi Ocha Green|お〜いお茶 緑茶|tea|world|200ml|caffeine|p30|无糖茶|shopTea
-绫鹰绿茶|Ayataka green tea|綾鷹|tea|world|200ml|caffeine|p30|无糖茶|shopTea
-麒麟生茶|Kirin Namacha|キリン 生茶|tea|world|200ml|caffeine|p30|无糖茶 绿茶|shopTea
-东方树叶乌龙茶|Oriental Leaf oolong|東方樹葉 烏龍茶|tea|world|200ml|caffeine|p31|农夫山泉 无糖茶|shopTea
-东方树叶红茶|Oriental Leaf black tea|東方樹葉 紅茶|tea|world|200ml|caffeine|p31|农夫山泉 无糖茶|shopTea
-三得利乌龙茶（无糖）|Suntory Oolong unsweetened|サントリー 烏龍茶|tea|world|200ml|caffeine|p31|无糖乌龙茶 无糖茶|shopTea
-三得利黑乌龙茶|Suntory Black Oolong|サントリー 黒烏龍茶|tea|world|200ml|caffeine|p31|无糖茶|shopTea
-元气森林燃茶（无糖）|Genki Forest sugar-free tea|元気森林 燃茶 無糖|tea|world|200ml|caffeine|p31|无糖乌龙茶|shopTea
-让茶高山乌龙茶|Rang Cha alpine oolong|譲茶 高山烏龍茶|tea|world|200ml|caffeine|p31|无糖茶|shopTea
-伊藤园健康矿物质麦茶|Ito En barley tea|健康ミネラルむぎ茶|tea|world|200ml||p31|伊藤园麦茶 大麦茶 无糖麦茶|shopTea
-康师傅冰红茶|Master Kong iced black tea|康師傅 アイスレモンティー|tea|world|150ml|sugar caffeine acid|p32|康师傅红茶 柠檬茶|shopTea
-统一冰红茶|Uni-President iced black tea|統一 アイスレモンティー|tea|world|150ml|sugar caffeine acid|p32|统一红茶 柠檬茶|shopTea
-维他柠檬茶（原味）|Vita lemon tea Original|維他 レモンティー|tea|world|150ml|sugar caffeine acid|p32|维他奶 柠檬红茶|shopTea
-麒麟午后红茶柠檬茶|Kirin Afternoon Lemon Tea|午後の紅茶 レモンティー|tea|world|150ml|sugar caffeine acid|p32|午后柠檬茶|shopTea
-立顿柠檬冰茶|Lipton lemon iced tea|リプトン レモンティー|tea|world|150ml|sugar caffeine acid|p32|立顿红茶|shopTea
-茶π蜜桃乌龙茶|Tea Pi peach oolong|茶π ピーチウーロン|tea|world|150ml|sugar caffeine|p33|农夫山泉 茶派 茶兀|shopTea
-茶π柚子绿茶|Tea Pi grapefruit green tea|茶π グレープフルーツ緑茶|tea|world|150ml|sugar caffeine|p33|农夫山泉 茶派 茶兀|shopTea
-茶π西柚茉莉花茶|Tea Pi grapefruit jasmine|茶π グレープフルーツジャスミン茶|tea|world|150ml|sugar caffeine|p33|农夫山泉 茶派 茶兀|shopTea
-康师傅绿茶（含糖）|Master Kong sweet green tea|康師傅 加糖緑茶|tea|world|150ml|sugar caffeine|p33|康师傅茶饮料 蜂蜜绿茶|shopTea
-统一绿茶（含糖）|Uni-President sweet green tea|統一 加糖緑茶|tea|world|150ml|sugar caffeine|p33|蜂蜜绿茶|shopTea
-康师傅茉莉蜜茶|Master Kong jasmine honey tea|康師傅 ジャスミンハニーティー|tea|world|150ml|sugar caffeine|p33|茉莉花茶|shopTea
-统一阿萨姆奶茶|Uni-President Assam milk tea|統一 アッサムミルクティー|boba|world|150ml|sugar dairy caffeine|p34|统一奶茶 瓶装奶茶|shopTea
-麒麟午后红茶奶茶|Kirin Afternoon Milk Tea|午後の紅茶 ミルクティー|boba|world|150ml|sugar dairy caffeine|p34|午后奶茶 瓶装奶茶|shopTea
-瓶装原味奶茶（含糖）|Bottled sweet milk tea|加糖ボトルミルクティー|boba|world|150ml|sugar dairy caffeine|p34|即饮奶茶|shopTea
-兰芳园丝袜奶茶（杯装）|Lan Fong Yuen milk tea cup|蘭芳園 ミルクティー|boba|world|150ml|sugar dairy caffeine|p34|港式奶茶|shopTea
-香飘飘经典奶茶（冲调后）|Xiangpiaopiao instant milk tea|香飄飄 インスタントミルクティー|boba|world|150ml|sugar dairy caffeine|p34|香飘飘奶茶 冲泡奶茶|shopTea
-优乐美原味奶茶（冲调后）|Youlemei instant milk tea|優楽美 ミルクティー|boba|world|150ml|sugar dairy caffeine|p34|优乐美奶茶|shopTea
-王老吉凉茶（红罐）|Wanglaoji herbal drink|王老吉 涼茶|other|world|150ml|sugar|p50|王老吉 加糖凉茶|shopTea
-加多宝凉茶|JDB herbal drink|加多宝 涼茶|other|world|150ml|sugar|p50|加糖凉茶|shopTea
-和其正凉茶|Heqizheng herbal drink|和其正 涼茶|other|world|150ml|sugar|p50|加糖凉茶|shopTea
-维他菊花茶|Vita chrysanthemum tea|維他 菊花茶|other|world|150ml|sugar|p50|菊花茶饮料|shopTea
-可口可乐原味|Coca-Cola Original Taste|コカ・コーラ オリジナル|soda|world|150ml|sugar fizzy caffeine acid|p35|可口可乐 经典可乐 肥宅快乐水 coke|shopSoda
-百事可乐原味|Pepsi Original|ペプシコーラ|soda|world|150ml|sugar fizzy caffeine acid|p35|百事可乐 汽水|shopSoda
-可口可乐零度无糖|Coca-Cola Zero Sugar|コカ・コーラ ゼロ|soda|world|150ml|fizzy caffeine acid|p36|零度可乐 可口可乐无糖 无糖可乐 coke zero|shopSoda
-健怡可口可乐|Diet Coke|ダイエットコーク|soda|world|150ml|fizzy caffeine acid|p36|健怡可乐 无糖可乐|shopSoda
-百事可乐无糖|Pepsi Zero Sugar|ペプシ ゼロ|soda|world|150ml|fizzy caffeine acid|p36|无糖可乐 百事无糖|shopSoda
-雪碧柠檬味汽水|Sprite Original|スプライト|soda|world|150ml|sugar fizzy acid|p37|雪碧 汽水|shopSoda
-七喜柠檬味汽水|7UP Original|セブンアップ|soda|world|150ml|sugar fizzy acid|p37|七喜 汽水|shopSoda
-波子汽水（原味）|Ramune Original|瓶ラムネ|soda|world|150ml|sugar fizzy acid|p37|弹珠汽水|shopSoda
-雪碧无糖|Sprite Zero Sugar|スプライト ゼロ|soda|world|150ml|fizzy acid|p37|无糖雪碧 无糖汽水|shopSoda
-七喜无糖|7UP Zero Sugar|セブンアップ ゼロ|soda|world|150ml|fizzy acid|p37|无糖汽水|shopSoda
-芬达橙味汽水|Fanta Orange|ファンタ オレンジ|soda|world|150ml|sugar fizzy acid|p38|芬达汽水|shopSoda
-芬达葡萄味汽水|Fanta Grape|ファンタ グレープ|soda|world|150ml|sugar fizzy acid|p38|芬达汽水|shopSoda
-美年达橙味汽水|Mirinda Orange|ミリンダ オレンジ|soda|world|150ml|sugar fizzy acid|p38|美年达汽水|shopSoda
-北冰洋橙汁汽水|Beibingyang orange soda|北氷洋 オレンジソーダ|soda|world|150ml|sugar fizzy acid|p38|北冰洋汽水 橘子汽水|shopSoda
-冰峰橙味汽水|Bingfeng orange soda|氷峰 オレンジソーダ|soda|world|150ml|sugar fizzy acid|p38|西安冰峰|shopSoda
-大窑嘉宾汽水|Dayao Jiabin soda|大窯嘉賓 ソーダ|soda|world|150ml|sugar fizzy acid|p38|大窑汽水|shopSoda
-芬达无糖橙味汽水|Fanta Orange Zero Sugar|ファンタ オレンジ ゼロ|soda|world|150ml|fizzy acid|p38|无糖芬达|shopSoda
-元气森林白桃气泡水|Genki Forest white peach sparkling water|元気森林 白桃炭酸水|soda|world|200ml|fizzy|p39|元气森林气泡水 无糖汽水|shopSoda
-元气森林青柠气泡水|Genki Forest lime sparkling water|元気森林 ライム炭酸水|soda|world|200ml|fizzy|p39|元气森林气泡水 无糖汽水|shopSoda
-屈臣氏苏打汽水（无糖）|Watsons soda water|ワトソンズ ソーダ水|soda|world|200ml|fizzy|p39|屈臣氏苏打水|shopSoda
-巴黎水原味|Perrier Original|ペリエ プレーン|soda|world|200ml|fizzy|p39|气泡矿泉水|shopSoda
-圣培露天然气泡水|S.Pellegrino sparkling water|サンペレグリノ|soda|world|200ml|fizzy|p39|圣佩露 气泡水|shopSoda
-红牛维生素功能饮料|Red Bull vitamin energy drink|レッドブル ビタミン飲料|other|world|100ml|caffeine sugar|p40|红牛饮料 牛磺酸|shopEnergy
-东鹏特饮|Eastroc Super Drink|東鵬特飲|other|world|100ml|caffeine sugar|p40|东鹏饮料 能量饮料|shopEnergy
-乐虎能量饮料|Hi-Tiger energy drink|楽虎 エナジードリンク|other|world|100ml|caffeine sugar|p40|乐虎饮料|shopEnergy
-魔爪经典能量饮料|Monster Energy Original|モンスターエナジー|soda|world|100ml|caffeine sugar fizzy|p40|怪兽 能量饮料|shopEnergy
-战马能量型气泡饮|War Horse sparkling energy drink|戦馬 炭酸エナジー|soda|world|100ml|caffeine sugar fizzy|p40|战马饮料|shopEnergy
-魔爪白罐无糖|Monster Ultra White|モンスター ウルトラ|soda|world|100ml|caffeine fizzy|p40|白魔爪 无糖能量饮料|shopEnergy
-红牛无糖罐装（含气）|Red Bull Sugarfree sparkling|レッドブル シュガーフリー|soda|world|100ml|caffeine fizzy|p40|无糖红牛|shopEnergy
-宝矿力水特|Pocari Sweat|ポカリスエット|other|world|200ml|sugar salt|p41|运动饮料 电解质水|shopEnergy
-佳得乐运动饮料|Gatorade Thirst Quencher|ゲータレード|other|world|200ml|sugar salt|p41|电解质水|shopEnergy
-尖叫运动饮料（含糖）|Scream sports drink|尖叫 スポーツドリンク|other|world|200ml|sugar salt|p41|农夫山泉 电解质水|shopEnergy
-脉动青柠味（含糖）|Mizone lime drink|脈動 ライム味|other|world|200ml|sugar salt|p41|脉动饮料 维生素饮料|shopEnergy
-外星人电解质水（无糖）|Alien electrolyte drink, zero sugar|外星人 電解質飲料 無糖|other|world|200ml||p41|元气森林 外星人饮料|shopEnergy
-佳得乐零糖运动饮料|Gatorade Zero|ゲータレード ゼロ|other|world|200ml||p41|无糖电解质水|shopEnergy
-农夫山泉饮用天然水|Nongfu Spring natural water|農夫山泉 天然水|water|world|250ml||d01|农夫山泉矿泉水 瓶装水|shopWater
-怡宝纯净水|C’estbon purified water|怡宝 純水|water|world|250ml||d01|怡宝矿泉水 瓶装水|shopWater
-百岁山天然矿泉水|Ganten mineral water|百歳山 ミネラルウォーター|water|world|250ml||d01|瓶装水|shopWater
-娃哈哈饮用纯净水|Wahaha purified water|娃哈哈 純水|water|world|250ml||d01|瓶装水|shopWater
-依云天然矿泉水|Evian mineral water|エビアン|water|world|250ml||d01|瓶装水|shopWater
-三得利天然水|Suntory natural water|サントリー天然水|water|world|250ml||d01|瓶装水|shopWater
-美汁源果粒橙|Minute Maid Pulpy Orange|ミニッツメイド 果肉入りオレンジ|juice|world|150ml|sugar acid|p42|果汁饮料 果粒橙|shopJuice
-统一鲜橙多|Uni-President Fresh Orange|統一 鮮橙多|juice|world|150ml|sugar acid|p42|橙汁饮料|shopJuice
-汇源100%橙汁|Huiyuan 100% orange juice|匯源 100%オレンジジュース|juice|world|150ml|sugar acid|p42|汇源果汁 纯果汁|shopJuice
-汇源100%苹果汁|Huiyuan 100% apple juice|匯源 100%りんごジュース|juice|world|150ml|sugar acid|p42|汇源果汁 纯果汁|shopJuice
-农夫山泉 NFC 橙汁|Nongfu Spring NFC orange juice|農夫山泉 NFCオレンジジュース|juice|world|150ml|sugar acid|p42|农夫山泉果汁 纯果汁|shopJuice
-都乐100%菠萝汁|Dole 100% pineapple juice|ドール パイナップルジュース|juice|world|150ml|sugar acid|p42|都乐果汁 凤梨汁|shopJuice
-味全每日C橙汁|Wei Chuan Daily C orange juice|味全 毎日C オレンジ|juice|world|150ml|sugar acid|p42|冷藏果汁|shopJuice
-酷儿橙汁饮料|Qoo orange drink|クー オレンジ|juice|world|150ml|sugar acid|p42|酷儿果汁|shopJuice
-瓶装山楂汁（加糖）|Sweetened bottled hawthorn juice|加糖サンザシジュース|juice|world|150ml|sugar acid|p42|山楂树下|shopJuice
-可果美番茄汁（无添加盐）|Kagome unsalted tomato juice|カゴメ トマトジュース食塩無添加|juice|world|150ml|sugar acid|p42|可果美 番茄汁|shopJuice
-天地壹号苹果醋|Tiandi No.1 apple vinegar drink|天地壱号 りんご酢飲料|juice|world|150ml|sugar acid|d32|苹果醋饮料|shopJuice
-统一冰糖雪梨|Uni-President pear drink|統一 氷砂糖梨ドリンク|other|world|150ml|sugar|p33|冰糖雪梨饮料|shopJuice
-康师傅冰糖雪梨|Master Kong pear drink|康師傅 氷砂糖梨ドリンク|other|world|150ml|sugar|p33|冰糖雪梨饮料|shopJuice
-伊利纯牛奶|Yili pure milk|伊利 牛乳|milk|world|200ml|dairy|p43|伊利牛奶 全脂牛奶 盒装奶|shopMilk
-蒙牛纯牛奶|Mengniu pure milk|蒙牛 牛乳|milk|world|200ml|dairy|p43|蒙牛牛奶 全脂牛奶|shopMilk
-特仑苏纯牛奶|Milk Deluxe whole milk|特侖蘇 牛乳|milk|world|200ml|dairy|p43|蒙牛特仑苏 特仑苏牛奶|shopMilk
-金典纯牛奶|Satine whole milk|金典 牛乳|milk|world|200ml|dairy|p43|伊利金典 金典牛奶|shopMilk
-光明优倍鲜奶|Bright Ubest fresh milk|光明 優倍 生乳|milk|world|200ml|dairy|p43|光明牛奶 巴氏奶|shopMilk
-明治醇壹牛奶|Meiji premium milk|明治 醇壹牛乳|milk|world|200ml|dairy|p43|明治牛奶|shopMilk
-伊利舒化无乳糖牛奶|Yili Shuhua lactose-free milk|伊利 舒化 乳糖ゼロ牛乳|milk|world|200ml|dairy|p43|舒化奶 低乳糖|shopMilk
-盒装脱脂牛奶|Carton of skim milk|紙パック無脂肪乳|milk|world|200ml|dairy|p43|脱脂奶|shopMilk
-旺仔牛奶（红罐）|Want Want Hot-Kid milk|旺仔 ミルク|milk|world|120ml|sugar dairy|p43|旺旺牛奶 旺仔复原乳|shopMilk
-娃哈哈营养快线原味|Wahaha Nutri-Express Original|娃哈哈 栄養快線|milk|world|120ml|sugar dairy|p43|营养快线 乳饮料|shopMilk
-娃哈哈 AD 钙奶|Wahaha AD calcium milk drink|娃哈哈 ADカルシウム乳飲料|milk|world|120ml|sugar dairy|p43|娃哈哈ad钙奶 AD奶|shopMilk
-蒙牛真果粒草莓味|Mengniu Fruit Milk Strawberry|蒙牛 真果粒 いちご|milk|world|120ml|sugar dairy|p43|真果粒果粒奶|shopMilk
-伊利优酸乳原味|Yili Yogurt Drink Original|伊利 優酸乳|milk|world|120ml|sugar dairy|p43|优酸乳 乳饮料|shopMilk
-蒙牛酸酸乳原味|Mengniu Sour Milk Drink Original|蒙牛 酸酸乳|milk|world|120ml|sugar dairy|p43|酸酸乳 乳饮料|shopMilk
-养乐多原味|Yakult Original|ヤクルト オリジナル|milk|world|100ml|sugar dairy|p44|益力多 乳酸菌饮料|shopMilk
-养乐多低糖版|Yakult Light|ヤクルト カロリーハーフ|milk|world|100ml|sugar dairy|p44|益力多 低糖乳酸菌|shopMilk
-味全活性乳酸菌饮品|Wei Chuan probiotic drink|味全 乳酸菌飲料|milk|world|100ml|sugar dairy|p44|味全乳酸菌|shopMilk
-伊利每益添|Yili Meiyitian probiotic drink|伊利 毎益添|milk|world|100ml|sugar dairy|p44|乳酸菌饮料|shopMilk
-蒙牛优益C原味|Mengniu Youyi C Original|蒙牛 優益C|milk|world|100ml|sugar dairy|p44|乳酸菌饮料|shopMilk
-可尔必思水语|Calpis Water|カルピスウォーター|milk|world|100ml|sugar dairy|p44|乳酸菌饮料|shopMilk
-安慕希原味酸奶|Ambrosial Original yogurt|安慕希 オリジナルヨーグルト|milk|world|120g|sugar dairy|p45|伊利安慕希 常温酸奶|shopMilk
-纯甄原味酸奶|Chunzhen Original yogurt|純甄 プレーン加糖ヨーグルト|milk|world|120g|sugar dairy|p45|蒙牛纯甄 常温酸奶|shopMilk
-光明莫斯利安原味|Momchilovtsi Original yogurt|光明 莫斯利安 ヨーグルト|milk|world|120g|sugar dairy|p45|莫斯利安酸奶 常温酸奶|shopMilk
-蒙牛冠益乳（含糖）|Mengniu Champion sweetened yogurt|蒙牛 冠益乳 加糖|milk|world|120g|sugar dairy|p45|冠益乳酸奶|shopMilk
-杯装草莓酸奶（含糖）|Sweetened strawberry yogurt cup|加糖いちごヨーグルト|milk|world|120g|sugar dairy|p45|果粒酸奶|shopMilk
-无添加糖希腊酸奶|Plain Greek yogurt cup|無糖ギリシャヨーグルト|milk|world|120g|dairy|p45|希腊式酸奶 高蛋白酸奶|shopMilk
-明治保加利亚原味无糖酸奶|Meiji Bulgaria plain yogurt|明治ブルガリアヨーグルト プレーン|milk|world|120g|dairy|p45|明治酸奶|shopMilk
-阿华田麦芽乳饮品|Ovaltine malt milk drink|オバルチン 麦芽ミルク|milk|world|150ml|dairy sugar chocolate|p49|可可奶|shopMilk
-美禄麦芽巧克力奶|Milo malt chocolate milk|ミロ チョコレートミルク|milk|world|150ml|dairy sugar chocolate|p49|雀巢美禄 可可奶|shopMilk
-盒装巧克力牛奶（含糖）|Sweetened chocolate milk carton|紙パックチョコミルク|milk|world|150ml|dairy sugar chocolate|p49|可可牛奶|shopMilk
-维他奶原味豆奶|Vitasoy Original|維他奶 オリジナル豆乳|other|world|150ml|sugar gas|p46|维他豆奶 盒装豆浆|shopMilk
-豆本豆原味豆奶|Doubendou Original|豆本豆 オリジナル豆乳|other|world|150ml|sugar gas|p46|豆本豆豆奶|shopMilk
-唯怡豆奶|Viee soy drink|唯怡 豆乳飲料|other|world|150ml|sugar gas|p46|维怡豆奶 唯怡饮料|shopMilk
-维他奶无糖豆奶|Vitasoy Unsweetened|維他奶 無糖豆乳|other|world|200ml|gas|p46|无糖豆浆|shopMilk
-豆本豆纯豆奶（无糖）|Doubendou unsweetened soy milk|豆本豆 無糖豆乳|other|world|200ml|gas|p46|无糖豆浆|shopMilk
-椰树牌椰汁|Coconut Palm coconut milk drink|椰樹 ココナッツミルク|other|world|150ml|sugar|p47|椰树椰汁 椰奶|shopMilk
-特种兵生榨椰子汁|Tezhongbing coconut drink|特種兵 ココナッツ飲料|other|world|150ml|sugar|p47|椰汁|shopMilk
-六个核桃原味|Six Walnuts Original|六個核桃 くるみ飲料|other|world|150ml|sugar|p48|养元核桃乳|shopMilk
-露露杏仁露|Lulu almond drink|露露 アーモンド飲料|other|world|150ml|sugar|p48|承德露露 杏仁奶|shopMilk
-银鹭花生牛奶|Yinlu peanut milk drink|銀鷺 ピーナッツミルク|other|world|150ml|sugar dairy|p48|花生奶|shopMilk
-OATLY 燕麦奶咖啡大师|Oatly Barista Edition|オーツリー バリスタ|other|world|180ml||p48|噢麦力 燕麦奶|shopMilk
-无糖杏仁奶（盒装）|Unsweetened almond milk carton|パック入り無糖アーモンドミルク|other|world|180ml||p48|扁桃仁奶|shopMilk
-椰子水（100% 盒装）|100% packaged coconut water|100%パックココナッツウォーター|other|world|180ml||d01|Vita Coco 唯他可可 椰青水|shopWater
+7474b9e1809738|乐事原味薯片|Lay’s Classic chips|レイズ クラシック|snack|world|25g|salt fried processed|p01|乐事薯片 lays 百事 原味薯片|crisps
+7e0bd88869e4f1|乐事黄瓜味薯片|Lay’s Cucumber chips|レイズ きゅうり味|snack|world|25g|salt fried processed|p01|乐事薯片 黄瓜味|crisps
+68cf547e15ec39|乐事番茄味薯片|Lay’s Tomato chips|レイズ トマト味|snack|world|25g|salt fried processed|p01|乐事薯片 番茄味|crisps
+d4d253fd75f45a|品客原味薯片|Pringles Original|プリングルズ オリジナル|snack|world|25g|salt fried processed|p01|品客薯片 罐装薯片|crisps
+2eacdc76637197|品客酸奶油洋葱味薯片|Pringles Sour Cream & Onion|プリングルズ サワークリーム＆オニオン|snack|world|25g|salt fried processed dairy sugar|p01|品客薯片 酸奶油|crisps
+a65ff50d77d82f|可比克原味薯片|Copico Original chips|コピコ ポテトチップス|snack|world|25g|salt fried processed|p01|可比克薯片|crisps
+1a8bcfad3faa08|卡乐比薄盐薯片|Calbee Lightly Salted chips|カルビー ポテトチップス うすしお味|snack|world|25g|salt fried processed|p01|卡乐比薯片|crisps
+4be47217e1aca4|波浪厚切薯片|Ridged potato chips|厚切りポテトチップス|snack|world|25g|salt fried processed|p01|波浪薯片 厚切 乐事大波浪|crisps
+f8e7dfab9e79e8|袋装蔬菜脆片（油炸）|Fried vegetable chips|揚げ野菜チップス|snack|world|25g|salt fried processed|p01|蔬果干 果蔬脆片 香菇脆 秋葵脆|crisps
+74d74c5b662df8|薯条三兄弟|Jaga Pokkuru potato sticks|じゃがポックル|snack|world|25g|salt fried processed|p02|卡乐比 北海道 袋装薯条|crisps
+427e01a10b3cde|卡乐比薯条杯|Calbee Jagarico|じゃがりこ|snack|world|25g|salt fried processed|p02|薯条杯 卡乐比薯条|crisps
+4e8769a30ed7f2|上好佳鲜虾条|Oishi prawn crackers|オーイシ えびスナック|snack|world|25g|salt fried processed|p02|虾条 膨化食品|crisps
+ddaea8b587bf88|卡乐比虾条|Calbee shrimp chips|かっぱえびせん|snack|world|25g|salt fried processed|p02|虾条|crisps
+f515c887144191|奇多芝士玉米棒|Cheetos Crunchy cheese snacks|チートス チーズ味|snack|world|25g|salt fried processed dairy|p02|奇多 玉米棒 膨化食品|crisps
+d0242560878f4c|咪咪虾条|Mimi prawn snacks|ミミ えびスナック|snack|world|25g|salt fried processed|p02|咪咪虾味条|crisps
+53fc6061ab4bf1|好多鱼饼干|Orion Marine Boy crackers|お魚型スナック|snack|world|25g|salt fried processed|p02|好丽友好多鱼 膨化饼干|crisps
+eaf1b5f7ebfef0|多力多滋芝士玉米片|Doritos Nacho Cheese|ドリトス ナチョチーズ味|snack|world|25g|salt fried processed dairy|p03|多力多滋 玉米片|crisps
+094d0384cde9ac|原味玉米脆片|Salted tortilla chips|塩味トルティーヤチップス|snack|world|25g|salt fried processed|p03|墨西哥玉米片 corn chips|crisps
+c852d8d6f6aaed|锅巴（袋装）|Bagged crispy rice crusts|袋入りおこげ|snack|world|25g|salt fried processed|p03|小米锅巴 大米锅巴|crisps
+760d8fbc1396f5|蟹黄味蚕豆|Crab roe flavored broad beans|カニみそ風味のそら豆|snack|world|25g|salt fried processed|p03|甘源 蚕豆 酥豆|crisps
+b5daf2aee85e9b|袋装咸味爆米花|Bagged salted popcorn|塩味ポップコーン|snack|world|25g|salt oily|p04|影院 微波爆米花|crisps
+b099378e69e746|焦糖爆米花|Caramel popcorn|キャラメルポップコーン|snack|world|25g|sugar oily|p04|袋装爆米花 电影院爆米花|crisps
+df9d896e749e49|奶油爆米花|Sweet butter popcorn|バターポップコーン|snack|world|25g|sugar oily|p04|微波爆米花|crisps
+9f0f7bd069a04e|旺旺雪饼|Want Want frosted rice crackers|ワンワン 雪餅|snack|world|25g|salt sugar processed|p05|旺旺雪米饼|crisps
+1b3ab2c23bc981|旺旺仙贝|Want Want senbei|ワンワン せんべい|snack|world|25g|salt sugar processed|p05|旺旺大礼包|crisps
+a1dae057b28a07|米老头米棒|Milaotou puffed rice bars|ミーラオトウ おこし|snack|world|25g|salt sugar processed|p05|米老头米通|crisps
+944b6e36b1ec29|夹心米果|Filled puffed rice rolls|クリーム入り米菓|snack|world|25g|salt sugar processed|p05|糙米卷 米饼 能量棒|crisps
+231b2d93986139|奥利奥原味夹心饼干|Oreo Original|オレオ バニラクリーム|snack|world|25g|sugar oily chocolate|p06|奥利奥饼干 奥利奥原味 oreo cookies|biscuits
+29077d2e9fe460|奥利奥双层夹心饼干|Oreo Double Stuf|オレオ ダブルクリーム|snack|world|25g|sugar oily chocolate|p06|奥利奥饼干 双层夹心|biscuits
+eb41e44847d0c1|奥利奥巧克力味饼干|Oreo Chocolate Creme|オレオ チョコクリーム|snack|world|25g|sugar oily chocolate|p06|奥利奥饼干|biscuits
+25811538307c83|趣多多巧克力曲奇|Chips Ahoy! cookies|チップスアホイ チョコチップクッキー|snack|world|25g|sugar oily chocolate|p06|趣多多饼干 亿滋|biscuits
+35675a93661722|格力高百奇巧克力棒|Pocky Chocolate|ポッキー チョコレート|snack|world|25g|sugar oily chocolate|p07|百奇饼干棒 格力高 pocky|biscuits
+39f3f693fb9536|格力高百醇巧克力味|Pejoy Chocolate|ペジョイ チョコレート|snack|world|25g|sugar oily chocolate|p07|百醇饼干棒|biscuits
+ef251fc884dd73|明治欣欣杯巧克力味|Meiji Yan Yan Chocolate|明治 ヤンヤンつけボー|snack|world|25g|sugar oily chocolate|p07|蘸酱饼干 巧克力棒|biscuits
+24035754715670|太平梳打饼干|Pacific soda crackers|パシフィック ソーダクラッカー|snack|world|25g|salt oily processed|p08|太平苏打饼干 太平饼干|biscuits
+55a6e72e5d7c1f|乐之咸饼干|Ritz Original crackers|リッツ クラッカー|snack|world|25g|salt oily processed|p08|乐之饼干 丽滋|biscuits
+c6af89dab57b6b|金鱼切达芝士饼干|Goldfish Cheddar crackers|ゴールドフィッシュ チェダー|snack|world|25g|salt oily processed dairy|p08|金鱼饼干|biscuits
+40e174c70b25f0|闲趣原味饼干|TUC Original crackers|タック オリジナル|snack|world|25g|salt oily processed|p08|咸味饼干|biscuits
+795df8cb15ae51|无蔗糖苏打饼干|No-sucrose soda crackers|ショ糖不使用クラッカー|snack|world|25g|salt oily processed|p08|无糖饼干 代糖饼干|biscuits
+bc82bf4a1706ac|麦维他原味消化饼|McVitie’s Original Digestives|マクビティ ダイジェスティブ|snack|world|25g|sugar oily|c74|麦维他饼干 麦维他消化饼|biscuits
+5375905fab2201|谷优消化饼干|Gullón digestive biscuits|グリョン ダイジェスティブ|snack|world|25g|sugar oily|c74|谷优饼干|biscuits
+4ebe7e373bb473|丹麦蓝罐曲奇|Kjeldsens butter cookies|ケルセン バタークッキー|snack|world|25g|sugar oily|c74|蓝罐饼干 丹麦曲奇|biscuits
+0d08b5fd898a6a|皇冠丹麦曲奇|Danisa butter cookies|ダニサ バタークッキー|snack|world|25g|sugar oily|c74|皇冠曲奇 丹麦曲奇|biscuits
+87b4c167ec2cc5|莲花焦糖饼干|Lotus Biscoff|ロータス ビスコフ|snack|world|25g|sugar oily|c74|比利时焦糖饼 咖啡饼干|biscuits
+c83450d1c4f094|动物造型饼干|Animal biscuits|どうぶつビスケット|snack|world|25g|sugar oily|c74|动物饼干|biscuits
+e18449a55543a3|雀巢奇巧巧克力威化|Nestlé KitKat|キットカット|snack|world|25g|sugar oily chocolate|p09|奇巧饼干 kit kat|biscuits
+0cabcffdb34c1d|雀巢脆脆鲨|Nestlé Shark wafer|ネスレ シャークウエハース|snack|world|25g|sugar oily chocolate|p09|脆脆鲨威化饼干|biscuits
+0dca25ec9aea7e|莱家榛子威化|Loacker Napolitaner|ローカー ナポリターナ|snack|world|25g|sugar oily chocolate|p09|莱家威化饼干|biscuits
+5b49d8fd21725d|健达缤纷乐|Kinder Bueno|キンダー ブエノ|snack|world|25g|sugar oily chocolate|p09|费列罗 威化棒|biscuits
+92b7ec78b91a2f|哈瑞宝金熊软糖|Haribo Goldbears|ハリボー ゴールドベア|snack|world|15g|sugar|p11|小熊软糖 gummy|candy
+165f9875d0a668|悠哈果汁软糖|UHA fruit gummies|UHA 果汁グミ|snack|world|15g|sugar|p11|悠哈软糖 味觉糖|candy
+6462533850c962|明治果汁软糖|Meiji fruit gummies|明治 果汁グミ|snack|world|15g|sugar|p11|明治软糖|candy
+c1e1c536cf05b0|酸砂软糖|Sour gummy candy|サワーグミ|snack|world|15g|sugar|p11|酸糖 酸条|candy
+d6341256e58ce8|果冻杯（含糖）|Sweetened jelly cup|加糖カップゼリー|snack|world|15g|sugar|p11|喜之郎果冻 蒟蒻 果冻布丁|candy
+691f75d6c2ba1d|山楂卷（加糖）|Sweetened hawthorn rolls|サンザシロール|snack|world|15g|sugar|p11|果丹皮 山楂片|candy
+5bd260fce2ce2e|德芙丝滑牛奶巧克力|Dove Milk Chocolate|ダヴ ミルクチョコ|snack|world|15g|sugar oily chocolate dairy|p12|德芙巧克力|candy
+86bdbb329bede7|德芙香浓黑巧克力|Dove Dark Chocolate|ダヴ ダークチョコ|snack|world|15g|sugar oily chocolate|p12|德芙巧克力 黑巧|candy
+221abbdae70b6c|好时牛奶巧克力|Hershey’s Milk Chocolate|ハーシー ミルクチョコ|snack|world|15g|sugar oily chocolate dairy|p12|好时巧克力|candy
+daccf223eb2a28|士力架花生巧克力棒|Snickers Original|スニッカーズ|snack|world|15g|sugar oily chocolate|p12|士力架 能量棒|candy
+e0963a59a8d8d5|费列罗榛果巧克力|Ferrero Rocher|フェレロ ロシェ|snack|world|15g|sugar oily chocolate|p12|金莎 费列罗巧克力|candy
+b0c69f68eb6bc3|瑞士莲软心牛奶巧克力|Lindt Lindor Milk|リンツ リンドール ミルク|snack|world|15g|sugar oily chocolate dairy|p12|瑞士莲巧克力|candy
+89663826c45b4d|明治牛奶巧克力|Meiji Milk Chocolate|明治 ミルクチョコレート|snack|world|15g|sugar oily chocolate dairy|p12|明治巧克力|candy
+b94f99aa86389a|M&M’s 牛奶巧克力豆|M&M’s Milk Chocolate|M&M’s ミルクチョコ|snack|world|15g|sugar oily chocolate dairy|p12|m豆 巧克力豆|candy
+70783cfd4b400b|高可可黑巧克力（85%）|85% dark chocolate|カカオ85%チョコ|snack|world|15g|sugar oily chocolate|p12|高纯度黑巧 85黑巧|candy
+ee37db695c9162|大白兔奶糖|White Rabbit creamy candy|大白兎ミルクキャンディ|snack|world|10g|sugar dairy|p13|奶糖 兔子糖|candy
+1e508f47f9e17a|阿尔卑斯牛奶糖|Alpenliebe milk candy|アルペンリーベ ミルクキャンディ|snack|world|10g|sugar dairy|p13|棒棒糖|candy
+54c054ac626f15|徐福记酥心糖|Hsu Fu Chi peanut candy|シュー・フー・チー ピーナッツ菓子|snack|world|10g|sugar|p13|花生酥糖|candy
+f5dfc4490f0708|曼妥思水果糖|Mentos Fruit|メントス フルーツ|snack|world|10g|sugar|p13|果味糖|candy
+0e80e0f06ce0d2|不二家棒棒糖|Fujiya lollipop|不二家 ポップキャンディ|snack|world|10g|sugar|p13|水果棒棒糖|candy
+b1b6092c3bc9b7|木糖醇薄荷口香糖|Xylitol mint gum|キシリトールミントガム|snack|world|5g|mint gas|p13|益达 绿箭 无糖口香糖 糖醇|candy
+83050a7d18acca|无糖薄荷糖（糖醇）|Sugar-free mint drops with polyols|糖アルコール入りミントタブレット|snack|world|5g|mint gas|p13|薄荷糖 曼妥思 润喉糖|candy
+a1769ef5cf187d|每日坚果（原味）|Plain daily nut mix|素焼きミックスナッツ|snack|world|20g||p14|沃隆 三只松鼠 每日坚果|fruitNut
+d8ccb31c4e1cb4|混合坚果果干包|Mixed nuts & dried fruit pack|ナッツとドライフルーツの小袋|snack|world|20g||p14|每日坚果 佳沃 百草味 良品铺子|fruitNut
+213e375170acd6|原味开心果仁|Unsalted pistachio kernels|無塩ピスタチオ|snack|world|20g||p14|开心果|fruitNut
+c775013e4bccb0|原味夏威夷果仁|Plain macadamia nuts|無塩マカダミアナッツ|snack|world|20g||p14|澳洲坚果|fruitNut
+ff7bbd86d08573|原味碧根果仁|Plain pecans|素焼きピーカンナッツ|snack|world|20g||p14|美国山核桃 碧根果|fruitNut
+b5e28c1eeb8295|盐焗腰果|Salt-roasted cashews|塩味カシューナッツ|snack|world|20g|salt|p14|咸味坚果|fruitNut
+04063740a79af0|盐焗开心果|Salted pistachios|塩味ピスタチオ|snack|world|20g|salt|p14|咸味坚果|fruitNut
+c8d4bb06d3bf91|奶油味夏威夷果|Cream-flavored macadamias|クリーム風味マカダミア|snack|world|20g|salt sugar|p14|三只松鼠|fruitNut
+03cd4e377a1c5f|酒鬼花生|Salted fried peanuts|揚げピーナッツ|snack|world|20g|salt fried|b97|黄飞红 麻辣花生 油炸花生|fruitNut
+0cd01a982a3260|洽洽香瓜子|ChaCha roasted sunflower seeds|チャチャ ひまわりの種|snack|world|15g|salt|b98|恰恰瓜子 葵花籽|fruitNut
+2380ac3946b7ed|五香南瓜子|Spiced pumpkin seeds|五香かぼちゃの種|snack|world|15g|salt|b98|咸瓜子|fruitNut
+6b7bf689a9d7fb|芒果干（加糖）|Sweetened dried mango|加糖ドライマンゴー|snack|world|20g|sugar|p15|果干 蜜饯 百草味 菲律宾芒果干|fruitNut
+6f5dc7bb57ded8|蔓越莓干（加糖）|Sweetened dried cranberries|加糖ドライクランベリー|snack|world|20g|sugar|p15|果干|fruitNut
+47e44f7d193c3c|糖渍菠萝干|Candied pineapple|パイナップルの砂糖漬け|snack|world|20g|sugar|p15|蜜饯 凤梨干|fruitNut
+599d968b77b63b|话梅（加糖）|Sweet preserved plums|甘い干し梅|snack|world|20g|sugar salt acid|p15|蜜饯 溜溜梅|fruitNut
+650421430ab439|冻干草莓（无添加糖）|Unsweetened freeze-dried strawberries|無加糖フリーズドライいちご|snack|world|15g||b32|草莓干|fruitNut
+0c08035d55b139|无添加糖混合果干|Unsweetened mixed dried fruit|砂糖不使用ドライフルーツ|snack|world|20g||b49|果干 葡萄干|fruitNut
+2f0002c8cf5fa4|波力海苔|Boli seasoned seaweed|ボーリー 味付けのり|snack|world|5g|salt|p16|紫菜|savory
+4d8aaee330661a|美好时光海苔|Meihaoshiguang seaweed|メイハオシーグアン 味付けのり|snack|world|5g|salt|p16|喜之郎 海苔片|savory
+826e4539a2d8ac|韩国调味海苔|Korean seasoned laver|韓国味付けのり|snack|world|5g|salt|p16|即食紫菜|savory
+143ce00672ce77|夹心芝麻海苔|Sesame seaweed crisps|ごまサンドのり|snack|world|5g|salt|p16|夹心海苔|savory
+3e1786490b5ae3|卫龙大面筋|Weilong spicy gluten sticks|衛龍 大面筋|snack|world|20g|salt spicy oily processed|p17|卫龙辣条 辣条|savory
+56cc34b6c8d347|卫龙小面筋|Weilong mini gluten sticks|衛龍 小面筋|snack|world|20g|salt spicy oily processed|p17|卫龙辣条 辣条|savory
+b108e3cf324f70|卫龙魔芋爽（香辣味）|Weilong spicy konjac strips|衛龍 ピリ辛こんにゃく|snack|world|20g|salt spicy oily processed|p17|魔芋爽 素毛肚 卫龙辣条|savory
+6cb3fb98f65c45|麻辣豆干（袋装）|Packed spicy dried tofu|袋入り麻辣豆腐干|snack|world|20g|salt spicy oily processed|p17|豆腐干 休闲豆干|savory
+8dfbc48f294092|香辣鱼仔|Spicy dried fish snacks|ピリ辛小魚|snack|world|20g|salt spicy oily processed|p17|劲仔小鱼 鱼干|savory
+b8398ee3885763|麻辣鸭脖（袋装）|Packed spicy duck neck|袋入り麻辣鴨ネック|snack|world|20g|salt spicy oily processed|p17|绝味 周黑鸭 鸭货|savory
+865e64061e7823|泡椒鸡爪（袋装）|Packed pickled chili chicken feet|袋入り鶏足の唐辛子漬け|snack|world|20g|salt spicy oily processed|p17|有友泡椒凤爪|savory
+064f7a75fade4f|五香牛肉干|Five-spice beef jerky|五香牛肉ジャーキー|snack|world|25g|salt processed|p18|肉干|savory
+b4b221f01d5172|牛肉粒（袋装）|Diced beef jerky|ひとくちビーフジャーキー|snack|world|25g|salt processed|p18|牛肉干 牛肉粒|savory
+bdd1f2d126ee61|蜜汁猪肉脯|Honey glazed pork jerky|はちみつポークジャーキー|snack|world|25g|salt processed sugar|p18|靖江猪肉脯|savory
+5d81decd6279c8|香辣鱿鱼丝（袋装）|Spicy squid strips|ピリ辛さきいか|snack|world|25g|salt spicy processed|p18|海味零食|savory
+17cfb0c77a10e4|猪肉松（袋装）|Packaged pork floss|袋入り肉でんぶ|snack|world|25g|salt processed|p18|猪肉松|savory
+5b68d70e316ea4|卤味豆腐干|Braised tofu snack|味付け豆腐干|snack|world|25g|salt processed|p18|豆干 五香豆干|savory
+39a74a65eca764|达利园蛋黄派|Daliyuan custard pie|ダリユエン カスタードケーキ|snack|world|35g|sugar oily|p19|蛋黄派|bakery
+4af422f110bc07|好丽友巧克力派|Orion Choco Pie|オリオン チョコパイ|snack|world|35g|sugar oily chocolate|p19|好丽友派|bakery
+7ca6655c4583fa|好丽友蛋黄派|Orion Custas|オリオン カスタードパイ|snack|world|35g|sugar oily|p19|好丽友派|bakery
+5cf63286be4ce9|盼盼法式小面包|Panpan mini bread|パンパン ミニパン|snack|world|35g|sugar oily|p19|小面包|bakery
+d0202c2fadf11d|港式蒸蛋糕（袋装）|Packaged steamed sponge cake|袋入り蒸しカステラ|snack|world|35g|sugar oily|p19|蒸蛋糕|bakery
+705aa7910482e3|瑞士卷（独立装）|Wrapped Swiss roll|個包装ロールケーキ|snack|world|35g|sugar oily|p19|达利园 瑞士卷|bakery
+a1ff5a01b66a85|铜锣烧（袋装）|Packaged dorayaki|袋入りどら焼き|snack|world|35g|sugar oily|p19|红豆饼|bakery
+2f84abff56bdd7|肉松小贝（盒装）|Boxed pork floss cakes|肉でんぶケーキ|snack|world|35g|sugar oily|p19|肉松蛋糕|bakery
+a73a7f62b6efb0|梦龙香草味冰淇淋|Magnum Classic|マグナム クラシック|snack|world|40g|sugar oily dairy|p20|梦龙雪糕|bakery
+d8191ab19b84cd|可爱多巧克力甜筒|Cornetto Chocolate|コルネット チョコ|snack|world|40g|sugar oily dairy chocolate|p20|和路雪 甜筒|bakery
+b91b9083f2afac|哈根达斯香草冰淇淋|Häagen-Dazs Vanilla|ハーゲンダッツ バニラ|snack|world|40g|sugar oily dairy|p20|哈根达斯雪糕|bakery
+41978257b6e383|伊利巧乐兹经典巧脆棒|Yili Chocliz ice cream bar|伊利 チョコアイスバー|snack|world|40g|sugar oily dairy|p20|巧乐兹雪糕 巧乐兹|bakery
+0cb3e9e999e32d|明治巧克力雪糕|Meiji chocolate ice bar|明治 チョコアイスバー|snack|world|40g|sugar oily dairy chocolate|p20|明治冰淇淋|bakery
+b7b9566972dbc2|蔓越莓谷物棒|Cranberry cereal bar|クランベリーシリアルバー|snack|world|30g|sugar|p10|燕麦棒 杂粮棒 能量棒|breakfastBox
+5fe6cac05740fb|家乐氏谷物棒|Kellogg’s cereal bar|ケロッグ シリアルバー|snack|world|30g|sugar|p10|早餐棒|breakfastBox
+a24330c2bd06ef|坚果蜂蜜棒|Honey nut bar|ハニーナッツバー|snack|world|30g|sugar|p10|能量棒|breakfastBox
+2e92d9feddb7a9|代餐蛋白棒（含糖）|Sweetened protein bar|加糖プロテインバー|snack|world|30g|sugar|p10|健身棒 代餐棒|breakfastBox
+4653b1dd9160c7|卡乐比水果麦片|Calbee Frugra|カルビー フルグラ|grain|world|35g|sugar|p22|卡乐比麦片 水果燕麦 granola|breakfastBox
+8cdb9dd31d5ba0|家乐氏玉米片|Kellogg’s Corn Flakes|ケロッグ コーンフレーク|grain|world|35g|sugar|p22|玉米片 早餐谷物|breakfastBox
+c7deaf6dc6f120|家乐氏可可球|Kellogg’s Coco Pops|ケロッグ ココくんのチョコワ|grain|world|35g|sugar|p22|巧克力麦片|breakfastBox
+3053e64da66adb|雀巢可可脆|Nestlé Koko Krunch|ネスレ ココクランチ|grain|world|35g|sugar|p22|雀巢麦片 早餐谷物|breakfastBox
+d4f27d91dfc375|桂格即食水果燕麦片|Quaker fruit oatmeal|クエーカー フルーツオートミール|grain|world|35g|sugar|p22|桂格燕麦|breakfastBox
+774f3945d920d6|烘烤蜂蜜燕麦脆|Honey oat granola|はちみつグラノーラ|grain|world|35g|sugar|p22|麦片 燕麦脆|breakfastBox
+efcfa92e31a6d8|桂格原味即食燕麦片|Quaker instant plain oats|クエーカー インスタントオーツ|grain|world|35g||b04|桂格燕麦 无糖麦片|breakfastBox
+7e66bd1f321320|西麦原味燕麦片|Seamild plain oats|シーマイルド オーツ|grain|world|35g||b04|西麦燕麦|breakfastBox
+d93f6eb437ac89|全麦切片面包（袋装）|Packaged wholemeal slices|袋入り全粒粉食パン|grain|world|50g|salt|b13|全麦吐司|breakfastBox
+de6f80984a643e|桃李醇熟吐司|Toly sandwich bread|桃李 食パン|grain|world|50g|salt sugar|b14|桃李面包|breakfastBox
+cc5060d4155ede|北海道牛奶吐司（袋装）|Packaged Hokkaido milk bread|北海道ミルク食パン|grain|world|50g|salt sugar dairy|b14|奶香吐司|breakfastBox
+ce8125b0270064|康师傅红烧牛肉面|Master Kong braised beef noodles|康師傅 紅焼牛肉麺|grain|world|65g|salt fried processed|p21|康师傅方便面 桶面 泡面 红烧牛肉|instant
+85781b845fc9f1|康师傅鲜虾鱼板面|Master Kong shrimp noodles|康師傅 海老かまぼこ麺|grain|world|65g|salt fried processed|p21|方便面 桶面 泡面|instant
+d9ed75da8a3873|日清合味道海鲜风味|Nissin Cup Noodles Seafood|カップヌードル シーフード|grain|world|65g|salt fried processed|p21|日清杯面 合味道方便面 泡面|instant
+4c3e0fef635351|日清出前一丁麻油味|Nissin Demae Ramen sesame|出前一丁 ごまラー油|grain|world|65g|salt fried processed|p21|方便面 泡面|instant
+4e06bab6fb34aa|干脆面（袋装）|Dry crunchy instant noodles|そのまま食べるスナック麺|grain|world|65g|salt fried processed|p21|小浣熊 干吃面 方便面|instant
+70eb533e80378d|康师傅香辣牛肉面|Master Kong spicy beef noodles|康師傅 ピリ辛牛肉麺|grain|world|65g|salt fried spicy processed|p21|康师傅方便面 桶面 泡面|instant
+4ecc00829836df|统一老坛酸菜牛肉面|Uni-President pickled mustard beef noodles|統一 高菜牛肉麺|grain|world|65g|salt fried spicy processed|p21|方便面 泡面 统一方便面|instant
+fe3a6e70c31dff|农心辛拉面|Nongshim Shin Ramyun|農心 辛ラーメン|grain|world|65g|salt fried spicy processed|p21|方便面 韩国泡面|instant
+79b7afe1dae717|三养火鸡面|Samyang Buldak noodles|三養 ブルダック炒め麺|grain|world|65g|salt fried spicy processed|p21|方便面 韩国泡面 火鸡拌面|instant
+abc9d9e3512961|白象香辣牛肉面|Baixiang spicy beef noodles|白象 ピリ辛牛肉麺|grain|world|65g|salt fried spicy processed|p21|白象方便面 泡面|instant
+6bae5a7c9024b4|柳州螺蛳粉（袋装）|Packaged Liuzhou river snail noodles|袋入りタニシビーフン|grain|world|80g|salt spicy processed|c25|好欢螺 螺霸王 螺狮粉|instant
+1bcc889d32bd0f|桶装酸辣粉|Instant hot and sour glass noodles|カップ酸辣春雨|grain|world|80g|salt spicy processed|c25|嗨吃家 方便粉|instant
+c7836746467df1|红油面皮（即食装）|Instant chili oil noodles|即席ラー油麺|grain|world|80g|salt spicy processed|c25|阿宽红油面皮 拌面|instant
+7739f47cd9d779|盒装即热米饭|Microwave rice pack|パックご飯|grain|world|150g||b08|方便米饭 即食米饭 速食米饭|instant
+0722ccdc50db26|自热煲仔饭|Self-heating clay pot rice|加熱式土鍋ご飯|grain|world|150g|salt processed|c05|自嗨锅 自热米饭|instant
+139c57023e4edb|便利店金枪鱼饭团|Convenience store tuna rice ball|コンビニ ツナおにぎり|grain|world|100g|salt|c68|全家 罗森 711 饭团|instant
+2d4318d48e47cf|火腿鸡蛋三明治（盒装）|Packaged ham & egg sandwich|ハム卵サンド|grain|world|100g|salt processed|w52|全家 罗森 便利店三明治|instant
+c60effed25267f|三全猪肉白菜水饺（熟）|Sanquan pork dumplings, cooked|三全 豚肉水餃子（加熱済み）|grain|world|150g|salt|p24|三全水饺 速冻水饺|instant
+d5bdc933a27c48|思念三鲜水饺（熟）|Synear mixed dumplings, cooked|思念 三鮮水餃子（加熱済み）|grain|world|150g|salt|p24|思念水饺 速冻饺子|instant
+48b44e2f019fc1|速冻馄饨（熟）|Frozen wontons, cooked|冷凍ワンタン（加熱済み）|grain|world|150g|salt|p24|速冻云吞|instant
+b6d7326f7e9116|双汇王中王火腿肠|Shuanghui King sausage|双匯 ハムソーセージ|meat|world|30g|salt processed|p23|双汇火腿肠 泡面搭档|cans
+423ffce4db141a|金锣火腿肠|Jinluo ham sausage|金鑼 ハムソーセージ|meat|world|30g|salt processed|p23|火腿肠|cans
+6572299c2bd071|即食玉米肠|Ready-to-eat corn sausage|コーン入りソーセージ|meat|world|30g|salt processed|p23|玉米热狗肠|cans
+3d435dcf192a9c|午餐肉罐头|Canned luncheon meat|ランチョンミート缶|meat|world|30g|salt processed|p23|梅林午餐肉 SPAM 世棒|cans
+b118a51a25bab1|即食鸡肉肠|Ready-to-eat chicken sausage|鶏肉ソーセージ|meat|world|30g|salt processed|p23|低脂鸡肉肠|cans
+c0b29260759764|即食原味鸡胸肉|Ready-to-eat chicken breast|プレーンのサラダチキン|meat|world|80g|salt processed|b78|健身鸡胸肉 真空鸡胸肉|cans
+bc26d0933e7354|卤蛋（真空装）|Vacuum packed soy egg|真空パック味付け卵|meat|world|45g|salt|b76|便利店卤蛋|cans
+182c76e4255d2b|水浸金枪鱼罐头|Canned tuna in brine|ツナ水煮缶|fish|world|60g|salt|p25|吞拿鱼罐头|cans
+545c825e2cb2cd|油浸金枪鱼罐头|Canned tuna in oil|ツナ油漬け缶|fish|world|60g|salt|p25|吞拿鱼罐头|cans
+68e8a7f5dc5e72|豆豉鲮鱼罐头|Canned dace with black beans|トウチ魚缶詰|fish|world|60g|salt|p25|甘竹 鲮鱼罐头|cans
+467b6a7e0be3be|番茄沙丁鱼罐头|Canned sardines in tomato sauce|いわしトマト煮缶|fish|world|60g|salt|p25|茄汁鱼罐头|cans
+c6466d3071e5a2|糖水黄桃罐头|Canned peaches in syrup|黄桃のシロップ漬け|fruit|world|80g|sugar|b42|黄桃罐头 水果罐头|cans
+95b13d8a1333a5|乌江榨菜|Wujiang pickled mustard tuber|烏江 ザーサイ|veg|world|15g|salt processed|c33|榨菜 涪陵榨菜|cans
+5aa91d185c7751|老干妈风味豆豉|Lao Gan Ma black bean chili oil|老干媽 豆豉ラー油|veg|world|10g|salt oily spicy|c31|辣椒酱 油辣子|cans
+874d1606d08473|雀巢咖啡丝滑拿铁|Nescafé Smoovlatte|ネスカフェ シルキーラテ|coffee|world|150ml|caffeine dairy sugar|p26|雀巢拿铁 雀巢咖啡拿铁 雀巢丝滑拿铁 丝滑拿铁咖啡 雀巢即饮咖啡 瓶装咖啡 拿铁咖啡 nestle latte nescafe latte|shopCoffee
+b7da15a023ac9a|雀巢咖啡樱花舒芙蕾拿铁|Nescafé Sakura Soufflé Latte|ネスカフェ 桜スフレラテ|coffee|world|150ml|caffeine dairy sugar|p26|雀巢拿铁 雀巢咖啡拿铁 拿铁咖啡|shopCoffee
+38500a5096953f|星巴克星冰乐咖啡味（瓶装）|Starbucks Frappuccino Coffee bottle|スターバックス 瓶入りフラペチーノ コーヒー|coffee|world|150ml|caffeine dairy sugar|p26|星巴克瓶装咖啡 星冰乐|shopCoffee
+c06a4a58bf4174|贝纳颂经典拿铁|Bernachon Classic Latte|ベナソン クラシックラテ|coffee|world|150ml|caffeine dairy sugar|p26|贝纳颂咖啡 拿铁咖啡|shopCoffee
+484256c16b586c|三得利 BOSS 咖啡欧蕾|Suntory BOSS Café au Lait|ボス カフェオレ|coffee|world|150ml|caffeine dairy sugar|p26|三得利咖啡 波士咖啡|shopCoffee
+c3a77705f29104|乔雅醇香拿铁|Georgia Latte|ジョージア ラテ|coffee|world|150ml|caffeine dairy sugar|p26|乔雅咖啡 GEORGIA 拿铁咖啡|shopCoffee
+4a78ef09a9beff|瓶装咖啡牛奶（含糖）|Bottled sweet coffee milk|瓶入り加糖コーヒー牛乳|coffee|world|150ml|caffeine dairy sugar|p26|咖啡饮料 饮品|shopCoffee
+5649284bf333aa|星巴克星冰乐香草味（瓶装）|Starbucks Vanilla Frappuccino bottle|スターバックス 瓶入りバニラフラペチーノ|coffee|world|150ml|caffeine dairy sugar|p28|星巴克瓶装咖啡 香草星冰乐|shopCoffee
+a8b57f89687a02|星巴克星冰乐摩卡味（瓶装）|Starbucks Mocha Frappuccino bottle|スターバックス 瓶入りモカフラペチーノ|coffee|world|150ml|caffeine dairy sugar|p28|星巴克瓶装咖啡 摩卡星冰乐|shopCoffee
+c2798e153df3a6|瓶装焦糖玛奇朵|Bottled caramel macchiato|ボトル入りキャラメルマキアート|coffee|world|150ml|caffeine dairy sugar|p28|即饮咖啡 焦糖拿铁|shopCoffee
+4a3682ea477a2b|罐装卡布奇诺（含糖）|Canned sweet cappuccino|缶入り加糖カプチーノ|coffee|world|150ml|caffeine dairy sugar|p28|即饮咖啡|shopCoffee
+21475e77980173|雀巢咖啡即饮美式（无糖）|Nescafé unsweetened Americano|ネスカフェ 無糖アメリカーノ|coffee|world|150ml|caffeine|p27|雀巢美式 雀巢黑咖啡 罐装咖啡|shopCoffee
+a77dd194787098|三得利 BOSS 无糖黑咖啡|Suntory BOSS Black|ボス 無糖ブラック|coffee|world|150ml|caffeine|p27|三得利咖啡 波士黑咖啡 罐装咖啡|shopCoffee
+b5fbe31c656eae|UCC 无糖黑咖啡|UCC Black Non-Sugar|UCC ブラック無糖|coffee|world|150ml|caffeine|p27|悠诗诗咖啡 罐装咖啡|shopCoffee
+e3fbcbee3d2e14|伊藤园 Tully’s 无糖咖啡|Tully’s Barista’s Black|タリーズ バリスタズブラック|coffee|world|150ml|caffeine|p27|伊藤园咖啡 罐装咖啡|shopCoffee
+8bc57cfa5cadc1|朝日 WONDA 黑咖啡|Asahi WONDA Black|アサヒ ワンダ ブラック|coffee|world|150ml|caffeine|p27|朝日咖啡 罐装咖啡|shopCoffee
+e27886494887f3|罐装冷萃咖啡（无糖）|Canned unsweetened cold brew|無糖コールドブリュー缶|coffee|world|150ml|caffeine|p27|冷泡咖啡 黑咖啡|shopCoffee
+c9a283a74fedc4|雀巢咖啡 1+2 原味|Nescafé 1+2 Original|ネスカフェ 1+2 オリジナル|coffee|world|150ml|caffeine sugar|p29|雀巢咖啡三合一 速溶咖啡 雀巢1+2 雀巢速溶|shopCoffee
+19af62e8759b0f|雀巢咖啡 1+2 特浓|Nescafé 1+2 Extra Strong|ネスカフェ 1+2 濃いめ|coffee|world|150ml|caffeine sugar|p29|雀巢咖啡三合一 雀巢速溶|shopCoffee
+3091822c94ed6b|麦斯威尔三合一原味|Maxwell House 3 in 1|マックスウェル 3イン1|coffee|world|150ml|caffeine sugar|p29|麦斯威尔咖啡 速溶咖啡|shopCoffee
+6b08186ac08743|旧街场原味白咖啡|OldTown White Coffee Classic|オールドタウン ホワイトコーヒー|coffee|world|150ml|caffeine sugar|p29|速溶咖啡 马来西亚|shopCoffee
+b03cf6278cc709|越南 G7 三合一咖啡|G7 3 in 1 coffee|G7 3イン1 コーヒー|coffee|world|150ml|caffeine sugar|p29|中原咖啡 速溶咖啡|shopCoffee
+0a513d51d3af99|雀巢金牌速溶黑咖啡|Nescafé Gold instant black coffee|ネスカフェ ゴールドブレンド|coffee|world|150ml|caffeine|p29|雀巢黑咖啡 雀巢速溶咖啡|shopCoffee
+889d5e61ad859c|UCC 117 速溶咖啡|UCC The Blend 117|UCC ザ・ブレンド117|coffee|world|150ml|caffeine|p29|黑咖啡粉|shopCoffee
+e97be5faaae6b6|冻干黑咖啡（冲调后）|Reconstituted freeze-dried coffee|フリーズドライコーヒー（抽出後）|coffee|world|150ml|caffeine|p29|三顿半 永璞 速溶咖啡|shopCoffee
+f524f3c9a341f9|东方树叶茉莉花茶|Oriental Leaf jasmine tea|東方樹葉 ジャスミン茶|tea|world|200ml|caffeine|p30|农夫山泉东方树叶 无糖茶 茉莉花茶|shopTea
+3f18437245bcd8|东方树叶绿茶|Oriental Leaf green tea|東方樹葉 緑茶|tea|world|200ml|caffeine|p30|农夫山泉 无糖茶|shopTea
+19393476ad2359|东方树叶青柑普洱|Oriental Leaf citrus pu’er|東方樹葉 青柑プーアル茶|tea|world|200ml|caffeine|p30|农夫山泉 无糖茶 青桔普洱|shopTea
+731aeb8f68a687|三得利茉莉花茶（无糖）|Suntory unsweetened jasmine tea|サントリー ジャスミン茶|tea|world|200ml|caffeine|p30|无糖茶|shopTea
+aaffb15ed26691|伊藤园浓味绿茶|Ito En Oi Ocha Bold|お〜いお茶 濃い茶|tea|world|200ml|caffeine|p30|伊藤园绿茶 无糖茶|shopTea
+6bc4aa40d3a6b3|伊藤园绿茶（无糖）|Ito En Oi Ocha Green|お〜いお茶 緑茶|tea|world|200ml|caffeine|p30|无糖茶|shopTea
+eafbfa6646322a|绫鹰绿茶|Ayataka green tea|綾鷹|tea|world|200ml|caffeine|p30|无糖茶|shopTea
+ba1b23862a87b8|麒麟生茶|Kirin Namacha|キリン 生茶|tea|world|200ml|caffeine|p30|无糖茶 绿茶|shopTea
+6810411a67240d|东方树叶乌龙茶|Oriental Leaf oolong|東方樹葉 烏龍茶|tea|world|200ml|caffeine|p31|农夫山泉 无糖茶|shopTea
+df19a1f3d9cb13|东方树叶红茶|Oriental Leaf black tea|東方樹葉 紅茶|tea|world|200ml|caffeine|p31|农夫山泉 无糖茶|shopTea
+3257f71cc88396|三得利乌龙茶（无糖）|Suntory Oolong unsweetened|サントリー 烏龍茶|tea|world|200ml|caffeine|p31|无糖乌龙茶 无糖茶|shopTea
+62d8273ccfc04b|三得利黑乌龙茶|Suntory Black Oolong|サントリー 黒烏龍茶|tea|world|200ml|caffeine|p31|无糖茶|shopTea
+a105ac1efc1e20|元气森林燃茶（无糖）|Genki Forest sugar-free tea|元気森林 燃茶 無糖|tea|world|200ml|caffeine|p31|无糖乌龙茶|shopTea
+1342be228caceb|让茶高山乌龙茶|Rang Cha alpine oolong|譲茶 高山烏龍茶|tea|world|200ml|caffeine|p31|无糖茶|shopTea
+2f50d7e2b0a018|伊藤园健康矿物质麦茶|Ito En barley tea|健康ミネラルむぎ茶|tea|world|200ml||p31|伊藤园麦茶 大麦茶 无糖麦茶|shopTea
+a7014d336a2394|康师傅冰红茶|Master Kong iced black tea|康師傅 アイスレモンティー|tea|world|150ml|sugar caffeine acid|p32|康师傅红茶 柠檬茶|shopTea
+202da2efe00cd7|统一冰红茶|Uni-President iced black tea|統一 アイスレモンティー|tea|world|150ml|sugar caffeine acid|p32|统一红茶 柠檬茶|shopTea
+c76958c02d0973|维他柠檬茶（原味）|Vita lemon tea Original|維他 レモンティー|tea|world|150ml|sugar caffeine acid|p32|维他奶 柠檬红茶|shopTea
+69372ed24040b7|麒麟午后红茶柠檬茶|Kirin Afternoon Lemon Tea|午後の紅茶 レモンティー|tea|world|150ml|sugar caffeine acid|p32|午后柠檬茶|shopTea
+508be52006e8b0|立顿柠檬冰茶|Lipton lemon iced tea|リプトン レモンティー|tea|world|150ml|sugar caffeine acid|p32|立顿红茶|shopTea
+d95041314b0973|茶π蜜桃乌龙茶|Tea Pi peach oolong|茶π ピーチウーロン|tea|world|150ml|sugar caffeine|p33|农夫山泉 茶派 茶兀|shopTea
+9cea7f738b0a4a|茶π柚子绿茶|Tea Pi grapefruit green tea|茶π グレープフルーツ緑茶|tea|world|150ml|sugar caffeine|p33|农夫山泉 茶派 茶兀|shopTea
+bf2ef66028bd30|茶π西柚茉莉花茶|Tea Pi grapefruit jasmine|茶π グレープフルーツジャスミン茶|tea|world|150ml|sugar caffeine|p33|农夫山泉 茶派 茶兀|shopTea
+a2abfbba613ef6|康师傅绿茶（含糖）|Master Kong sweet green tea|康師傅 加糖緑茶|tea|world|150ml|sugar caffeine|p33|康师傅茶饮料 蜂蜜绿茶|shopTea
+0c5fa599cf6f5b|统一绿茶（含糖）|Uni-President sweet green tea|統一 加糖緑茶|tea|world|150ml|sugar caffeine|p33|蜂蜜绿茶|shopTea
+9818b28808ba7a|康师傅茉莉蜜茶|Master Kong jasmine honey tea|康師傅 ジャスミンハニーティー|tea|world|150ml|sugar caffeine|p33|茉莉花茶|shopTea
+ddc3a67413de38|统一阿萨姆奶茶|Uni-President Assam milk tea|統一 アッサムミルクティー|boba|world|150ml|sugar dairy caffeine|p34|统一奶茶 瓶装奶茶|shopTea
+fced933f9a1860|麒麟午后红茶奶茶|Kirin Afternoon Milk Tea|午後の紅茶 ミルクティー|boba|world|150ml|sugar dairy caffeine|p34|午后奶茶 瓶装奶茶|shopTea
+fdf03d8f88da2d|瓶装原味奶茶（含糖）|Bottled sweet milk tea|加糖ボトルミルクティー|boba|world|150ml|sugar dairy caffeine|p34|即饮奶茶|shopTea
+128b500cfe0858|兰芳园丝袜奶茶（杯装）|Lan Fong Yuen milk tea cup|蘭芳園 ミルクティー|boba|world|150ml|sugar dairy caffeine|p34|港式奶茶|shopTea
+441739359664ef|香飘飘经典奶茶（冲调后）|Xiangpiaopiao instant milk tea|香飄飄 インスタントミルクティー|boba|world|150ml|sugar dairy caffeine|p34|香飘飘奶茶 冲泡奶茶|shopTea
+2e867176a983ae|优乐美原味奶茶（冲调后）|Youlemei instant milk tea|優楽美 ミルクティー|boba|world|150ml|sugar dairy caffeine|p34|优乐美奶茶|shopTea
+321e927d5c617f|王老吉凉茶（红罐）|Wanglaoji herbal drink|王老吉 涼茶|other|world|150ml|sugar|p50|王老吉 加糖凉茶|shopTea
+4114717bd8a7f6|加多宝凉茶|JDB herbal drink|加多宝 涼茶|other|world|150ml|sugar|p50|加糖凉茶|shopTea
+bbb0f0ad610cea|和其正凉茶|Heqizheng herbal drink|和其正 涼茶|other|world|150ml|sugar|p50|加糖凉茶|shopTea
+a7e2122cd73912|维他菊花茶|Vita chrysanthemum tea|維他 菊花茶|other|world|150ml|sugar|p50|菊花茶饮料|shopTea
+1cf82aa5a1012a|可口可乐原味|Coca-Cola Original Taste|コカ・コーラ オリジナル|soda|world|150ml|sugar fizzy caffeine acid|p35|可口可乐 经典可乐 肥宅快乐水 coke|shopSoda
+4ad89acb01dcbe|百事可乐原味|Pepsi Original|ペプシコーラ|soda|world|150ml|sugar fizzy caffeine acid|p35|百事可乐 汽水|shopSoda
+387c5160aa7fbb|可口可乐零度无糖|Coca-Cola Zero Sugar|コカ・コーラ ゼロ|soda|world|150ml|fizzy caffeine acid|p36|零度可乐 可口可乐无糖 无糖可乐 coke zero|shopSoda
+4d66c20e8a5ddb|健怡可口可乐|Diet Coke|ダイエットコーク|soda|world|150ml|fizzy caffeine acid|p36|健怡可乐 无糖可乐|shopSoda
+2ef82e057c651f|百事可乐无糖|Pepsi Zero Sugar|ペプシ ゼロ|soda|world|150ml|fizzy caffeine acid|p36|无糖可乐 百事无糖|shopSoda
+aedd4d4deb75c7|雪碧柠檬味汽水|Sprite Original|スプライト|soda|world|150ml|sugar fizzy acid|p37|雪碧 汽水|shopSoda
+015cad7585c121|七喜柠檬味汽水|7UP Original|セブンアップ|soda|world|150ml|sugar fizzy acid|p37|七喜 汽水|shopSoda
+d0389a24c9bcbf|波子汽水（原味）|Ramune Original|瓶ラムネ|soda|world|150ml|sugar fizzy acid|p37|弹珠汽水|shopSoda
+cf5cc5b9d67619|雪碧无糖|Sprite Zero Sugar|スプライト ゼロ|soda|world|150ml|fizzy acid|p37|无糖雪碧 无糖汽水|shopSoda
+be508f07125f70|七喜无糖|7UP Zero Sugar|セブンアップ ゼロ|soda|world|150ml|fizzy acid|p37|无糖汽水|shopSoda
+516e9a1072bb03|芬达橙味汽水|Fanta Orange|ファンタ オレンジ|soda|world|150ml|sugar fizzy acid|p38|芬达汽水|shopSoda
+fa26bf2338ce51|芬达葡萄味汽水|Fanta Grape|ファンタ グレープ|soda|world|150ml|sugar fizzy acid|p38|芬达汽水|shopSoda
+ba3430da2c0ec3|美年达橙味汽水|Mirinda Orange|ミリンダ オレンジ|soda|world|150ml|sugar fizzy acid|p38|美年达汽水|shopSoda
+d6953fb00d2c1c|北冰洋橙汁汽水|Beibingyang orange soda|北氷洋 オレンジソーダ|soda|world|150ml|sugar fizzy acid|p38|北冰洋汽水 橘子汽水|shopSoda
+e71b5da88e80c8|冰峰橙味汽水|Bingfeng orange soda|氷峰 オレンジソーダ|soda|world|150ml|sugar fizzy acid|p38|西安冰峰|shopSoda
+6824b296a2c682|大窑嘉宾汽水|Dayao Jiabin soda|大窯嘉賓 ソーダ|soda|world|150ml|sugar fizzy acid|p38|大窑汽水|shopSoda
+b4394905602818|芬达无糖橙味汽水|Fanta Orange Zero Sugar|ファンタ オレンジ ゼロ|soda|world|150ml|fizzy acid|p38|无糖芬达|shopSoda
+6c7f56655d280e|元气森林白桃气泡水|Genki Forest white peach sparkling water|元気森林 白桃炭酸水|soda|world|200ml|fizzy|p39|元气森林气泡水 无糖汽水|shopSoda
+cf20c5bade4d2d|元气森林青柠气泡水|Genki Forest lime sparkling water|元気森林 ライム炭酸水|soda|world|200ml|fizzy|p39|元气森林气泡水 无糖汽水|shopSoda
+33a5b6faa1abef|屈臣氏苏打汽水（无糖）|Watsons soda water|ワトソンズ ソーダ水|soda|world|200ml|fizzy|p39|屈臣氏苏打水|shopSoda
+104f91bdc57590|巴黎水原味|Perrier Original|ペリエ プレーン|soda|world|200ml|fizzy|p39|气泡矿泉水|shopSoda
+929544ab2a4bec|圣培露天然气泡水|S.Pellegrino sparkling water|サンペレグリノ|soda|world|200ml|fizzy|p39|圣佩露 气泡水|shopSoda
+f6675e251f2842|红牛维生素功能饮料|Red Bull vitamin energy drink|レッドブル ビタミン飲料|other|world|100ml|caffeine sugar|p40|红牛饮料 牛磺酸|shopEnergy
+9175431efa0495|东鹏特饮|Eastroc Super Drink|東鵬特飲|other|world|100ml|caffeine sugar|p40|东鹏饮料 能量饮料|shopEnergy
+2bffbaf495af38|乐虎能量饮料|Hi-Tiger energy drink|楽虎 エナジードリンク|other|world|100ml|caffeine sugar|p40|乐虎饮料|shopEnergy
+d15ad4c552f4ce|魔爪经典能量饮料|Monster Energy Original|モンスターエナジー|soda|world|100ml|caffeine sugar fizzy|p40|怪兽 能量饮料|shopEnergy
+d2a45cf267e898|战马能量型气泡饮|War Horse sparkling energy drink|戦馬 炭酸エナジー|soda|world|100ml|caffeine sugar fizzy|p40|战马饮料|shopEnergy
+93e4ceb89a9e7b|魔爪白罐无糖|Monster Ultra White|モンスター ウルトラ|soda|world|100ml|caffeine fizzy|p40|白魔爪 无糖能量饮料|shopEnergy
+d0dac9752533dc|红牛无糖罐装（含气）|Red Bull Sugarfree sparkling|レッドブル シュガーフリー|soda|world|100ml|caffeine fizzy|p40|无糖红牛|shopEnergy
+92274fe3e53f5e|宝矿力水特|Pocari Sweat|ポカリスエット|other|world|200ml|sugar salt|p41|运动饮料 电解质水|shopEnergy
+6fa77512a12ac3|佳得乐运动饮料|Gatorade Thirst Quencher|ゲータレード|other|world|200ml|sugar salt|p41|电解质水|shopEnergy
+d025bbe576dbe7|尖叫运动饮料（含糖）|Scream sports drink|尖叫 スポーツドリンク|other|world|200ml|sugar salt|p41|农夫山泉 电解质水|shopEnergy
+12abfa65ef41c0|脉动青柠味（含糖）|Mizone lime drink|脈動 ライム味|other|world|200ml|sugar salt|p41|脉动饮料 维生素饮料|shopEnergy
+47beb8da7e7385|外星人电解质水（无糖）|Alien electrolyte drink, zero sugar|外星人 電解質飲料 無糖|other|world|200ml||p41|元气森林 外星人饮料|shopEnergy
+af8dd76ea6b3fd|佳得乐零糖运动饮料|Gatorade Zero|ゲータレード ゼロ|other|world|200ml||p41|无糖电解质水|shopEnergy
+8c6187d214afa4|农夫山泉饮用天然水|Nongfu Spring natural water|農夫山泉 天然水|water|world|250ml||d01|农夫山泉矿泉水 瓶装水|shopWater
+21aaf474dc0d49|怡宝纯净水|C’estbon purified water|怡宝 純水|water|world|250ml||d01|怡宝矿泉水 瓶装水|shopWater
+467388f1d64f1f|百岁山天然矿泉水|Ganten mineral water|百歳山 ミネラルウォーター|water|world|250ml||d01|瓶装水|shopWater
+207ab43198aff0|娃哈哈饮用纯净水|Wahaha purified water|娃哈哈 純水|water|world|250ml||d01|瓶装水|shopWater
+dccb3b2f0fc908|依云天然矿泉水|Evian mineral water|エビアン|water|world|250ml||d01|瓶装水|shopWater
+7ff54022854bbd|三得利天然水|Suntory natural water|サントリー天然水|water|world|250ml||d01|瓶装水|shopWater
+c8c8ae6ecf9d16|美汁源果粒橙|Minute Maid Pulpy Orange|ミニッツメイド 果肉入りオレンジ|juice|world|150ml|sugar acid|p42|果汁饮料 果粒橙|shopJuice
+aa1a568e6d6d54|统一鲜橙多|Uni-President Fresh Orange|統一 鮮橙多|juice|world|150ml|sugar acid|p42|橙汁饮料|shopJuice
+f538c5418b6b9c|汇源100%橙汁|Huiyuan 100% orange juice|匯源 100%オレンジジュース|juice|world|150ml|sugar acid|p42|汇源果汁 纯果汁|shopJuice
+48556c7ee612cc|汇源100%苹果汁|Huiyuan 100% apple juice|匯源 100%りんごジュース|juice|world|150ml|sugar acid|p42|汇源果汁 纯果汁|shopJuice
+d12c50b71c5975|农夫山泉 NFC 橙汁|Nongfu Spring NFC orange juice|農夫山泉 NFCオレンジジュース|juice|world|150ml|sugar acid|p42|农夫山泉果汁 纯果汁|shopJuice
+79fffce1150135|都乐100%菠萝汁|Dole 100% pineapple juice|ドール パイナップルジュース|juice|world|150ml|sugar acid|p42|都乐果汁 凤梨汁|shopJuice
+fb9ac24a950bec|味全每日C橙汁|Wei Chuan Daily C orange juice|味全 毎日C オレンジ|juice|world|150ml|sugar acid|p42|冷藏果汁|shopJuice
+071eda29ea951d|酷儿橙汁饮料|Qoo orange drink|クー オレンジ|juice|world|150ml|sugar acid|p42|酷儿果汁|shopJuice
+dbc8b3e80120fb|瓶装山楂汁（加糖）|Sweetened bottled hawthorn juice|加糖サンザシジュース|juice|world|150ml|sugar acid|p42|山楂树下|shopJuice
+3ada6fcd977d2f|可果美番茄汁（无添加盐）|Kagome unsalted tomato juice|カゴメ トマトジュース食塩無添加|juice|world|150ml|sugar acid|p42|可果美 番茄汁|shopJuice
+67270269562aaa|天地壹号苹果醋|Tiandi No.1 apple vinegar drink|天地壱号 りんご酢飲料|juice|world|150ml|sugar acid|d32|苹果醋饮料|shopJuice
+1f884a62260169|统一冰糖雪梨|Uni-President pear drink|統一 氷砂糖梨ドリンク|other|world|150ml|sugar|p33|冰糖雪梨饮料|shopJuice
+f78a8e9eb93ac4|康师傅冰糖雪梨|Master Kong pear drink|康師傅 氷砂糖梨ドリンク|other|world|150ml|sugar|p33|冰糖雪梨饮料|shopJuice
+4f7fb5c8a7fec8|伊利纯牛奶|Yili pure milk|伊利 牛乳|milk|world|200ml|dairy|p43|伊利牛奶 全脂牛奶 盒装奶|shopMilk
+d6cb7602114a15|蒙牛纯牛奶|Mengniu pure milk|蒙牛 牛乳|milk|world|200ml|dairy|p43|蒙牛牛奶 全脂牛奶|shopMilk
+326f53e35503ee|特仑苏纯牛奶|Milk Deluxe whole milk|特侖蘇 牛乳|milk|world|200ml|dairy|p43|蒙牛特仑苏 特仑苏牛奶|shopMilk
+ef1db68bb80708|金典纯牛奶|Satine whole milk|金典 牛乳|milk|world|200ml|dairy|p43|伊利金典 金典牛奶|shopMilk
+65377c1e14200a|光明优倍鲜奶|Bright Ubest fresh milk|光明 優倍 生乳|milk|world|200ml|dairy|p43|光明牛奶 巴氏奶|shopMilk
+be8501e558744e|明治醇壹牛奶|Meiji premium milk|明治 醇壹牛乳|milk|world|200ml|dairy|p43|明治牛奶|shopMilk
+b4d80f426a6dc9|伊利舒化无乳糖牛奶|Yili Shuhua lactose-free milk|伊利 舒化 乳糖ゼロ牛乳|milk|world|200ml|dairy|p43|舒化奶 低乳糖|shopMilk
+5876be69e440f8|盒装脱脂牛奶|Carton of skim milk|紙パック無脂肪乳|milk|world|200ml|dairy|p43|脱脂奶|shopMilk
+f9b87b0893a291|旺仔牛奶（红罐）|Want Want Hot-Kid milk|旺仔 ミルク|milk|world|120ml|sugar dairy|p43|旺旺牛奶 旺仔复原乳|shopMilk
+cb363884c6290c|娃哈哈营养快线原味|Wahaha Nutri-Express Original|娃哈哈 栄養快線|milk|world|120ml|sugar dairy|p43|营养快线 乳饮料|shopMilk
+2b619c2b67f8d9|娃哈哈 AD 钙奶|Wahaha AD calcium milk drink|娃哈哈 ADカルシウム乳飲料|milk|world|120ml|sugar dairy|p43|娃哈哈ad钙奶 AD奶|shopMilk
+fd93f146b39c04|蒙牛真果粒草莓味|Mengniu Fruit Milk Strawberry|蒙牛 真果粒 いちご|milk|world|120ml|sugar dairy|p43|真果粒果粒奶|shopMilk
+95bf09c234727c|伊利优酸乳原味|Yili Yogurt Drink Original|伊利 優酸乳|milk|world|120ml|sugar dairy|p43|优酸乳 乳饮料|shopMilk
+523ea7dfe8de89|蒙牛酸酸乳原味|Mengniu Sour Milk Drink Original|蒙牛 酸酸乳|milk|world|120ml|sugar dairy|p43|酸酸乳 乳饮料|shopMilk
+dd8df7d2854acb|养乐多原味|Yakult Original|ヤクルト オリジナル|milk|world|100ml|sugar dairy|p44|益力多 乳酸菌饮料|shopMilk
+2876629067364e|养乐多低糖版|Yakult Light|ヤクルト カロリーハーフ|milk|world|100ml|sugar dairy|p44|益力多 低糖乳酸菌|shopMilk
+e7d1ae6a680cb3|味全活性乳酸菌饮品|Wei Chuan probiotic drink|味全 乳酸菌飲料|milk|world|100ml|sugar dairy|p44|味全乳酸菌|shopMilk
+1c57b410991550|伊利每益添|Yili Meiyitian probiotic drink|伊利 毎益添|milk|world|100ml|sugar dairy|p44|乳酸菌饮料|shopMilk
+303ee6ee83e2be|蒙牛优益C原味|Mengniu Youyi C Original|蒙牛 優益C|milk|world|100ml|sugar dairy|p44|乳酸菌饮料|shopMilk
+0b57048d44294f|可尔必思水语|Calpis Water|カルピスウォーター|milk|world|100ml|sugar dairy|p44|乳酸菌饮料|shopMilk
+a3e72ed9877520|安慕希原味酸奶|Ambrosial Original yogurt|安慕希 オリジナルヨーグルト|milk|world|120g|sugar dairy|p45|伊利安慕希 常温酸奶|shopMilk
+a0d52d29363360|纯甄原味酸奶|Chunzhen Original yogurt|純甄 プレーン加糖ヨーグルト|milk|world|120g|sugar dairy|p45|蒙牛纯甄 常温酸奶|shopMilk
+bd96f3332bfbad|光明莫斯利安原味|Momchilovtsi Original yogurt|光明 莫斯利安 ヨーグルト|milk|world|120g|sugar dairy|p45|莫斯利安酸奶 常温酸奶|shopMilk
+796ecba064ecf5|蒙牛冠益乳（含糖）|Mengniu Champion sweetened yogurt|蒙牛 冠益乳 加糖|milk|world|120g|sugar dairy|p45|冠益乳酸奶|shopMilk
+b322f5e905b85f|杯装草莓酸奶（含糖）|Sweetened strawberry yogurt cup|加糖いちごヨーグルト|milk|world|120g|sugar dairy|p45|果粒酸奶|shopMilk
+01c508fcd426a9|无添加糖希腊酸奶|Plain Greek yogurt cup|無糖ギリシャヨーグルト|milk|world|120g|dairy|p45|希腊式酸奶 高蛋白酸奶|shopMilk
+7541f637703c13|明治保加利亚原味无糖酸奶|Meiji Bulgaria plain yogurt|明治ブルガリアヨーグルト プレーン|milk|world|120g|dairy|p45|明治酸奶|shopMilk
+70a48f445327f8|阿华田麦芽乳饮品|Ovaltine malt milk drink|オバルチン 麦芽ミルク|milk|world|150ml|dairy sugar chocolate|p49|可可奶|shopMilk
+9db92c56783651|美禄麦芽巧克力奶|Milo malt chocolate milk|ミロ チョコレートミルク|milk|world|150ml|dairy sugar chocolate|p49|雀巢美禄 可可奶|shopMilk
+5e6a2dab06d0c6|盒装巧克力牛奶（含糖）|Sweetened chocolate milk carton|紙パックチョコミルク|milk|world|150ml|dairy sugar chocolate|p49|可可牛奶|shopMilk
+f866975e9a2935|维他奶原味豆奶|Vitasoy Original|維他奶 オリジナル豆乳|other|world|150ml|sugar gas|p46|维他豆奶 盒装豆浆|shopMilk
+c9bfe0a2568a6b|豆本豆原味豆奶|Doubendou Original|豆本豆 オリジナル豆乳|other|world|150ml|sugar gas|p46|豆本豆豆奶|shopMilk
+92704cc23d4b43|唯怡豆奶|Viee soy drink|唯怡 豆乳飲料|other|world|150ml|sugar gas|p46|维怡豆奶 唯怡饮料|shopMilk
+f5edd65ee24c4c|维他奶无糖豆奶|Vitasoy Unsweetened|維他奶 無糖豆乳|other|world|200ml|gas|p46|无糖豆浆|shopMilk
+78ff8a6315b2bc|豆本豆纯豆奶（无糖）|Doubendou unsweetened soy milk|豆本豆 無糖豆乳|other|world|200ml|gas|p46|无糖豆浆|shopMilk
+bc79073d79cf99|椰树牌椰汁|Coconut Palm coconut milk drink|椰樹 ココナッツミルク|other|world|150ml|sugar|p47|椰树椰汁 椰奶|shopMilk
+6f1ff13dbf7875|特种兵生榨椰子汁|Tezhongbing coconut drink|特種兵 ココナッツ飲料|other|world|150ml|sugar|p47|椰汁|shopMilk
+01ae41e466a0f7|六个核桃原味|Six Walnuts Original|六個核桃 くるみ飲料|other|world|150ml|sugar|p48|养元核桃乳|shopMilk
+3428f0ecfe589d|露露杏仁露|Lulu almond drink|露露 アーモンド飲料|other|world|150ml|sugar|p48|承德露露 杏仁奶|shopMilk
+b882c59e9b9416|银鹭花生牛奶|Yinlu peanut milk drink|銀鷺 ピーナッツミルク|other|world|150ml|sugar dairy|p48|花生奶|shopMilk
+5d8065d2e06a9b|OATLY 燕麦奶咖啡大师|Oatly Barista Edition|オーツリー バリスタ|other|world|180ml||p48|噢麦力 燕麦奶|shopMilk
+f4a7e7cb94b46b|无糖杏仁奶（盒装）|Unsweetened almond milk carton|パック入り無糖アーモンドミルク|other|world|180ml||p48|扁桃仁奶|shopMilk
+7adf6c94a40f97|椰子水（100% 盒装）|100% packaged coconut water|100%パックココナッツウォーター|other|world|180ml||d01|Vita Coco 唯他可可 椰青水|shopWater

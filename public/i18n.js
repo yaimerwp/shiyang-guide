@@ -1,5 +1,34 @@
 // 三列分别对应中文、英文、日文。食物的名称与页面文案使用相同顺序。
 const dictionary = `
+sample|排餐示例|Sample plan|献立例
+similar|同类示意图|Illustration only|同類のイメージ
+personalBlock|个人忌口|On your avoid list|自分の除外リスト
+possible|配方可能引起不适|Possible triggers|体調に影響する可能性
+unknown|未知|Unknown|不明
+unverified|具体成分未知，请核对实际标签|Check the label for exact ingredients|詳細な原材料は表示で確認
+loading|正在加载目录|Loading foods|食品を読み込み中
+unavailable|该条目暂不可用|Food unavailable|この食品は表示できません
+offline|后台设置暂未加载，当前显示基础目录，仅供查阅。|Custom settings unavailable. Showing the base catalog in read-only mode.|管理設定を読み込めないため、基本の図鑑を閲覧専用で表示しています。
+recordConflict|其他页面已修改这条记录。已保留新记录，请核对后再操作。|Another tab changed this record. Review the latest entry and try again.|別のタブで変更されました。最新の内容を確認してください。
+backup|备份与恢复|Backup & restore|バックアップと復元
+exportFile|导出备份|Export backup|書き出す
+importFile|选择备份文件|Choose backup|ファイルを選択
+backupWarning|文件含个人记录，请妥善保管。导入前可以预览。|Keep this file private. Preview before restoring.|個人情報を含むため大切に保管してください。復元前に確認できます。
+replaceWarning|恢复会替换当前浏览器内的全部记录，建议先导出。|Restoring replaces all local records. Export a copy first.|復元すると現在の記録が置き換わります。先に書き出してください。
+restore|确认替换并恢复|Replace and restore|上書きして復元
+invalidRecord|备份格式或内容有误，未更改记录。|Invalid backup. No records changed.|形式または内容が無効です。記録は変更されていません。
+share|复制链接|Copy link|リンクをコピー
+copied|链接已复制|Link copied|コピーしました
+undo|撤销|Undo|元に戻す
+undone|已撤销|Undone|元に戻しました
+addedTo|已加入|Added to|追加しました
+serving|每份|Per serving|1食あたり
+servingSize|每份用量|Serving size|1食分の量
+energyUnit|能量单位|Energy unit|エネルギー単位
+shopping|本周购物清单|Weekly shopping list|週間買い物リスト
+shoppingNote|每道菜每餐按 1 人份合计。没有菜谱的条目只列名称和餐数。|One serving per recipe per meal. Other foods show meal counts only.|1品1食につき1人分で合計。レシピがない食品は食数を表示します。
+replaceMeal|换一组|Swap|入れ替え
+previewDay|预览空白餐次|Review empty meals|空き枠を確認
 brand|食养指南|Food Guide|食養ガイド
 language|语言|Language|言語
 browse|食物百科|Food guide|食べ物図鑑

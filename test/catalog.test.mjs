@@ -20,7 +20,7 @@ test('All records have distinct, stable names in three languages and valid illus
     assert.equal(img.toString('ascii',8,12),'WEBP')
   }
   assert.equal(new Set(diversify(rows).slice(0,photos.size).map(r=>r.photo)).size,photos.size)
-  for(const name in recipes) assert.ok(find(name))
+  for(const id in recipes) assert.ok(rows.some(r=>r.id===id))
 })
 test('Every locale covers all data-driven strings and tip templates',()=>{
   const compact=['any',...levels,'limitD'].map(level=>'short_'+level)
@@ -37,9 +37,9 @@ test('Every locale covers all data-driven strings and tip templates',()=>{
 })
 test('Recipes link to the catalog with localized steps and scalable ingredients',()=>{
   assert.equal(Object.keys(recipes).length,25)
-  assert.deepEqual(portions(recipes['排骨汤'][2],2).at(-1),['water',800,'ml'])
-  for(const [name,[minutes,meal,items,steps]] of Object.entries(recipes)){
-    assert.ok(find(name) && minutes>0 && stringTable[meal])
+  assert.deepEqual(portions(recipes[find('排骨汤').id][2],2).at(-1),['water',800,'ml'])
+  for(const [id,[minutes,meal,items,steps]] of Object.entries(recipes)){
+    assert.ok(rows.some(r=>r.id===id) && minutes>0 && stringTable[meal])
     assert.ok(steps.length>=3)
     for(const line of steps) assert.ok(line.split('|').length===3 && line.split('|').every(Boolean))
     for(const [key,n] of portions(items,3)) {
